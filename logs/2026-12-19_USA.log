@@ -1,0 +1,518 @@
+2026-12-19 03:39:52 | INFO | Fetching S&P 500 stocks from Wikipedia
+2026-12-19 03:39:53 | INFO | S&P 500 source: Wikipedia live list (503 stocks)
+2026-12-19 03:39:55 | INFO | 🟢 HOLD_ADD   | MMM             | $    185.43 | Above all weekly EMAs
+2026-12-19 03:39:57 | INFO | 🟡 WAIT       | AOS             | $     60.86 | EMAs converging, no breakout yet
+2026-12-19 03:39:59 | INFO | 🟡 WAIT       | ABT             | $    104.93 | EMAs converging, no breakout yet
+2026-12-19 03:40:01 | INFO | 🟣 FADING     | ABBV            | $    285.17 | Below 10W EMA - momentum fading
+2026-12-19 03:40:04 | INFO | 🟣 FADING     | ACN             | $    222.15 | Below 10W EMA - momentum fading
+2026-12-19 03:40:06 | INFO | 🔴 EXIT       | ADBE            | $    205.09 | Below 40W EMA
+2026-12-19 03:40:08 | INFO | 🟢 HOLD_ADD   | AMD             | $    512.84 | Above all weekly EMAs
+2026-12-19 03:40:10 | INFO | 🟡 WAIT       | AFL             | $    113.63 | EMAs converging, no breakout yet
+2026-12-19 03:40:12 | INFO | 🟢 HOLD_ADD   | A               | $    184.58 | Above all weekly EMAs
+2026-12-19 03:40:14 | INFO | 🟡 WAIT       | APD             | $    289.32 | EMAs converging, no breakout yet
+2026-12-19 03:40:16 | INFO | 🟢 HOLD_ADD   | ABNB            | $    184.37 | Above all weekly EMAs
+2026-12-19 03:40:18 | INFO | 🟡 WAIT       | AKAM            | $    119.17 | EMAs converging, no breakout yet
+2026-12-19 03:40:21 | INFO | 🔴 EXIT       | ALB             | $     81.28 | Below 40W EMA
+2026-12-19 03:40:23 | INFO | 🔴 EXIT       | ARE             | $     38.42 | Below 40W EMA
+2026-12-19 03:40:25 | INFO | 🔴 EXIT       | ALGN            | $    144.48 | Below 40W EMA
+2026-12-19 03:40:27 | INFO | 🟢 HOLD_ADD   | ALLE            | $    181.35 | Above all weekly EMAs
+2026-12-19 03:40:29 | INFO | 🟡 WAIT       | LNT             | $     69.33 | EMAs converging, no breakout yet
+2026-12-19 03:40:31 | INFO | 🟣 FADING     | ALL             | $    256.24 | Below 10W EMA - momentum fading
+2026-12-19 03:40:33 | INFO | 🔴 EXIT       | GOOGL           | $    282.49 | Below 40W EMA
+2026-12-19 03:40:35 | INFO | 🔴 EXIT       | GOOG            | $    278.61 | Below 40W EMA
+2026-12-19 03:40:38 | INFO | 🟢 HOLD_ADD   | MO              | $     76.39 | Above all weekly EMAs
+2026-12-19 03:40:40 | INFO | 🟡 WAIT       | AMZN            | $    264.38 | EMAs converging, no breakout yet
+2026-12-19 03:40:42 | INFO | 🟡 WAIT       | AMCR            | $     40.55 | EMAs converging, no breakout yet
+2026-12-19 03:40:44 | INFO | 🟡 WAIT       | AEE             | $    106.72 | EMAs converging, no breakout yet
+2026-12-19 03:40:46 | INFO | 🟡 WAIT       | AEP             | $    124.00 | EMAs converging, no breakout yet
+2026-12-19 03:40:48 | INFO | 🟡 WAIT       | AXP             | $    302.22 | EMAs converging, no breakout yet
+2026-12-19 03:40:50 | INFO | 🟡 WAIT       | AIG             | $     74.48 | EMAs converging, no breakout yet
+2026-12-19 03:40:53 | INFO | 🟢 HOLD_ADD   | AMT             | $    198.26 | Above all weekly EMAs
+2026-12-19 03:40:55 | INFO | 🟢 HOLD_ADD   | AWK             | $    153.86 | Above all weekly EMAs
+2026-12-19 03:40:57 | INFO | 🔴 EXIT       | AMP             | $    470.05 | Broke support with EMAs converging
+2026-12-19 03:40:59 | INFO | 🟡 WAIT       | AME             | $    240.00 | EMAs converging, no breakout yet
+2026-12-19 03:41:01 | INFO | 🟢 HOLD_ADD   | AMGN            | $    475.54 | Above all weekly EMAs
+2026-12-19 03:41:03 | INFO | 🟡 WAIT       | APH             | $     78.62 | EMAs converging, no breakout yet
+2026-12-19 03:41:05 | INFO | 🟡 WAIT       | ADI             | $    367.15 | EMAs converging, no breakout yet
+2026-12-19 03:41:07 | INFO | 🟡 WAIT       | AON             | $    320.01 | EMAs converging, no breakout yet
+2026-12-19 03:41:10 | INFO | 🟠 CAUTIOUS   | APA             | $     40.28 | Below 20W EMA
+2026-12-19 03:41:12 | INFO | 🔴 EXIT       | APO             | $    114.12 | Below 40W EMA
+2026-12-19 03:41:14 | INFO | 🟣 FADING     | AAPL            | $    337.76 | Below 10W EMA - momentum fading
+2026-12-19 03:41:16 | INFO | 🔴 EXIT       | AMAT            | $    328.26 | Below 40W EMA
+2026-12-19 03:41:18 | INFO | 🟢 HOLD_ADD   | APP             | $    491.71 | Above all weekly EMAs
+2026-12-19 03:41:20 | INFO | 🔴 EXIT       | APTV            | $     36.25 | Below 40W EMA
+2026-12-19 03:41:22 | INFO | 🟠 CAUTIOUS   | ACGL            | $    100.19 | Below 20W EMA
+2026-12-19 03:41:24 | INFO | 🔴 EXIT       | ADM             | $     61.51 | Below 40W EMA
+2026-12-19 03:41:27 | INFO | 🟡 WAIT       | ARES            | $    128.29 | EMAs converging, no breakout yet
+2026-12-19 03:41:29 | INFO | 🟢 HOLD_ADD   | ANET            | $    226.20 | Above all weekly EMAs
+2026-12-19 03:41:31 | INFO | 🟢 HOLD_ADD   | AJG             | $    280.49 | Above all weekly EMAs
+2026-12-19 03:41:33 | INFO | 🟣 FADING     | AIZ             | $    299.92 | Below 10W EMA - momentum fading
+2026-12-19 03:41:35 | INFO | 🟢 HOLD_ADD   | T               | $     23.62 | Above all weekly EMAs
+2026-12-19 03:41:37 | INFO | 🟡 WAIT       | ATO             | $    162.99 | EMAs converging, no breakout yet
+2026-12-19 03:41:39 | INFO | 🟡 WAIT       | ADSK            | $    222.76 | EMAs converging, no breakout yet
+2026-12-19 03:41:42 | INFO | 🟢 HOLD_ADD   | ADP             | $    311.02 | Above all weekly EMAs
+2026-12-19 03:41:44 | INFO | 🟡 WAIT       | AZO             | $   2929.20 | EMAs converging, no breakout yet
+2026-12-19 03:41:46 | INFO | 🔴 EXIT       | AVY             | $    173.48 | Below 40W EMA
+2026-12-19 03:41:48 | INFO | 🔴 EXIT       | AXON            | $    440.81 | Below 40W EMA
+2026-12-19 03:41:50 | INFO | 🔴 EXIT       | BKR             | $     47.20 | Below 40W EMA
+2026-12-19 03:41:52 | INFO | 🟠 CAUTIOUS   | BALL            | $     62.34 | Below 20W EMA
+2026-12-19 03:41:54 | INFO | 🔴 EXIT       | BAC             | $     46.56 | Below 40W EMA
+2026-12-19 03:41:56 | INFO | 🟢 HOLD_ADD   | BAX             | $     25.75 | Above all weekly EMAs
+2026-12-19 03:41:59 | INFO | 🟢 HOLD_ADD   | BDX             | $    207.93 | Above all weekly EMAs
+2026-12-19 03:42:01 | INFO | 🟢 HOLD_ADD   | BRK-B           | $    576.17 | Above all weekly EMAs
+2026-12-19 03:42:03 | INFO | 🟣 FADING     | BBY             | $     95.92 | Below 10W EMA - momentum fading
+2026-12-19 03:42:05 | INFO | 🟢 HOLD_ADD   | BIIB            | $    298.74 | Above all weekly EMAs
+2026-12-19 03:42:07 | INFO | 🟠 CAUTIOUS   | BLK             | $   1106.31 | Below 20W EMA
+2026-12-19 03:42:09 | INFO | 🔴 EXIT       | BX              | $    113.67 | Below 40W EMA
+2026-12-19 03:42:11 | INFO | 🟡 WAIT       | XYZ             | $     73.85 | EMAs converging, no breakout yet
+2026-12-19 03:42:13 | INFO | 🟢 HOLD_ADD   | BE              | $    212.87 | Above all weekly EMAs
+2026-12-19 03:42:16 | INFO | 🔴 EXIT       | BNY             | $    140.61 | Below 40W EMA
+2026-12-19 03:42:18 | INFO | 🔴 EXIT       | BA              | $    156.34 | Below 40W EMA
+2026-12-19 03:42:20 | INFO | 🔴 EXIT       | BKNG            | $    153.22 | Below 40W EMA
+2026-12-19 03:42:22 | INFO | 🔴 EXIT       | BSX             | $     45.01 | Below 40W EMA
+2026-12-19 03:42:24 | INFO | 🔴 EXIT       | BMY             | $     54.98 | Broke support with EMAs converging
+2026-12-19 03:42:26 | INFO | 🟡 WAIT       | AVGO            | $    391.05 | EMAs converging, no breakout yet
+2026-12-19 03:42:28 | INFO | 🟢 HOLD_ADD   | BR              | $    191.51 | Above all weekly EMAs
+2026-12-19 03:42:30 | INFO | 🟡 WAIT       | BRO             | $     72.68 | EMAs converging, no breakout yet
+2026-12-19 03:42:33 | INFO | 🔴 EXIT       | BF-B            | $     27.36 | Below 40W EMA
+2026-12-19 03:42:35 | INFO | 🔴 EXIT       | BG              | $     87.03 | Below 40W EMA
+2026-12-19 03:42:37 | INFO | 🟡 WAIT       | BXP             | $     62.75 | EMAs converging, no breakout yet
+2026-12-19 03:42:39 | INFO | 🔴 EXIT       | CHRW            | $    143.14 | Below 40W EMA
+2026-12-19 03:42:41 | INFO | 🟢 HOLD_ADD   | CDNS            | $    324.33 | Above all weekly EMAs
+2026-12-19 03:42:43 | INFO | 🔴 EXIT       | CPT             | $     96.89 | Below 40W EMA
+2026-12-19 03:42:45 | INFO | 🔴 EXIT       | COF             | $    170.95 | Below 40W EMA
+2026-12-19 03:42:48 | INFO | 🟢 HOLD_ADD   | CAH             | $    268.20 | Above all weekly EMAs
+2026-12-19 03:42:50 | INFO | 🟢 HOLD_ADD   | CCL             | $     31.25 | Above all weekly EMAs
+2026-12-19 03:42:52 | INFO | 🔴 EXIT       | CARR            | $     49.19 | Below 40W EMA
+2026-12-19 03:42:54 | INFO | 🟢 HOLD_ADD   | CVNA            | $     79.66 | Above all weekly EMAs
+2026-12-19 03:42:56 | INFO | 🟡 WAIT       | CASY            | $    775.70 | EMAs converging, no breakout yet
+2026-12-19 03:42:58 | INFO | 🔴 EXIT       | CAT             | $    571.11 | Below 40W EMA
+2026-12-19 03:43:00 | INFO | 🟢 HOLD_ADD   | CBOE            | $    370.69 | Above all weekly EMAs
+2026-12-19 03:43:02 | INFO | 🔴 EXIT       | CBRE            | $    134.67 | Below 40W EMA
+2026-12-19 03:43:05 | INFO | 🟢 HOLD_ADD   | CDW             | $    186.10 | Above all weekly EMAs
+2026-12-19 03:43:07 | INFO | 🟢 HOLD_ADD   | COR             | $    351.93 | Above all weekly EMAs
+2026-12-19 03:43:09 | INFO | 🟠 CAUTIOUS   | CNC             | $     62.35 | Below 20W EMA
+2026-12-19 03:43:11 | INFO | 🟡 WAIT       | CNP             | $     39.77 | EMAs converging, no breakout yet
+2026-12-19 03:43:13 | INFO | 🟡 WAIT       | CF              | $    108.95 | EMAs converging, no breakout yet
+2026-12-19 03:43:15 | INFO | 🟢 HOLD_ADD   | CRL             | $    345.66 | Above all weekly EMAs
+2026-12-19 03:43:17 | INFO | 🟡 WAIT       | SCHW            | $     92.78 | EMAs converging, no breakout yet
+2026-12-19 03:43:19 | INFO | 🟢 HOLD_ADD   | CHTR            | $    183.91 | Above all weekly EMAs
+2026-12-19 03:43:22 | INFO | 🟠 CAUTIOUS   | CVX             | $    200.57 | Below 20W EMA
+2026-12-19 03:43:24 | INFO | 🟡 WAIT       | CMG             | $     35.73 | EMAs converging, no breakout yet
+2026-12-19 03:43:26 | INFO | 🟠 CAUTIOUS   | CB              | $    354.56 | Below 20W EMA
+2026-12-19 03:43:28 | INFO | 🟢 HOLD_ADD   | CHD             | $    110.41 | Above all weekly EMAs
+2026-12-19 03:43:30 | INFO | 🔴 EXIT       | CIEN            | $    293.31 | Below 40W EMA
+2026-12-19 03:43:32 | INFO | 🔴 EXIT       | CI              | $    254.72 | Broke support with EMAs converging
+2026-12-19 03:43:34 | INFO | 🟠 CAUTIOUS   | CINF            | $    176.57 | Below 20W EMA
+2026-12-19 03:43:37 | INFO | 🟢 HOLD_ADD   | CTAS            | $    224.49 | Above all weekly EMAs
+2026-12-19 03:43:39 | INFO | 🟢 HOLD_ADD   | CSCO            | $    130.97 | Above all weekly EMAs
+2026-12-19 03:43:41 | INFO | 🔴 EXIT       | C               | $    110.44 | Below 40W EMA
+2026-12-19 03:43:43 | INFO | 🔴 EXIT       | CFG             | $     54.71 | Below 40W EMA
+2026-12-19 03:43:45 | INFO | 🟢 HOLD_ADD   | CLX             | $    109.17 | Above all weekly EMAs
+2026-12-19 03:43:47 | INFO | 🟢 HOLD_ADD   | CME             | $    312.28 | Above all weekly EMAs
+2026-12-19 03:43:49 | INFO | 🟡 WAIT       | CMS             | $     68.92 | EMAs converging, no breakout yet
+2026-12-19 03:43:52 | INFO | 🟣 FADING     | KO              | $     93.38 | Below 10W EMA - momentum fading
+2026-12-19 03:43:54 | INFO | 🟡 WAIT       | CTSH            | $     59.71 | EMAs converging, no breakout yet
+2026-12-19 03:43:56 | INFO | 🟢 HOLD_ADD   | COHR            | $    293.34 | Above all weekly EMAs
+2026-12-19 03:43:58 | INFO | 🔴 EXIT       | COIN            | $     93.67 | Below 40W EMA
+2026-12-19 03:44:00 | INFO | 🟣 FADING     | CL              | $     95.20 | Below 10W EMA - momentum fading
+2026-12-19 03:44:02 | INFO | 🟡 WAIT       | CMCSA           | $     26.62 | EMAs converging, no breakout yet
+2026-12-19 03:44:04 | INFO | 🔴 EXIT       | FIX             | $   1217.38 | Below 40W EMA
+2026-12-19 03:44:06 | INFO | 🟠 CAUTIOUS   | COP             | $    129.81 | Below 20W EMA
+2026-12-19 03:44:09 | INFO | 🟣 FADING     | ED              | $    114.96 | Below 10W EMA - momentum fading
+2026-12-19 03:44:11 | INFO | 🟡 WAIT       | STZ             | $    136.55 | EMAs converging, no breakout yet
+2026-12-19 03:44:13 | INFO | 🟢 HOLD_ADD   | CEG             | $    273.67 | Above all weekly EMAs
+2026-12-19 03:44:15 | INFO | 🔴 EXIT       | COO             | $     58.03 | Below 40W EMA
+2026-12-19 03:44:17 | INFO | 🔴 EXIT       | CPRT            | $     32.31 | Below 40W EMA
+2026-12-19 03:44:19 | INFO | 🔴 EXIT       | GLW             | $    111.62 | Below 40W EMA
+2026-12-19 03:44:22 | INFO | 🟢 HOLD_ADD   | CPAY            | $    471.49 | Above all weekly EMAs
+2026-12-19 03:44:24 | INFO | 🔴 EXIT       | CSGP            | $     30.46 | Below 40W EMA
+2026-12-19 03:44:26 | INFO | 🟢 HOLD_ADD   | COST            | $   1041.02 | Above all weekly EMAs
+2026-12-19 03:44:28 | INFO | 🔴 EXIT       | CRH             | $     85.83 | Below 40W EMA
+2026-12-19 03:44:30 | INFO | 🟢 HOLD_ADD   | CRWD            | $    255.14 | Above all weekly EMAs
+2026-12-19 03:44:32 | INFO | 🟢 HOLD_ADD   | CCI             | $     90.03 | Above all weekly EMAs
+2026-12-19 03:44:34 | INFO | 🟠 CAUTIOUS   | CSX             | $     48.13 | Below 20W EMA
+2026-12-19 03:44:36 | INFO | 🔴 EXIT       | CMI             | $    433.24 | Below 40W EMA
+2026-12-19 03:44:39 | INFO | 🔴 EXIT       | CVS             | $     79.01 | Below 40W EMA
+2026-12-19 03:44:41 | INFO | 🟢 HOLD_ADD   | DHR             | $    233.17 | Above all weekly EMAs
+2026-12-19 03:44:43 | INFO | 🟢 HOLD_ADD   | DRI             | $    245.37 | Above all weekly EMAs
+2026-12-19 03:44:45 | INFO | 🔴 EXIT       | DDOG            | $    203.12 | Below 40W EMA
+2026-12-19 03:44:47 | INFO | 🔴 EXIT       | DVA             | $    161.34 | Below 40W EMA
+2026-12-19 03:44:49 | INFO | 🔴 EXIT       | DECK            | $     75.70 | Below 40W EMA
+2026-12-19 03:44:51 | INFO | 🟠 CAUTIOUS   | DE              | $    622.73 | Below 20W EMA
+2026-12-19 03:44:54 | INFO | 🔴 EXIT       | DELL            | $    354.25 | Below 40W EMA
+2026-12-19 03:44:56 | INFO | 🟠 CAUTIOUS   | DAL             | $     81.65 | Below 20W EMA
+2026-12-19 03:44:58 | INFO | 🟡 WAIT       | DVN             | $     40.93 | EMAs converging, no breakout yet
+2026-12-19 03:45:00 | INFO | 🟡 WAIT       | DXCM            | $     79.15 | EMAs converging, no breakout yet
+2026-12-19 03:45:02 | INFO | 🔴 EXIT       | FANG            | $    169.85 | Broke support with EMAs converging
+2026-12-19 03:45:04 | INFO | 🟡 WAIT       | DLR             | $    172.85 | EMAs converging, no breakout yet
+2026-12-19 03:45:06 | INFO | 🟢 HOLD_ADD   | DG              | $    141.21 | Above all weekly EMAs
+2026-12-19 03:45:08 | INFO | 🟢 HOLD_ADD   | DLTR            | $    151.14 | Above all weekly EMAs
+2026-12-19 03:45:11 | INFO | 🟡 WAIT       | D               | $     65.38 | EMAs converging, no breakout yet
+2026-12-19 03:45:13 | INFO | ✅ BULLISH    | DPZ             | $    368.28 | Resistance breakout with EMAs converging
+2026-12-19 03:45:15 | INFO | 🔴 EXIT       | DASH            | $    171.67 | Below 40W EMA
+2026-12-19 03:45:17 | INFO | 🟡 WAIT       | DOV             | $    198.11 | EMAs converging, no breakout yet
+2026-12-19 03:45:19 | INFO | 🔴 EXIT       | DOW             | $     25.62 | Below 40W EMA
+2026-12-19 03:45:21 | INFO | 🟡 WAIT       | DHI             | $    130.60 | EMAs converging, no breakout yet
+2026-12-19 03:45:23 | INFO | 🟡 WAIT       | DTE             | $    134.67 | EMAs converging, no breakout yet
+2026-12-19 03:45:25 | INFO | 🟡 WAIT       | DUK             | $    125.48 | EMAs converging, no breakout yet
+2026-12-19 03:45:28 | INFO | 🟢 HOLD_ADD   | DD              | $    154.17 | Above all weekly EMAs
+2026-12-19 03:45:30 | INFO | 🔴 EXIT       | ETN             | $    335.34 | Below 40W EMA
+2026-12-19 03:45:32 | INFO | 🔴 EXIT       | EBAY            | $    101.08 | Below 40W EMA
+2026-12-19 03:45:34 | INFO | 🟡 WAIT       | ECHO            | $    102.04 | EMAs converging, no breakout yet
+2026-12-19 03:45:36 | INFO | 🟢 HOLD_ADD   | ECL             | $    302.02 | Above all weekly EMAs
+2026-12-19 03:45:38 | INFO | 🟡 WAIT       | EIX             | $     63.70 | EMAs converging, no breakout yet
+2026-12-19 03:45:40 | INFO | 🟢 HOLD_ADD   | EW              | $    105.90 | Above all weekly EMAs
+2026-12-19 03:45:42 | INFO | 🟡 WAIT       | ELV             | $    370.79 | EMAs converging, no breakout yet
+2026-12-19 03:45:45 | INFO | 🔴 EXIT       | EME             | $    687.22 | Below 40W EMA
+2026-12-19 03:45:47 | INFO | 🟢 HOLD_ADD   | EMR             | $    162.52 | Above all weekly EMAs
+2026-12-19 03:45:49 | INFO | 🟡 WAIT       | ETR             | $    103.16 | EMAs converging, no breakout yet
+2026-12-19 03:45:51 | INFO | 🟠 CAUTIOUS   | EOG             | $    141.44 | Below 20W EMA
+2026-12-19 03:45:53 | INFO | 🔴 EXIT       | EQT             | $     46.93 | Below 40W EMA
+2026-12-19 03:45:55 | INFO | 🟡 WAIT       | EFX             | $    167.61 | EMAs converging, no breakout yet
+2026-12-19 03:45:58 | INFO | 🟡 WAIT       | EQIX            | $   1054.31 | EMAs converging, no breakout yet
+2026-12-19 03:46:00 | INFO | 🟡 WAIT       | ERIE            | $    255.04 | EMAs converging, no breakout yet
+2026-12-19 03:46:02 | INFO | 🟡 WAIT       | ESS             | $    270.35 | EMAs converging, no breakout yet
+2026-12-19 03:46:04 | INFO | 🟢 HOLD_ADD   | EL              | $    107.63 | Above all weekly EMAs
+2026-12-19 03:46:06 | INFO | 🟠 CAUTIOUS   | EG              | $    389.61 | Below 20W EMA
+2026-12-19 03:46:08 | INFO | 🟠 CAUTIOUS   | EVRG            | $     81.52 | Below 20W EMA
+2026-12-19 03:46:10 | INFO | 🟢 HOLD_ADD   | P               | $    133.66 | Above all weekly EMAs
+2026-12-19 03:46:13 | INFO | 🟡 WAIT       | ES              | $     69.81 | EMAs converging, no breakout yet
+2026-12-19 03:46:15 | INFO | 🟡 WAIT       | EXC             | $     43.43 | EMAs converging, no breakout yet
+2026-12-19 03:46:17 | INFO | 🔴 EXIT       | EXE             | $     83.00 | Below 40W EMA
+2026-12-19 03:46:19 | INFO | 🟡 WAIT       | EXPE            | $    234.95 | EMAs converging, no breakout yet
+2026-12-19 03:46:21 | INFO | 🟢 HOLD_ADD   | EXPD            | $    199.45 | Above all weekly EMAs
+2026-12-19 03:46:23 | INFO | 🟢 HOLD_ADD   | EXR             | $    155.89 | Above all weekly EMAs
+2026-12-19 03:46:25 | INFO | 🟠 CAUTIOUS   | XOM             | $    154.31 | Below 20W EMA
+2026-12-19 03:46:27 | INFO | 🟢 HOLD_ADD   | FFIV            | $    453.90 | Above all weekly EMAs
+2026-12-19 03:46:30 | INFO | 🟣 FADING     | FDS             | $    303.49 | Below 10W EMA - momentum fading
+2026-12-19 03:46:32 | INFO | 🔴 EXIT       | FICO            | $    633.16 | Below 40W EMA
+2026-12-19 03:46:34 | INFO | 🟣 FADING     | FAST            | $     52.16 | Below 10W EMA - momentum fading
+2026-12-19 03:46:36 | INFO | 🟡 WAIT       | FRT             | $    108.85 | EMAs converging, no breakout yet
+2026-12-19 03:46:38 | INFO | 🟡 WAIT       | FDX             | $    301.16 | EMAs converging, no breakout yet
+2026-12-19 03:46:40 | WARNING | FDXF: Insufficient data for analysis
+2026-12-19 03:46:42 | INFO | 🟣 FADING     | FERG            | $    239.33 | Below 10W EMA - momentum fading
+2026-12-19 03:46:44 | INFO | 🔴 EXIT       | FIS             | $     24.19 | Below 40W EMA
+2026-12-19 03:46:47 | INFO | 🔴 EXIT       | FITB            | $     46.53 | Broke support with EMAs converging
+2026-12-19 03:46:49 | INFO | 🔴 EXIT       | FSLR            | $    149.51 | Below 40W EMA
+2026-12-19 03:46:51 | INFO | 🟡 WAIT       | FE              | $     44.68 | EMAs converging, no breakout yet
+2026-12-19 03:46:53 | INFO | 🔴 EXIT       | FISV            | $     48.97 | Below 40W EMA
+2026-12-19 03:46:55 | INFO | 🔴 EXIT       | FLEX            | $     88.81 | Below 40W EMA
+2026-12-19 03:46:57 | INFO | 🔴 EXIT       | F               | $     11.86 | Below 40W EMA
+2026-12-19 03:46:59 | INFO | 🟢 HOLD_ADD   | FTNT            | $    189.82 | Above all weekly EMAs
+2026-12-19 03:47:01 | INFO | 🟢 HOLD_ADD   | FTV             | $     64.46 | Above all weekly EMAs
+2026-12-19 03:47:04 | INFO | 🟢 HOLD_ADD   | FOXA            | $     68.42 | Above all weekly EMAs
+2026-12-19 03:47:06 | INFO | 🟢 HOLD_ADD   | FOX             | $     61.15 | Above all weekly EMAs
+2026-12-19 03:47:08 | INFO | 🟠 CAUTIOUS   | BEN             | $     31.12 | Below 20W EMA
+2026-12-19 03:47:10 | INFO | 🔴 EXIT       | FCX             | $     50.89 | Below 40W EMA
+2026-12-19 03:47:12 | INFO | 🟠 CAUTIOUS   | GRMN            | $    274.54 | Below 20W EMA
+2026-12-19 03:47:14 | INFO | 🟡 WAIT       | IT              | $    174.40 | EMAs converging, no breakout yet
+2026-12-19 03:47:16 | INFO | 🟡 WAIT       | GE              | $    339.44 | EMAs converging, no breakout yet
+2026-12-19 03:47:18 | INFO | 🟣 FADING     | GEHC            | $     77.92 | Below 10W EMA - momentum fading
+2026-12-19 03:47:21 | INFO | 🔴 EXIT       | GEV             | $    817.66 | Below 40W EMA
+2026-12-19 03:47:23 | INFO | 🟢 HOLD_ADD   | GEN             | $     32.00 | Above all weekly EMAs
+2026-12-19 03:47:25 | INFO | 🟡 WAIT       | GNRC            | $    232.65 | EMAs converging, no breakout yet
+2026-12-19 03:47:27 | INFO | 🟡 WAIT       | GD              | $    367.42 | EMAs converging, no breakout yet
+2026-12-19 03:47:29 | INFO | 🔴 EXIT       | GIS             | $     29.93 | Below 40W EMA
+2026-12-19 03:47:31 | INFO | 🟢 HOLD_ADD   | GM              | $     85.10 | Above all weekly EMAs
+2026-12-19 03:47:33 | INFO | 🟡 WAIT       | GPC             | $    115.20 | EMAs converging, no breakout yet
+2026-12-19 03:47:35 | INFO | 🟣 FADING     | GILD            | $    156.56 | Below 10W EMA - momentum fading
+2026-12-19 03:47:38 | INFO | 🟣 FADING     | GPN             | $     87.83 | Below 10W EMA - momentum fading
+2026-12-19 03:47:40 | INFO | 🔴 EXIT       | GL              | $    138.40 | Below 40W EMA
+2026-12-19 03:47:42 | INFO | 🟡 WAIT       | GDDY            | $    101.95 | EMAs converging, no breakout yet
+2026-12-19 03:47:44 | INFO | 🔴 EXIT       | GS              | $    822.92 | Below 40W EMA
+2026-12-19 03:47:46 | INFO | 🔴 EXIT       | HAL             | $     29.40 | Below 40W EMA
+2026-12-19 03:47:48 | INFO | 🟡 WAIT       | HIG             | $    124.31 | EMAs converging, no breakout yet
+2026-12-19 03:47:50 | INFO | 🟢 HOLD_ADD   | HAS             | $    112.37 | Above all weekly EMAs
+2026-12-19 03:47:53 | INFO | 🟢 HOLD_ADD   | HCA             | $    490.26 | Above all weekly EMAs
+2026-12-19 03:47:55 | INFO | 🟢 HOLD_ADD   | DOC             | $     20.27 | Above all weekly EMAs
+2026-12-19 03:47:57 | INFO | 🟠 CAUTIOUS   | HSIC            | $     85.19 | Below 20W EMA
+2026-12-19 03:47:59 | INFO | 🟡 WAIT       | HSY             | $    168.76 | EMAs converging, no breakout yet
+2026-12-19 03:48:01 | INFO | 🟠 CAUTIOUS   | HPE             | $     48.32 | Below 20W EMA
+2026-12-19 03:48:03 | INFO | 🟣 FADING     | HLT             | $    350.59 | Below 10W EMA - momentum fading
+2026-12-19 03:48:05 | INFO | 🟡 WAIT       | HD              | $    332.20 | EMAs converging, no breakout yet
+2026-12-19 03:48:07 | WARNING | HONA: Insufficient data for analysis
+2026-12-19 03:48:10 | INFO | 🟡 WAIT       | HON             | $    227.50 | EMAs converging, no breakout yet
+2026-12-19 03:48:12 | INFO | 🔴 EXIT       | HRL             | $     18.31 | Below 40W EMA
+2026-12-19 03:48:14 | INFO | 🟣 FADING     | HST             | $     24.03 | Below 10W EMA - momentum fading
+2026-12-19 03:48:16 | INFO | 🟢 HOLD_ADD   | HWM             | $    240.38 | Above all weekly EMAs
+2026-12-19 03:48:18 | INFO | 🟢 HOLD_ADD   | HPQ             | $     29.85 | Above all weekly EMAs
+2026-12-19 03:48:20 | INFO | 🔴 EXIT       | HUBB            | $    435.40 | Below 40W EMA
+2026-12-19 03:48:22 | INFO | 🟢 HOLD_ADD   | HUM             | $    431.75 | Above all weekly EMAs
+2026-12-19 03:48:25 | INFO | 🔴 EXIT       | HBAN            | $     13.23 | Below 40W EMA
+2026-12-19 03:48:27 | INFO | 🟡 WAIT       | HII             | $    308.50 | EMAs converging, no breakout yet
+2026-12-19 03:48:29 | INFO | 🟡 WAIT       | IBM             | $    276.58 | EMAs converging, no breakout yet
+2026-12-19 03:48:31 | INFO | 🟢 HOLD_ADD   | IEX             | $    231.04 | Above all weekly EMAs
+2026-12-19 03:48:33 | INFO | 🟢 HOLD_ADD   | IDXX            | $    710.73 | Above all weekly EMAs
+2026-12-19 03:48:35 | INFO | 🟡 WAIT       | ITW             | $    273.67 | EMAs converging, no breakout yet
+2026-12-19 03:48:37 | INFO | 🟢 HOLD_ADD   | ILMN            | $    233.47 | Above all weekly EMAs
+2026-12-19 03:48:39 | INFO | 🟠 CAUTIOUS   | INCY            | $    117.35 | Below 20W EMA
+2026-12-19 03:48:42 | INFO | 🟡 WAIT       | IR              | $     83.48 | EMAs converging, no breakout yet
+2026-12-19 03:48:44 | INFO | 🔴 EXIT       | PODD            | $    137.76 | Below 40W EMA
+2026-12-19 03:48:46 | INFO | 🔴 EXIT       | INTC            | $     58.80 | Below 40W EMA
+2026-12-19 03:48:48 | INFO | 🟡 WAIT       | IBKR            | $     81.37 | EMAs converging, no breakout yet
+2026-12-19 03:48:50 | INFO | 🟢 HOLD_ADD   | ICE             | $    176.31 | Above all weekly EMAs
+2026-12-19 03:48:52 | INFO | 🔴 EXIT       | IFF             | $     79.30 | Below 40W EMA
+2026-12-19 03:48:54 | INFO | 🔴 EXIT       | IP              | $     29.15 | Below 40W EMA
+2026-12-19 03:48:57 | INFO | 🔴 EXIT       | INTU            | $    277.76 | Below 40W EMA
+2026-12-19 03:48:59 | INFO | 🟡 WAIT       | ISRG            | $    417.49 | EMAs converging, no breakout yet
+2026-12-19 03:49:01 | INFO | 🟡 WAIT       | IVZ             | $     27.82 | EMAs converging, no breakout yet
+2026-12-19 03:49:03 | INFO | 🟡 WAIT       | INVH            | $     27.08 | EMAs converging, no breakout yet
+2026-12-19 03:49:05 | INFO | 🟢 HOLD_ADD   | IQV             | $    268.91 | Above all weekly EMAs
+2026-12-19 03:49:07 | INFO | 🟡 WAIT       | IRM             | $    112.06 | EMAs converging, no breakout yet
+2026-12-19 03:49:09 | INFO | 🔴 EXIT       | JBHT            | $    220.74 | Below 40W EMA
+2026-12-19 03:49:11 | INFO | 🟢 HOLD_ADD   | JBL             | $    312.96 | Above all weekly EMAs
+2026-12-19 03:49:14 | INFO | 🟡 WAIT       | JKHY            | $    152.39 | EMAs converging, no breakout yet
+2026-12-19 03:49:16 | INFO | 🟣 FADING     | J               | $    145.85 | Below 10W EMA - momentum fading
+2026-12-19 03:49:18 | INFO | 🟠 CAUTIOUS   | JNJ             | $    254.11 | Below 20W EMA
+2026-12-19 03:49:20 | INFO | 🟡 WAIT       | JCI             | $    142.39 | EMAs converging, no breakout yet
+2026-12-19 03:49:22 | INFO | 🔴 EXIT       | JPM             | $    304.23 | Broke support with EMAs converging
+2026-12-19 03:49:24 | INFO | 🟣 FADING     | KDP             | $     33.32 | Below 10W EMA - momentum fading
+2026-12-19 03:49:26 | INFO | 🔴 EXIT       | KEY             | $     17.91 | Below 40W EMA
+2026-12-19 03:49:29 | INFO | 🟡 WAIT       | KEYS            | $    332.78 | EMAs converging, no breakout yet
+2026-12-19 03:49:31 | INFO | 🟡 WAIT       | KMB             | $    102.83 | EMAs converging, no breakout yet
+2026-12-19 03:49:33 | INFO | 🟢 HOLD_ADD   | KIM             | $     24.69 | Above all weekly EMAs
+2026-12-19 03:49:35 | INFO | 🟡 WAIT       | KMI             | $     32.53 | EMAs converging, no breakout yet
+2026-12-19 03:49:37 | INFO | 🔴 EXIT       | KKR             | $     92.24 | Below 40W EMA
+2026-12-19 03:49:39 | INFO | 🔴 EXIT       | KLAC            | $    152.82 | Below 40W EMA
+2026-12-19 03:49:41 | INFO | 🟡 WAIT       | KHC             | $     23.49 | EMAs converging, no breakout yet
+2026-12-19 03:49:44 | INFO | 🟢 HOLD_ADD   | KR              | $     68.76 | Above all weekly EMAs
+2026-12-19 03:49:46 | INFO | 🔴 EXIT       | LHX             | $    264.01 | Below 40W EMA
+2026-12-19 03:49:48 | INFO | 🟢 HOLD_ADD   | LH              | $    380.37 | Above all weekly EMAs
+2026-12-19 03:49:50 | INFO | 🔴 EXIT       | LRCX            | $    197.18 | Below 40W EMA
+2026-12-19 03:49:52 | INFO | 🔴 EXIT       | LVS             | $     35.28 | Below 40W EMA
+2026-12-19 03:49:54 | INFO | 🟡 WAIT       | LDOS            | $    139.03 | EMAs converging, no breakout yet
+2026-12-19 03:49:56 | INFO | 🔴 EXIT       | LEN             | $     64.02 | Below 40W EMA
+2026-12-19 03:49:59 | INFO | 🔴 EXIT       | LII             | $    345.82 | Below 40W EMA
+2026-12-19 03:50:01 | INFO | 🟣 FADING     | LLY             | $   1315.00 | Below 10W EMA - momentum fading
+2026-12-19 03:50:03 | INFO | 🟡 WAIT       | LIN             | $    494.15 | EMAs converging, no breakout yet
+2026-12-19 03:50:05 | INFO | 🟢 HOLD_ADD   | LYV             | $    190.57 | Above all weekly EMAs
+2026-12-19 03:50:07 | INFO | 🟢 HOLD_ADD   | LMT             | $    601.16 | Above all weekly EMAs
+2026-12-19 03:50:09 | INFO | 🔴 EXIT       | L               | $    103.13 | Broke support with EMAs converging
+2026-12-19 03:50:11 | INFO | 🟡 WAIT       | LOW             | $    218.20 | EMAs converging, no breakout yet
+2026-12-19 03:50:14 | INFO | 🔴 EXIT       | LULU            | $     90.66 | Below 40W EMA
+2026-12-19 03:50:16 | INFO | 🔴 EXIT       | LITE            | $    691.19 | Below 40W EMA
+2026-12-19 03:50:18 | INFO | 🔴 EXIT       | LYB             | $     46.99 | Below 40W EMA
+2026-12-19 03:50:20 | INFO | 🔴 EXIT       | MTB             | $    188.84 | Below 40W EMA
+2026-12-19 03:50:22 | INFO | 🟠 CAUTIOUS   | MPC             | $    359.81 | Below 20W EMA
+2026-12-19 03:50:24 | INFO | 🟣 FADING     | MAR             | $    402.97 | Below 10W EMA - momentum fading
+2026-12-19 03:50:26 | INFO | 🟢 HOLD_ADD   | MRSH            | $    207.49 | Above all weekly EMAs
+2026-12-19 03:50:28 | INFO | 🟡 WAIT       | MLM             | $    545.24 | EMAs converging, no breakout yet
+2026-12-19 03:50:31 | INFO | 🔴 EXIT       | MRVL            | $    175.20 | Below 40W EMA
+2026-12-19 03:50:33 | INFO | 🟠 CAUTIOUS   | MAS             | $     77.47 | Below 20W EMA
+2026-12-19 03:50:35 | INFO | 🟢 HOLD_ADD   | MA              | $    654.80 | Above all weekly EMAs
+2026-12-19 03:50:37 | INFO | 🔴 EXIT       | MKC             | $     47.18 | Below 40W EMA
+2026-12-19 03:50:39 | INFO | ✅ BULLISH    | MCD             | $    282.60 | Resistance breakout with EMAs converging
+2026-12-19 03:50:41 | INFO | 🟢 HOLD_ADD   | MCK             | $   1058.97 | Above all weekly EMAs
+2026-12-19 03:50:43 | INFO | 🟣 FADING     | MDT             | $     93.21 | Below 10W EMA - momentum fading
+2026-12-19 03:50:46 | INFO | 🟠 CAUTIOUS   | MRK             | $    136.02 | Below 20W EMA
+2026-12-19 03:50:48 | INFO | 🟡 WAIT       | META            | $    712.46 | EMAs converging, no breakout yet
+2026-12-19 03:50:50 | INFO | 🔴 EXIT       | MET             | $     89.32 | Below 40W EMA
+2026-12-19 03:50:52 | INFO | 🟢 HOLD_ADD   | MTD             | $   1666.55 | Above all weekly EMAs
+2026-12-19 03:50:54 | INFO | 🔴 EXIT       | MGM             | $     33.56 | Below 40W EMA
+2026-12-19 03:50:56 | INFO | 🔴 EXIT       | MCHP            | $     64.51 | Below 40W EMA
+2026-12-19 03:50:58 | INFO | 🟠 CAUTIOUS   | MU              | $    806.37 | Below 20W EMA
+2026-12-19 03:51:00 | INFO | 🟡 WAIT       | MSFT            | $    452.15 | EMAs converging, no breakout yet
+2026-12-19 03:51:03 | INFO | 🔴 EXIT       | MAA             | $    117.00 | Below 40W EMA
+2026-12-19 03:51:05 | INFO | 🟢 HOLD_ADD   | MRNA            | $    240.76 | Above all weekly EMAs
+2026-12-19 03:51:07 | INFO | 🟠 CAUTIOUS   | MDLZ            | $     63.11 | Below 20W EMA
+2026-12-19 03:51:09 | INFO | 🟢 HOLD_ADD   | MPWR            | $   1537.67 | Above all weekly EMAs
+2026-12-19 03:51:11 | INFO | 🟡 WAIT       | MNST            | $     44.30 | EMAs converging, no breakout yet
+2026-12-19 03:51:13 | INFO | 🟡 WAIT       | MCO             | $    471.27 | EMAs converging, no breakout yet
+2026-12-19 03:51:15 | INFO | 🔴 EXIT       | MS              | $    168.21 | Below 40W EMA
+2026-12-19 03:51:18 | INFO | 🔴 EXIT       | MOS             | $     21.41 | Below 40W EMA
+2026-12-19 03:51:20 | INFO | 🟢 HOLD_ADD   | MSI             | $    558.38 | Above all weekly EMAs
+2026-12-19 03:51:22 | INFO | 🟢 HOLD_ADD   | MSCI            | $    635.79 | Above all weekly EMAs
+2026-12-19 03:51:24 | INFO | 🟢 HOLD_ADD   | NDAQ            | $    112.26 | Above all weekly EMAs
+2026-12-19 03:51:26 | INFO | 🟢 HOLD_ADD   | NTAP            | $    198.07 | Above all weekly EMAs
+2026-12-19 03:51:28 | INFO | 🔴 EXIT       | NFLX            | $     61.53 | Below 40W EMA
+2026-12-19 03:51:30 | INFO | 🟡 WAIT       | NEM             | $    106.12 | EMAs converging, no breakout yet
+2026-12-19 03:51:32 | INFO | 🟡 WAIT       | NWSA            | $     25.81 | EMAs converging, no breakout yet
+2026-12-19 03:51:35 | INFO | 🟡 WAIT       | NWS             | $     29.19 | EMAs converging, no breakout yet
+2026-12-19 03:51:37 | INFO | 🟡 WAIT       | NEE             | $     82.24 | EMAs converging, no breakout yet
+2026-12-19 03:51:39 | INFO | 🔴 EXIT       | NKE             | $     31.75 | Below 40W EMA
+2026-12-19 03:51:41 | INFO | 🟡 WAIT       | NI              | $     42.67 | EMAs converging, no breakout yet
+2026-12-19 03:51:43 | INFO | 🟢 HOLD_ADD   | NDSN            | $    324.57 | Above all weekly EMAs
+2026-12-19 03:51:45 | INFO | 🟡 WAIT       | NSC             | $    317.45 | EMAs converging, no breakout yet
+2026-12-19 03:51:48 | INFO | 🔴 EXIT       | NTRS            | $    155.26 | Broke support with EMAs converging
+2026-12-19 03:51:50 | INFO | 🟡 WAIT       | NOC             | $    560.67 | EMAs converging, no breakout yet
+2026-12-19 03:51:52 | INFO | 🟢 HOLD_ADD   | NCLH            | $     19.51 | Above all weekly EMAs
+2026-12-19 03:51:54 | INFO | 🔴 EXIT       | NRG             | $    107.15 | Below 40W EMA
+2026-12-19 03:51:56 | INFO | 🟢 HOLD_ADD   | NUE             | $    266.66 | Above all weekly EMAs
+2026-12-19 03:51:58 | INFO | 🔴 EXIT       | NVDA            | $    141.22 | Below 40W EMA
+2026-12-19 03:52:00 | INFO | 🔴 EXIT       | NVR             | $   4857.20 | Below 40W EMA
+2026-12-19 03:52:02 | INFO | 🟢 HOLD_ADD   | NXPI            | $    273.59 | Above all weekly EMAs
+2026-12-19 03:52:04 | INFO | 🟡 WAIT       | ORLY            | $     86.23 | EMAs converging, no breakout yet
+2026-12-19 03:52:07 | INFO | 🔴 EXIT       | OXY             | $     50.14 | Broke support with EMAs converging
+2026-12-19 03:52:09 | INFO | 🟢 HOLD_ADD   | OKTA            | $    223.88 | Above all weekly EMAs
+2026-12-19 03:52:11 | INFO | 🔴 EXIT       | ODFL            | $    168.94 | Below 40W EMA
+2026-12-19 03:52:13 | INFO | 🟢 HOLD_ADD   | OMC             | $     86.29 | Above all weekly EMAs
+2026-12-19 03:52:15 | INFO | 🔴 EXIT       | ON              | $     71.80 | Below 40W EMA
+2026-12-19 03:52:17 | INFO | 🟡 WAIT       | OKE             | $     89.74 | EMAs converging, no breakout yet
+2026-12-19 03:52:19 | INFO | 🔴 EXIT       | ORCL            | $    120.46 | Below 40W EMA
+2026-12-19 03:52:21 | INFO | 🟡 WAIT       | OTIS            | $     68.69 | EMAs converging, no breakout yet
+2026-12-19 03:52:24 | INFO | 🔴 EXIT       | PCAR            | $    103.61 | Below 40W EMA
+2026-12-19 03:52:26 | INFO | 🔴 EXIT       | PKG             | $    228.61 | Below 40W EMA
+2026-12-19 03:52:28 | INFO | 🟢 HOLD_ADD   | PLTR            | $    204.26 | Above all weekly EMAs
+2026-12-19 03:52:30 | INFO | 🟢 HOLD_ADD   | PANW            | $    487.45 | Above all weekly EMAs
+2026-12-19 03:52:32 | INFO | 🟡 WAIT       | PH              | $    939.69 | EMAs converging, no breakout yet
+2026-12-19 03:52:34 | INFO | 🟡 WAIT       | PAYX            | $    109.81 | EMAs converging, no breakout yet
+2026-12-19 03:52:36 | INFO | 🟡 WAIT       | PYPL            | $     55.37 | EMAs converging, no breakout yet
+2026-12-19 03:52:38 | INFO | 🔴 EXIT       | PNR             | $     64.69 | Below 40W EMA
+2026-12-19 03:52:41 | INFO | 🟡 WAIT       | PEP             | $    139.37 | EMAs converging, no breakout yet
+2026-12-19 03:52:43 | INFO | 🔴 EXIT       | PFE             | $     25.79 | Below 40W EMA
+2026-12-19 03:52:45 | INFO | 🔴 EXIT       | PCG             | $     14.72 | Below 40W EMA
+2026-12-19 03:52:47 | INFO | 🟡 WAIT       | PM              | $    180.94 | EMAs converging, no breakout yet
+2026-12-19 03:52:49 | INFO | 🟣 FADING     | PSX             | $    246.47 | Below 10W EMA - momentum fading
+2026-12-19 03:52:51 | INFO | 🟡 WAIT       | PNW             | $     98.59 | EMAs converging, no breakout yet
+2026-12-19 03:52:54 | INFO | 🔴 EXIT       | PNC             | $    199.09 | Broke support with EMAs converging
+2026-12-19 03:52:56 | INFO | 🟣 FADING     | PPG             | $    115.92 | Below 10W EMA - momentum fading
+2026-12-19 03:52:58 | INFO | 🟡 WAIT       | PPL             | $     32.83 | EMAs converging, no breakout yet
+2026-12-19 03:53:00 | INFO | 🟡 WAIT       | PFG             | $     95.77 | EMAs converging, no breakout yet
+2026-12-19 03:53:02 | INFO | 🟢 HOLD_ADD   | PG              | $    174.28 | Above all weekly EMAs
+2026-12-19 03:53:04 | INFO | 🟣 FADING     | PGR             | $    226.08 | Below 10W EMA - momentum fading
+2026-12-19 03:53:06 | INFO | 🟡 WAIT       | PLD             | $    128.86 | EMAs converging, no breakout yet
+2026-12-19 03:53:09 | INFO | 🔴 EXIT       | PRU             | $    107.65 | Broke support with EMAs converging
+2026-12-19 03:53:11 | INFO | 🟢 HOLD_ADD   | PTC             | $    195.90 | Above all weekly EMAs
+2026-12-19 03:53:13 | INFO | 🟡 WAIT       | PEG             | $     73.47 | EMAs converging, no breakout yet
+2026-12-19 03:53:15 | INFO | 🟢 HOLD_ADD   | PSA             | $    324.05 | Above all weekly EMAs
+2026-12-19 03:53:17 | INFO | 🟡 WAIT       | PHM             | $    113.96 | EMAs converging, no breakout yet
+2026-12-19 03:53:19 | INFO | 🔴 EXIT       | Q               | $    115.69 | Below 40W EMA
+2026-12-19 03:53:21 | INFO | 🟡 WAIT       | QCOM            | $    168.85 | EMAs converging, no breakout yet
+2026-12-19 03:53:23 | INFO | 🟡 WAIT       | PWR             | $    658.01 | EMAs converging, no breakout yet
+2026-12-19 03:53:26 | INFO | 🟢 HOLD_ADD   | DGX             | $    271.81 | Above all weekly EMAs
+2026-12-19 03:53:28 | INFO | 🟢 HOLD_ADD   | RL              | $    391.35 | Above all weekly EMAs
+2026-12-19 03:53:30 | INFO | 🔴 EXIT       | RJF             | $    151.60 | Broke support with EMAs converging
+2026-12-19 03:53:32 | INFO | 🔴 EXIT       | RDDT            | $    107.84 | Below 40W EMA
+2026-12-19 03:53:34 | INFO | 🟡 WAIT       | O               | $     58.14 | EMAs converging, no breakout yet
+2026-12-19 03:53:36 | INFO | 🟡 WAIT       | REG             | $     72.72 | EMAs converging, no breakout yet
+2026-12-19 03:53:38 | INFO | 🟢 HOLD_ADD   | REGN            | $   1029.90 | Above all weekly EMAs
+2026-12-19 03:53:41 | INFO | 🔴 EXIT       | RF              | $     24.13 | Below 40W EMA
+2026-12-19 03:53:43 | INFO | 🟢 HOLD_ADD   | RSG             | $    242.76 | Above all weekly EMAs
+2026-12-19 03:53:45 | INFO | 🟢 HOLD_ADD   | RMD             | $    240.82 | Above all weekly EMAs
+2026-12-19 03:53:47 | INFO | 🟢 HOLD_ADD   | RVTY            | $    158.05 | Above all weekly EMAs
+2026-12-19 03:53:49 | INFO | 🔴 EXIT       | HOOD            | $     73.14 | Below 40W EMA
+2026-12-19 03:53:51 | INFO | 🟡 WAIT       | RKT             | $     15.59 | EMAs converging, no breakout yet
+2026-12-19 03:53:53 | INFO | 🟡 WAIT       | ROK             | $    398.15 | EMAs converging, no breakout yet
+2026-12-19 03:53:55 | INFO | 🔴 EXIT       | ROL             | $     37.21 | Below 40W EMA
+2026-12-19 03:53:58 | INFO | 🟢 HOLD_ADD   | ROP             | $    455.39 | Above all weekly EMAs
+2026-12-19 03:54:00 | INFO | 🟡 WAIT       | ROST            | $    199.29 | EMAs converging, no breakout yet
+2026-12-19 03:54:02 | INFO | 🟢 HOLD_ADD   | RCL             | $    325.23 | Above all weekly EMAs
+2026-12-19 03:54:04 | INFO | 🟢 HOLD_ADD   | RTX             | $    201.70 | Above all weekly EMAs
+2026-12-19 03:54:06 | INFO | 🟢 HOLD_ADD   | SPGI            | $    461.33 | Above all weekly EMAs
+2026-12-19 03:54:08 | INFO | 🔴 EXIT       | CRM             | $    157.66 | Below 40W EMA
+2026-12-19 03:54:10 | INFO | 🔴 EXIT       | SNDK            | $     92.32 | Below 40W EMA
+2026-12-19 03:54:12 | INFO | 🟡 WAIT       | SBAC            | $    188.20 | EMAs converging, no breakout yet
+2026-12-19 03:54:15 | INFO | 🔴 EXIT       | SLB             | $     44.82 | Broke support with EMAs converging
+2026-12-19 03:54:17 | INFO | 🔴 EXIT       | STX             | $    613.57 | Below 40W EMA
+2026-12-19 03:54:19 | INFO | 🔴 EXIT       | SRE             | $     78.00 | Below 40W EMA
+2026-12-19 03:54:21 | INFO | 🔴 EXIT       | NOW             | $     79.49 | Below 40W EMA
+2026-12-19 03:54:23 | INFO | 🟢 HOLD_ADD   | SN              | $    253.02 | Above all weekly EMAs
+2026-12-19 03:54:25 | INFO | 🟡 WAIT       | SHW             | $    340.77 | EMAs converging, no breakout yet
+2026-12-19 03:54:27 | INFO | 🟣 FADING     | SPG             | $    221.65 | Below 10W EMA - momentum fading
+2026-12-19 03:54:30 | INFO | 🔴 EXIT       | SKYD            | $      8.35 | Below 40W EMA
+2026-12-19 03:54:32 | INFO | 🟣 FADING     | SWKS            | $     81.02 | Below 10W EMA - momentum fading
+2026-12-19 03:54:34 | INFO | 🟣 FADING     | SJM             | $    125.51 | Below 10W EMA - momentum fading
+2026-12-19 03:54:36 | INFO | 🟡 WAIT       | SW              | $     38.15 | EMAs converging, no breakout yet
+2026-12-19 03:54:38 | INFO | 🟡 WAIT       | SNA             | $    340.58 | EMAs converging, no breakout yet
+2026-12-19 03:54:40 | INFO | 🟢 HOLD_ADD   | SOLV            | $     88.56 | Above all weekly EMAs
+2026-12-19 03:54:42 | INFO | 🟡 WAIT       | SO              | $     91.78 | EMAs converging, no breakout yet
+2026-12-19 03:54:44 | INFO | 🔴 EXIT       | LUV             | $     42.18 | Below 40W EMA
+2026-12-19 03:54:47 | INFO | 🟣 FADING     | SWK             | $     99.47 | Below 10W EMA - momentum fading
+2026-12-19 03:54:49 | INFO | 🟢 HOLD_ADD   | SBUX            | $    104.88 | Above all weekly EMAs
+2026-12-19 03:54:51 | INFO | 🔴 EXIT       | STT             | $    154.68 | Below 40W EMA
+2026-12-19 03:54:53 | INFO | 🟡 WAIT       | STLD            | $    214.01 | EMAs converging, no breakout yet
+2026-12-19 03:54:55 | INFO | 🟢 HOLD_ADD   | STE             | $    248.74 | Above all weekly EMAs
+2026-12-19 03:54:57 | INFO | 🔴 EXIT       | SYK             | $    290.35 | Below 40W EMA
+2026-12-19 03:54:59 | INFO | 🔴 EXIT       | SMCI            | $     26.06 | Below 40W EMA
+2026-12-19 03:55:01 | INFO | 🔴 EXIT       | SYF             | $     62.54 | Below 40W EMA
+2026-12-19 03:55:04 | INFO | 🟡 WAIT       | SNPS            | $    480.88 | EMAs converging, no breakout yet
+2026-12-19 03:55:06 | INFO | 🟡 WAIT       | SYY             | $     78.66 | EMAs converging, no breakout yet
+2026-12-19 03:55:08 | INFO | 🔴 EXIT       | TMUS            | $    164.96 | Below 40W EMA
+2026-12-19 03:55:10 | INFO | 🔴 EXIT       | TROW            | $     94.13 | Broke support with EMAs converging
+2026-12-19 03:55:12 | INFO | 🟡 WAIT       | TTWO            | $    210.01 | EMAs converging, no breakout yet
+2026-12-19 03:55:14 | INFO | 🟡 WAIT       | TPR             | $    121.13 | EMAs converging, no breakout yet
+2026-12-19 03:55:16 | INFO | 🟢 HOLD_ADD   | TRGP            | $    305.66 | Above all weekly EMAs
+2026-12-19 03:55:18 | INFO | 🟢 HOLD_ADD   | TGT             | $    166.83 | Above all weekly EMAs
+2026-12-19 03:55:21 | INFO | 🟡 WAIT       | TEL             | $    214.40 | EMAs converging, no breakout yet
+2026-12-19 03:55:23 | INFO | 🟢 HOLD_ADD   | TDY             | $    665.99 | Above all weekly EMAs
+2026-12-19 03:55:25 | INFO | 🔴 EXIT       | TER             | $    245.48 | Below 40W EMA
+2026-12-19 03:55:27 | INFO | 🟡 WAIT       | TSLA            | $    393.33 | EMAs converging, no breakout yet
+2026-12-19 03:55:29 | INFO | 🟢 HOLD_ADD   | TXN             | $    299.90 | Above all weekly EMAs
+2026-12-19 03:55:31 | INFO | 🔴 EXIT       | TPL             | $    272.98 | Below 40W EMA
+2026-12-19 03:55:33 | INFO | 🔴 EXIT       | TXT             | $     78.66 | Below 40W EMA
+2026-12-19 03:55:36 | INFO | 🟢 HOLD_ADD   | TMO             | $    712.39 | Above all weekly EMAs
+2026-12-19 03:55:38 | INFO | 🔴 EXIT       | TJX             | $    140.01 | Below 40W EMA
+2026-12-19 03:55:40 | INFO | 🟢 HOLD_ADD   | TKO             | $    212.88 | Above all weekly EMAs
+2026-12-19 03:55:42 | INFO | 🔴 EXIT       | TSCO            | $     35.46 | Below 40W EMA
+2026-12-19 03:55:44 | INFO | 🔴 EXIT       | TT              | $    396.30 | Below 40W EMA
+2026-12-19 03:55:46 | INFO | 🟡 WAIT       | TDG             | $   1268.50 | EMAs converging, no breakout yet
+2026-12-19 03:55:48 | INFO | 🟣 FADING     | TRV             | $    380.27 | Below 10W EMA - momentum fading
+2026-12-19 03:55:50 | INFO | 🔴 EXIT       | TRMB            | $     56.39 | Below 40W EMA
+2026-12-19 03:55:53 | INFO | 🔴 EXIT       | TFC             | $     42.10 | Below 40W EMA
+2026-12-19 03:55:55 | INFO | 🔴 EXIT       | TWLO            | $    168.91 | Below 40W EMA
+2026-12-19 03:55:57 | INFO | 🟢 HOLD_ADD   | TYL             | $    407.79 | Above all weekly EMAs
+2026-12-19 03:55:59 | INFO | 🟢 HOLD_ADD   | TSN             | $     62.48 | Above all weekly EMAs
+2026-12-19 03:56:01 | INFO | 🔴 EXIT       | USB             | $     52.40 | Broke support with EMAs converging
+2026-12-19 03:56:03 | INFO | 🔴 EXIT       | UBER            | $     59.83 | Below 40W EMA
+2026-12-19 03:56:05 | INFO | 🟡 WAIT       | UDR             | $     37.07 | EMAs converging, no breakout yet
+2026-12-19 03:56:07 | INFO | 🟢 HOLD_ADD   | ULTA            | $    635.37 | Above all weekly EMAs
+2026-12-19 03:56:10 | INFO | 🟠 CAUTIOUS   | UNP             | $    281.92 | Below 20W EMA
+2026-12-19 03:56:12 | INFO | 🟡 WAIT       | UAL             | $    106.82 | EMAs converging, no breakout yet
+2026-12-19 03:56:14 | INFO | 🟢 HOLD_ADD   | UPS             | $    109.90 | Above all weekly EMAs
+2026-12-19 03:56:16 | INFO | 🟢 HOLD_ADD   | URI             | $   1103.70 | Above all weekly EMAs
+2026-12-19 03:56:18 | INFO | 🟡 WAIT       | UNH             | $    347.28 | EMAs converging, no breakout yet
+2026-12-19 03:56:20 | INFO | 🟡 WAIT       | UHS             | $    187.34 | EMAs converging, no breakout yet
+2026-12-19 03:56:22 | INFO | 🟣 FADING     | VLO             | $    357.36 | Below 10W EMA - momentum fading
+2026-12-19 03:56:24 | INFO | 🟣 FADING     | VEEV            | $    270.53 | Below 10W EMA - momentum fading
+2026-12-19 03:56:26 | INFO | 🟡 WAIT       | VTR             | $     89.71 | EMAs converging, no breakout yet
+2026-12-19 03:56:29 | INFO | 🟢 HOLD_ADD   | VLTO            | $    115.45 | Above all weekly EMAs
+2026-12-19 03:56:31 | INFO | 🟢 HOLD_ADD   | VRSN            | $    330.67 | Above all weekly EMAs
+2026-12-19 03:56:33 | INFO | 🟡 WAIT       | VRSK            | $    206.91 | EMAs converging, no breakout yet
+2026-12-19 03:56:35 | INFO | 🟢 HOLD_ADD   | VZ              | $     50.11 | Above all weekly EMAs
+2026-12-19 03:56:37 | INFO | 🟣 FADING     | VRTX            | $    524.96 | Below 10W EMA - momentum fading
+2026-12-19 03:56:39 | INFO | 🔴 EXIT       | VRT             | $    191.81 | Below 40W EMA
+2026-12-19 03:56:41 | INFO | 🟢 HOLD_ADD   | VTRS            | $     19.74 | Above all weekly EMAs
+2026-12-19 03:56:43 | INFO | 🔴 EXIT       | VICI            | $     23.48 | Below 40W EMA
+2026-12-19 03:56:46 | INFO | 🟢 HOLD_ADD   | V               | $    428.21 | Above all weekly EMAs
+2026-12-19 03:56:48 | INFO | 🔴 EXIT       | VST             | $    139.86 | Below 40W EMA
+2026-12-19 03:56:50 | INFO | 🟡 WAIT       | VMRK            | $     65.72 | EMAs converging, no breakout yet
+2026-12-19 03:56:52 | INFO | 🟡 WAIT       | VMC             | $    276.44 | EMAs converging, no breakout yet
+2026-12-19 03:56:54 | WARNING | VYLR: Insufficient data for analysis
+2026-12-19 03:56:56 | INFO | 🟣 FADING     | WRB             | $     72.42 | Below 10W EMA - momentum fading
+2026-12-19 03:56:58 | INFO | 🟢 HOLD_ADD   | GWW             | $   1427.24 | Above all weekly EMAs
+2026-12-19 03:57:00 | INFO | 🟠 CAUTIOUS   | WAB             | $    282.62 | Below 20W EMA
+2026-12-19 03:57:03 | INFO | 🟣 FADING     | WMT             | $    121.78 | Below 10W EMA - momentum fading
+2026-12-19 03:57:05 | INFO | 🟢 HOLD_ADD   | DIS             | $    129.12 | Above all weekly EMAs
+2026-12-19 03:57:07 | INFO | 🟢 HOLD_ADD   | WM              | $    236.37 | Above all weekly EMAs
+2026-12-19 03:57:09 | INFO | 🟢 HOLD_ADD   | WAT             | $    483.29 | Above all weekly EMAs
+2026-12-19 03:57:11 | INFO | 🟢 HOLD_ADD   | WEC             | $    114.63 | Above all weekly EMAs
+2026-12-19 03:57:13 | INFO | 🟡 WAIT       | WFC             | $     78.40 | EMAs converging, no breakout yet
+2026-12-19 03:57:16 | INFO | 🟢 HOLD_ADD   | WELL            | $    253.47 | Above all weekly EMAs
+2026-12-19 03:57:18 | INFO | 🟣 FADING     | WST             | $    376.83 | Below 10W EMA - momentum fading
+2026-12-19 03:57:20 | INFO | 🔴 EXIT       | WDC             | $    365.10 | Below 40W EMA
+2026-12-19 03:57:22 | INFO | 🔴 EXIT       | WY              | $     18.98 | Below 40W EMA
+2026-12-19 03:57:24 | INFO | 🔴 EXIT       | WSM             | $    182.16 | Below 40W EMA
+2026-12-19 03:57:26 | INFO | 🟡 WAIT       | WMB             | $     72.11 | EMAs converging, no breakout yet
+2026-12-19 03:57:28 | INFO | 🟢 HOLD_ADD   | WTW             | $    345.12 | Above all weekly EMAs
+2026-12-19 03:57:30 | INFO | 🔴 EXIT       | WDAY            | $    164.01 | Broke support with EMAs converging
+2026-12-19 03:57:33 | INFO | 🔴 EXIT       | WYNN            | $     81.77 | Below 40W EMA
+2026-12-19 03:57:35 | INFO | 🟡 WAIT       | XEL             | $     77.96 | EMAs converging, no breakout yet
+2026-12-19 03:57:37 | INFO | 🔴 EXIT       | XYL             | $     94.58 | Below 40W EMA
+2026-12-19 03:57:39 | INFO | 🟢 HOLD_ADD   | YUM             | $    165.65 | Above all weekly EMAs
+2026-12-19 03:57:41 | INFO | 🟠 CAUTIOUS   | ZBRA            | $    328.80 | Below 20W EMA
+2026-12-19 03:57:43 | INFO | 🟢 HOLD_ADD   | ZBH             | $    103.70 | Above all weekly EMAs
+2026-12-19 03:57:45 | INFO | 🔴 EXIT       | ZTS             | $     80.33 | Below 40W EMA
+2026-12-19 03:57:45 | INFO | ==================================================
+2026-12-19 03:57:45 | INFO | SCAN COMPLETE
+2026-12-19 03:57:45 | INFO | Total: 500 | Errors: 3
+2026-12-19 03:57:45 | INFO | EXIT: 156
+2026-12-19 03:57:45 | INFO | BULLISH: 2
+2026-12-19 03:57:45 | INFO | WAIT: 140
+2026-12-19 03:57:45 | INFO | CAUTIOUS: 30
+2026-12-19 03:57:45 | INFO | FADING: 36
+2026-12-19 03:57:45 | INFO | HOLD_ADD: 136
+2026-12-19 03:57:45 | INFO | 
+Checking for previous log to generate Actionable Report...
+2026-12-19 03:57:45 | INFO | Comparing current run against previous run: 2026-12-12_USA.log
+2026-12-19 03:57:45 | INFO | Action report generated at: /home/runner/work/ema-tracker/ema-tracker/actions/2026-12-19_USA-ACTIONS.csv
