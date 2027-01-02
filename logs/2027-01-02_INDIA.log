@@ -1,0 +1,518 @@
+2027-01-02 04:19:20 | INFO | Fetching NIFTY 500 stocks from NSE API
+2027-01-02 04:19:20 | INFO | Fetching NIFTY 500 stocks list from NSE archives CSV: https://archives.nseindia.com/content/indices/ind_nifty500list.csv
+2027-01-02 04:19:20 | INFO | NSE fetch success for NIFTY 500 from archives CSV: 500 symbols
+2027-01-02 04:19:20 | INFO | NIFTY 500 source: NSE live list (500 stocks)
+2027-01-02 04:19:23 | INFO | 🟢 HOLD_ADD   | 360ONE          | ₹   1292.00 | Above all weekly EMAs
+2027-01-02 04:19:25 | INFO | 🟢 HOLD_ADD   | ABB             | ₹   7505.00 | Above all weekly EMAs
+2027-01-02 04:19:27 | INFO | 🔴 EXIT       | ACC             | ₹   1046.00 | Below 40W EMA
+2027-01-02 04:19:29 | INFO | 🟣 FADING     | ACMESOLAR       | ₹    404.85 | Below 10W EMA - momentum fading
+2027-01-02 04:19:31 | INFO | 🔴 EXIT       | AIAENG          | ₹   3089.20 | Below 40W EMA
+2027-01-02 04:19:33 | INFO | 🔴 EXIT       | APLAPOLLO       | ₹   1538.00 | Below 40W EMA
+2027-01-02 04:19:35 | INFO | 🟡 WAIT       | AUBANK          | ₹    968.80 | EMAs converging, no breakout yet
+2027-01-02 04:19:38 | INFO | 🔴 EXIT       | AWL             | ₹    156.82 | Below 40W EMA
+2027-01-02 04:19:40 | INFO | 🔴 EXIT       | AADHARHFC       | ₹    401.75 | Below 40W EMA
+2027-01-02 04:19:42 | INFO | 🟡 WAIT       | AARTIIND        | ₹    434.95 | EMAs converging, no breakout yet
+2027-01-02 04:19:44 | INFO | 🔴 EXIT       | AAVAS           | ₹   1142.10 | Below 40W EMA
+2027-01-02 04:19:46 | INFO | 🟡 WAIT       | ABBOTINDIA      | ₹  27360.00 | EMAs converging, no breakout yet
+2027-01-02 04:19:48 | INFO | 🟢 HOLD_ADD   | ACE             | ₹   1335.10 | Above all weekly EMAs
+2027-01-02 04:19:50 | INFO | 🟢 HOLD_ADD   | ACUTAAS         | ₹   4312.00 | Above all weekly EMAs
+2027-01-02 04:19:52 | INFO | 🟡 WAIT       | ADANIENSOL      | ₹   1236.00 | EMAs converging, no breakout yet
+2027-01-02 04:19:54 | INFO | 🔴 EXIT       | ADANIENT        | ₹   2237.00 | Below 40W EMA
+2027-01-02 04:19:57 | INFO | 🔴 EXIT       | ADANIGREEN      | ₹   1063.00 | Below 40W EMA
+2027-01-02 04:19:59 | INFO | 🟣 FADING     | ADANIPORTS      | ₹   1817.90 | Below 10W EMA - momentum fading
+2027-01-02 04:20:01 | INFO | 🟡 WAIT       | ADANIPOWER      | ₹    187.09 | EMAs converging, no breakout yet
+2027-01-02 04:20:03 | INFO | 🔴 EXIT       | ATGL            | ₹    452.15 | Below 40W EMA
+2027-01-02 04:20:05 | INFO | 🟢 HOLD_ADD   | ABCAPITAL       | ₹    411.85 | Above all weekly EMAs
+2027-01-02 04:20:07 | INFO | 🔴 EXIT       | ABREL           | ₹   1230.70 | Below 40W EMA
+2027-01-02 04:20:09 | INFO | 🔴 EXIT       | ABSLAMC         | ₹    926.40 | Below 40W EMA
+2027-01-02 04:20:11 | INFO | 🟢 HOLD_ADD   | CPPLUS          | ₹   4495.10 | Above all weekly EMAs
+2027-01-02 04:20:13 | INFO | 🟢 HOLD_ADD   | AEGISLOG        | ₹   1670.30 | Above all weekly EMAs
+2027-01-02 04:20:15 | INFO | 🟢 HOLD_ADD   | AEGISVOPAK      | ₹    315.00 | Above all weekly EMAs
+2027-01-02 04:20:18 | INFO | 🟢 HOLD_ADD   | AETHER          | ₹   2150.50 | Above all weekly EMAs
+2027-01-02 04:20:20 | INFO | 🔴 EXIT       | AFCONS          | ₹    171.07 | Below 40W EMA
+2027-01-02 04:20:22 | INFO | 🟡 WAIT       | AFFLE           | ₹   1681.10 | EMAs converging, no breakout yet
+2027-01-02 04:20:24 | INFO | 🟡 WAIT       | AJANTPHARM      | ₹   3265.40 | EMAs converging, no breakout yet
+2027-01-02 04:20:26 | INFO | 🟡 WAIT       | ALKEM           | ₹   5275.00 | EMAs converging, no breakout yet
+2027-01-02 04:20:28 | INFO | 🟢 HOLD_ADD   | ABDL            | ₹    839.70 | Above all weekly EMAs
+2027-01-02 04:20:30 | INFO | 🔴 EXIT       | ARE&M           | ₹    699.95 | Below 40W EMA
+2027-01-02 04:20:32 | INFO | 🔴 EXIT       | AMBER           | ₹   6058.00 | Below 40W EMA
+2027-01-02 04:20:34 | INFO | 🔴 EXIT       | AMBUJACEM       | ₹    321.85 | Below 40W EMA
+2027-01-02 04:20:37 | INFO | 🟢 HOLD_ADD   | ANANDRATHI      | ₹   2475.00 | Above all weekly EMAs
+2027-01-02 04:20:39 | INFO | 🔴 EXIT       | ANANTRAJ        | ₹    386.45 | Below 40W EMA
+2027-01-02 04:20:41 | INFO | 🟢 HOLD_ADD   | ANGELONE        | ₹    394.60 | Above all weekly EMAs
+2027-01-02 04:20:43 | INFO | 🟢 HOLD_ADD   | ANTHEM          | ₹   1041.10 | Above all weekly EMAs
+2027-01-02 04:20:45 | INFO | 🟣 FADING     | ANURAS          | ₹   1306.20 | Below 10W EMA - momentum fading
+2027-01-02 04:20:47 | INFO | 🟠 CAUTIOUS   | APARINDS        | ₹  14470.00 | Below 20W EMA
+2027-01-02 04:20:49 | INFO | 🟢 HOLD_ADD   | APOLLOHOSP      | ₹   9628.50 | Above all weekly EMAs
+2027-01-02 04:20:51 | INFO | 🟡 WAIT       | APOLLOTYRE      | ₹    433.20 | EMAs converging, no breakout yet
+2027-01-02 04:20:53 | INFO | 🔴 EXIT       | APTUS           | ₹    164.24 | Below 40W EMA
+2027-01-02 04:20:56 | INFO | 🟢 HOLD_ADD   | ASAHIINDIA      | ₹   1168.80 | Above all weekly EMAs
+2027-01-02 04:20:58 | INFO | 🔴 EXIT       | ASHOKLEY        | ₹    134.47 | Below 40W EMA
+2027-01-02 04:21:00 | INFO | 🟡 WAIT       | ASIANPAINT      | ₹   2451.00 | EMAs converging, no breakout yet
+2027-01-02 04:21:02 | INFO | 🟢 HOLD_ADD   | ASTERDM         | ₹    843.35 | Above all weekly EMAs
+2027-01-02 04:21:04 | INFO | 🔴 EXIT       | ASTRAL          | ₹   1087.60 | Below 40W EMA
+2027-01-02 04:21:06 | INFO | 🟢 HOLD_ADD   | ATHERENERG      | ₹   2104.00 | Above all weekly EMAs
+2027-01-02 04:21:08 | INFO | 🔴 EXIT       | ATUL            | ₹   4816.30 | Below 40W EMA
+2027-01-02 04:21:10 | INFO | 🟢 HOLD_ADD   | AUROPHARMA      | ₹   1913.20 | Above all weekly EMAs
+2027-01-02 04:21:13 | INFO | 🟡 WAIT       | AIIL            | ₹    487.40 | EMAs converging, no breakout yet
+2027-01-02 04:21:15 | INFO | 🔴 EXIT       | AVANTIFEED      | ₹    756.25 | Below 40W EMA
+2027-01-02 04:21:17 | INFO | 🔴 EXIT       | DMART           | ₹   3486.50 | Below 40W EMA
+2027-01-02 04:21:19 | INFO | 🟢 HOLD_ADD   | AXISBANK        | ₹   1423.20 | Above all weekly EMAs
+2027-01-02 04:21:21 | INFO | 🟠 CAUTIOUS   | AZAD            | ₹   2554.50 | Below 20W EMA
+2027-01-02 04:21:23 | INFO | 🟢 HOLD_ADD   | BEML            | ₹   2528.50 | Above all weekly EMAs
+2027-01-02 04:21:25 | INFO | 🟢 HOLD_ADD   | BLS             | ₹    270.90 | Above all weekly EMAs
+2027-01-02 04:21:27 | INFO | 🟢 HOLD_ADD   | BSE             | ₹   4170.00 | Above all weekly EMAs
+2027-01-02 04:21:28 | ERROR | $BAGMANE.NS: possibly delisted; no timezone found
+2027-01-02 04:21:30 | WARNING | No data returned for BAGMANE
+2027-01-02 04:21:32 | INFO | 🟡 WAIT       | BAJAJ-AUTO      | ₹  10845.00 | EMAs converging, no breakout yet
+2027-01-02 04:21:34 | INFO | 🟢 HOLD_ADD   | BAJFINANCE      | ₹   1102.00 | Above all weekly EMAs
+2027-01-02 04:21:36 | INFO | 🟡 WAIT       | BAJAJFINSV      | ₹   1804.90 | EMAs converging, no breakout yet
+2027-01-02 04:21:38 | INFO | 🟢 HOLD_ADD   | BAJAJHLDNG      | ₹  11738.00 | Above all weekly EMAs
+2027-01-02 04:21:40 | INFO | 🔴 EXIT       | BAJAJHFL        | ₹     77.07 | Below 40W EMA
+2027-01-02 04:21:42 | INFO | 🟡 WAIT       | BALKRISIND      | ₹   2193.60 | EMAs converging, no breakout yet
+2027-01-02 04:21:44 | INFO | 🟢 HOLD_ADD   | BALRAMCHIN      | ₹    681.90 | Above all weekly EMAs
+2027-01-02 04:21:47 | INFO | 🔴 EXIT       | BANDHANBNK      | ₹    148.05 | Below 40W EMA
+2027-01-02 04:21:49 | INFO | 🟢 HOLD_ADD   | BANKBARODA      | ₹    286.80 | Above all weekly EMAs
+2027-01-02 04:21:51 | INFO | 🟢 HOLD_ADD   | BANKINDIA       | ₹    160.55 | Above all weekly EMAs
+2027-01-02 04:21:53 | INFO | 🟠 CAUTIOUS   | MAHABANK        | ₹     85.40 | Below 20W EMA
+2027-01-02 04:21:55 | INFO | 🔴 EXIT       | BATAINDIA       | ₹    556.15 | Below 40W EMA
+2027-01-02 04:21:57 | INFO | 🟢 HOLD_ADD   | BELRISE         | ₹    277.75 | Above all weekly EMAs
+2027-01-02 04:21:59 | INFO | 🔴 EXIT       | BERGEPAINT      | ₹    423.10 | Below 40W EMA
+2027-01-02 04:22:01 | INFO | 🔴 EXIT       | BHARATCOAL      | ₹     29.33 | Below 40W EMA
+2027-01-02 04:22:03 | INFO | 🔴 EXIT       | BDL             | ₹   1067.00 | Below 40W EMA
+2027-01-02 04:22:06 | INFO | 🟡 WAIT       | BEL             | ₹    404.75 | EMAs converging, no breakout yet
+2027-01-02 04:22:08 | INFO | 🟡 WAIT       | BHARATFORG      | ₹   1833.30 | EMAs converging, no breakout yet
+2027-01-02 04:22:10 | INFO | 🟣 FADING     | BHEL            | ₹    430.00 | Below 10W EMA - momentum fading
+2027-01-02 04:22:12 | INFO | 🟡 WAIT       | BPCL            | ₹    288.80 | EMAs converging, no breakout yet
+2027-01-02 04:22:14 | INFO | 🟡 WAIT       | BHARTIARTL      | ₹   1963.10 | EMAs converging, no breakout yet
+2027-01-02 04:22:16 | INFO | 🟡 WAIT       | BHARTIHEXA      | ₹   1449.70 | EMAs converging, no breakout yet
+2027-01-02 04:22:18 | INFO | 🟢 HOLD_ADD   | GROWW           | ₹    248.95 | Above all weekly EMAs
+2027-01-02 04:22:20 | INFO | 🟡 WAIT       | BIOCON          | ₹    427.45 | EMAs converging, no breakout yet
+2027-01-02 04:22:22 | INFO | 🔴 EXIT       | BSOFT           | ₹    260.60 | Below 40W EMA
+2027-01-02 04:22:25 | INFO | 🟢 HOLD_ADD   | BBOX            | ₹   1051.10 | Above all weekly EMAs
+2027-01-02 04:22:27 | INFO | 🟡 WAIT       | BLUESTARCO      | ₹   1549.00 | EMAs converging, no breakout yet
+2027-01-02 04:22:29 | INFO | 🟢 HOLD_ADD   | BOSCHLTD        | ₹   2880.00 | Above all weekly EMAs
+2027-01-02 04:22:31 | INFO | 🔴 EXIT       | FIRSTCRY        | ₹    157.34 | Below 40W EMA
+2027-01-02 04:22:33 | INFO | 🟡 WAIT       | BRIGADE         | ₹    545.30 | EMAs converging, no breakout yet
+2027-01-02 04:22:35 | INFO | 🔴 EXIT       | BRITANNIA       | ₹   4599.00 | Below 40W EMA
+2027-01-02 04:22:37 | INFO | 🟡 WAIT       | BIRET           | ₹    320.93 | EMAs converging, no breakout yet
+2027-01-02 04:22:39 | INFO | 🔴 EXIT       | CCL             | ₹    923.35 | Below 40W EMA
+2027-01-02 04:22:42 | INFO | 🔴 EXIT       | CESC            | ₹    122.94 | Below 40W EMA
+2027-01-02 04:22:44 | INFO | 🟡 WAIT       | CGPOWER         | ₹    749.90 | EMAs converging, no breakout yet
+2027-01-02 04:22:46 | INFO | 🔴 EXIT       | CIEINDIA        | ₹    379.25 | Below 40W EMA
+2027-01-02 04:22:48 | INFO | 🔴 EXIT       | CRISIL          | ₹   3840.10 | Below 40W EMA
+2027-01-02 04:22:50 | INFO | 🔴 EXIT       | CANFINHOME      | ₹    739.55 | Below 40W EMA
+2027-01-02 04:22:52 | INFO | 🟡 WAIT       | CANBK           | ₹    120.53 | EMAs converging, no breakout yet
+2027-01-02 04:22:54 | INFO | 🔴 EXIT       | CANHLIFE        | ₹    118.42 | Below 40W EMA
+2027-01-02 04:22:56 | INFO | 🔴 EXIT       | CAPLIPOINT      | ₹   1987.80 | Below 40W EMA
+2027-01-02 04:22:58 | INFO | 🟢 HOLD_ADD   | CGCL            | ₹    234.40 | Above all weekly EMAs
+2027-01-02 04:23:01 | INFO | 🟡 WAIT       | CARBORUNIV      | ₹   1062.40 | EMAs converging, no breakout yet
+2027-01-02 04:23:03 | INFO | 🟡 WAIT       | CARTRADE        | ₹   2373.00 | EMAs converging, no breakout yet
+2027-01-02 04:23:05 | INFO | 🟡 WAIT       | CASTROLIND      | ₹    190.21 | EMAs converging, no breakout yet
+2027-01-02 04:23:07 | INFO | 🟡 WAIT       | CEATLTD         | ₹   3398.50 | EMAs converging, no breakout yet
+2027-01-02 04:23:09 | INFO | 🟢 HOLD_ADD   | CEMPRO          | ₹   1324.50 | Above all weekly EMAs
+2027-01-02 04:23:11 | INFO | 🟡 WAIT       | CENTRALBK       | ₹     31.58 | EMAs converging, no breakout yet
+2027-01-02 04:23:13 | INFO | 🟡 WAIT       | CDSL            | ₹   1341.30 | EMAs converging, no breakout yet
+2027-01-02 04:23:15 | WARNING | CMPDI: Insufficient data for analysis
+2027-01-02 04:23:17 | INFO | 🔴 EXIT       | CHAMBLFERT      | ₹    318.75 | Below 40W EMA
+2027-01-02 04:23:20 | INFO | 🔴 EXIT       | CHENNPETRO      | ₹   1145.70 | Below 40W EMA
+2027-01-02 04:23:22 | INFO | 🟡 WAIT       | CHOICEIN        | ₹    360.40 | EMAs converging, no breakout yet
+2027-01-02 04:23:24 | INFO | 🔴 EXIT       | CHOLAHLDNG      | ₹   1329.60 | Below 40W EMA
+2027-01-02 04:23:26 | INFO | 🟡 WAIT       | CHOLAFIN        | ₹   1742.70 | EMAs converging, no breakout yet
+2027-01-02 04:23:28 | INFO | 🟢 HOLD_ADD   | CIPLA           | ₹   1482.10 | Above all weekly EMAs
+2027-01-02 04:23:30 | INFO | 🟡 WAIT       | CUB             | ₹    192.80 | EMAs converging, no breakout yet
+2027-01-02 04:23:32 | WARNING | CLEANMAX: Insufficient data for analysis
+2027-01-02 04:23:34 | INFO | 🔴 EXIT       | CLEAN           | ₹    612.40 | Below 40W EMA
+2027-01-02 04:23:36 | INFO | 🟡 WAIT       | COALINDIA       | ₹    390.00 | EMAs converging, no breakout yet
+2027-01-02 04:23:39 | INFO | 🔴 EXIT       | COCHINSHIP      | ₹   1044.50 | Below 40W EMA
+2027-01-02 04:23:41 | INFO | 🟢 HOLD_ADD   | COFORGE         | ₹   2271.20 | Above all weekly EMAs
+2027-01-02 04:23:43 | INFO | 🟢 HOLD_ADD   | COHANCE         | ₹    593.50 | Above all weekly EMAs
+2027-01-02 04:23:45 | INFO | 🔴 EXIT       | COLPAL          | ₹   1588.20 | Below 40W EMA
+2027-01-02 04:23:47 | INFO | 🟡 WAIT       | CAMS            | ₹    701.45 | EMAs converging, no breakout yet
+2027-01-02 04:23:49 | INFO | 🔴 EXIT       | CONCORDBIO      | ₹    574.80 | Below 40W EMA
+2027-01-02 04:23:51 | INFO | 🔴 EXIT       | CONCOR          | ₹    387.00 | Below 40W EMA
+2027-01-02 04:23:53 | INFO | 🟡 WAIT       | COROMANDEL      | ₹   1953.60 | EMAs converging, no breakout yet
+2027-01-02 04:23:55 | INFO | 🟢 HOLD_ADD   | CRAFTSMAN       | ₹  13788.00 | Above all weekly EMAs
+2027-01-02 04:23:58 | INFO | 🔴 EXIT       | CREDITACC       | ₹    892.85 | Below 40W EMA
+2027-01-02 04:24:00 | INFO | 🔴 EXIT       | CROMPTON        | ₹    220.00 | Below 40W EMA
+2027-01-02 04:24:02 | INFO | 🔴 EXIT       | CUMMINSIND      | ₹   4191.90 | Below 40W EMA
+2027-01-02 04:24:04 | INFO | 🔴 EXIT       | CUPID           | ₹    210.21 | Below 40W EMA
+2027-01-02 04:24:06 | INFO | 🟢 HOLD_ADD   | CYIENT          | ₹   1432.00 | Above all weekly EMAs
+2027-01-02 04:24:08 | INFO | 🟢 HOLD_ADD   | DLF             | ₹    780.00 | Above all weekly EMAs
+2027-01-02 04:24:10 | INFO | 🟡 WAIT       | DOMS            | ₹   2100.70 | EMAs converging, no breakout yet
+2027-01-02 04:24:12 | INFO | 🔴 EXIT       | DABUR           | ₹    372.20 | Below 40W EMA
+2027-01-02 04:24:15 | INFO | 🔴 EXIT       | DALBHARAT       | ₹   1323.40 | Below 40W EMA
+2027-01-02 04:24:17 | INFO | 🟢 HOLD_ADD   | DATAPATTNS      | ₹   5065.00 | Above all weekly EMAs
+2027-01-02 04:24:19 | INFO | 🟡 WAIT       | DEEPAKFERT      | ₹   1346.60 | EMAs converging, no breakout yet
+2027-01-02 04:24:21 | INFO | 🟡 WAIT       | DEEPAKNTR       | ₹   1623.40 | EMAs converging, no breakout yet
+2027-01-02 04:24:23 | INFO | 🟡 WAIT       | DELHIVERY       | ₹    430.15 | EMAs converging, no breakout yet
+2027-01-02 04:24:25 | INFO | 🟡 WAIT       | DEVYANI         | ₹    122.26 | EMAs converging, no breakout yet
+2027-01-02 04:24:27 | WARNING | DHOOTTRANS: Insufficient data for analysis
+2027-01-02 04:24:29 | INFO | 🟢 HOLD_ADD   | DIVISLAB        | ₹  13097.00 | Above all weekly EMAs
+2027-01-02 04:24:31 | INFO | 🟡 WAIT       | DIXON           | ₹  11670.00 | EMAs converging, no breakout yet
+2027-01-02 04:24:33 | INFO | 🟣 FADING     | LALPATHLAB      | ₹   1962.50 | Below 10W EMA - momentum fading
+2027-01-02 04:24:36 | INFO | 🟠 CAUTIOUS   | DRREDDY         | ₹   1313.80 | Below 20W EMA
+2027-01-02 04:24:38 | INFO | 🔴 EXIT       | EIDPARRY        | ₹    612.85 | Below 40W EMA
+2027-01-02 04:24:40 | INFO | 🟢 HOLD_ADD   | EIHOTEL         | ₹    351.35 | Above all weekly EMAs
+2027-01-02 04:24:42 | INFO | 🟡 WAIT       | EMBASSY         | ₹    422.04 | EMAs converging, no breakout yet
+2027-01-02 04:24:44 | INFO | 🟢 HOLD_ADD   | EICHERMOT       | ₹   8846.00 | Above all weekly EMAs
+2027-01-02 04:24:46 | INFO | 🔴 EXIT       | ELECON          | ₹    401.35 | Below 40W EMA
+2027-01-02 04:24:48 | INFO | 🟡 WAIT       | ELGIEQUIP       | ₹    530.30 | EMAs converging, no breakout yet
+2027-01-02 04:24:50 | INFO | ✅ BULLISH    | EMAMILTD        | ₹    449.85 | Resistance breakout with EMAs converging
+2027-01-02 04:24:53 | INFO | 🟢 HOLD_ADD   | EMCURE          | ₹   2218.10 | Above all weekly EMAs
+2027-01-02 04:24:55 | INFO | 🔴 EXIT       | EMMVEE          | ₹    223.79 | Below 40W EMA
+2027-01-02 04:24:57 | INFO | 🟢 HOLD_ADD   | ENDURANCE       | ₹   3151.30 | Above all weekly EMAs
+2027-01-02 04:24:59 | INFO | 🟢 HOLD_ADD   | ENGINERSIN      | ₹    341.25 | Above all weekly EMAs
+2027-01-02 04:25:01 | INFO | 🔴 EXIT       | ESCORTS         | ₹   2458.70 | Below 40W EMA
+2027-01-02 04:25:03 | INFO | 🟢 HOLD_ADD   | ETERNAL         | ₹    417.95 | Above all weekly EMAs
+2027-01-02 04:25:05 | INFO | 🟡 WAIT       | EXIDEIND        | ₹    407.60 | EMAs converging, no breakout yet
+2027-01-02 04:25:07 | INFO | 🟢 HOLD_ADD   | NYKAA           | ₹    388.25 | Above all weekly EMAs
+2027-01-02 04:25:09 | INFO | 🟠 CAUTIOUS   | FEDERALBNK      | ₹    341.20 | Below 20W EMA
+2027-01-02 04:25:12 | INFO | 🔴 EXIT       | FACT            | ₹    750.95 | Below 40W EMA
+2027-01-02 04:25:14 | INFO | 🔴 EXIT       | FINCABLES       | ₹    969.10 | Below 40W EMA
+2027-01-02 04:25:16 | INFO | 🟡 WAIT       | FSL             | ₹    280.55 | EMAs converging, no breakout yet
+2027-01-02 04:25:18 | INFO | 🔴 EXIT       | FIVESTAR        | ₹    360.10 | Below 40W EMA
+2027-01-02 04:25:20 | INFO | 🟢 HOLD_ADD   | FORCEMOT        | ₹  28100.00 | Above all weekly EMAs
+2027-01-02 04:25:22 | INFO | 🟡 WAIT       | FORTIS          | ₹    913.20 | EMAs converging, no breakout yet
+2027-01-02 04:25:24 | WARNING | FRACTAL: Insufficient data for analysis
+2027-01-02 04:25:26 | INFO | 🟣 FADING     | GAIL            | ₹    179.00 | Below 10W EMA - momentum fading
+2027-01-02 04:25:28 | INFO | 🟡 WAIT       | GVT&D           | ₹   3935.00 | EMAs converging, no breakout yet
+2027-01-02 04:25:31 | INFO | 🟡 WAIT       | GMRAIRPORT      | ₹     90.50 | EMAs converging, no breakout yet
+2027-01-02 04:25:33 | INFO | 🟢 HOLD_ADD   | GABRIEL         | ₹   1545.60 | Above all weekly EMAs
+2027-01-02 04:25:35 | INFO | 🔴 EXIT       | GALLANTT        | ₹    526.65 | Below 40W EMA
+2027-01-02 04:25:37 | INFO | 🔴 EXIT       | GRSE            | ₹   2101.60 | Below 40W EMA
+2027-01-02 04:25:39 | INFO | 🔴 EXIT       | GICRE           | ₹    309.85 | Below 40W EMA
+2027-01-02 04:25:41 | INFO | 🔴 EXIT       | GILLETTE        | ₹   7067.50 | Below 40W EMA
+2027-01-02 04:25:43 | INFO | 🟢 HOLD_ADD   | GLAND           | ₹   3378.30 | Above all weekly EMAs
+2027-01-02 04:25:45 | INFO | 🟢 HOLD_ADD   | GLAXO           | ₹   2876.20 | Above all weekly EMAs
+2027-01-02 04:25:47 | INFO | 🟢 HOLD_ADD   | GLENMARK        | ₹   3374.70 | Above all weekly EMAs
+2027-01-02 04:25:50 | INFO | 🟢 HOLD_ADD   | MEDANTA         | ₹   1584.50 | Above all weekly EMAs
+2027-01-02 04:25:52 | INFO | 🔴 EXIT       | GPIL            | ₹    198.47 | Below 40W EMA
+2027-01-02 04:25:54 | INFO | 🔴 EXIT       | GODFRYPHLP      | ₹   1580.00 | Below 40W EMA
+2027-01-02 04:25:56 | INFO | 🔴 EXIT       | GODREJCP        | ₹    841.90 | Below 40W EMA
+2027-01-02 04:25:58 | INFO | 🟡 WAIT       | GODREJIND       | ₹   1026.60 | EMAs converging, no breakout yet
+2027-01-02 04:26:00 | INFO | 🟡 WAIT       | GODREJPROP      | ₹   1765.80 | EMAs converging, no breakout yet
+2027-01-02 04:26:02 | INFO | 🟠 CAUTIOUS   | GRANULES        | ₹    818.15 | Below 20W EMA
+2027-01-02 04:26:05 | INFO | 🟣 FADING     | GRAPHITE        | ₹    768.85 | Below 10W EMA - momentum fading
+2027-01-02 04:26:07 | INFO | 🟡 WAIT       | GRASIM          | ₹   3132.00 | EMAs converging, no breakout yet
+2027-01-02 04:26:09 | INFO | 🔴 EXIT       | GRAVITA         | ₹   1350.80 | Below 40W EMA
+2027-01-02 04:26:11 | INFO | 🟠 CAUTIOUS   | GESHIP          | ₹   1489.40 | Below 20W EMA
+2027-01-02 04:26:13 | INFO | 🟢 HOLD_ADD   | FLUOROCHEM      | ₹   5592.00 | Above all weekly EMAs
+2027-01-02 04:26:15 | INFO | 🔴 EXIT       | GMDCLTD         | ₹    425.20 | Below 40W EMA
+2027-01-02 04:26:17 | INFO | 🟡 WAIT       | HBLENGINE       | ₹    743.00 | EMAs converging, no breakout yet
+2027-01-02 04:26:19 | INFO | 🟣 FADING     | HCLTECH         | ₹   1418.00 | Below 10W EMA - momentum fading
+2027-01-02 04:26:21 | INFO | 🔴 EXIT       | HDBFS           | ₹    476.15 | Below 40W EMA
+2027-01-02 04:26:24 | INFO | 🟡 WAIT       | HDFCAMC         | ₹   2677.00 | EMAs converging, no breakout yet
+2027-01-02 04:26:26 | INFO | 🟢 HOLD_ADD   | HDFCBANK        | ₹    842.50 | Above all weekly EMAs
+2027-01-02 04:26:28 | INFO | 🟡 WAIT       | HDFCLIFE        | ₹    575.00 | EMAs converging, no breakout yet
+2027-01-02 04:26:30 | INFO | 🔴 EXIT       | HFCL            | ₹    163.70 | Below 40W EMA
+2027-01-02 04:26:32 | INFO | 🔴 EXIT       | HAVELLS         | ₹   1029.00 | Below 40W EMA
+2027-01-02 04:26:34 | INFO | 🟡 WAIT       | HEROMOTOCO      | ₹   5260.00 | EMAs converging, no breakout yet
+2027-01-02 04:26:36 | INFO | 🔴 EXIT       | HEXT            | ₹    456.90 | Below 40W EMA
+2027-01-02 04:26:38 | INFO | 🔴 EXIT       | HSCL            | ₹    563.95 | Below 40W EMA
+2027-01-02 04:26:41 | INFO | 🟡 WAIT       | HINDALCO        | ₹    906.00 | EMAs converging, no breakout yet
+2027-01-02 04:26:43 | INFO | 🟢 HOLD_ADD   | HAL             | ₹   5380.50 | Above all weekly EMAs
+2027-01-02 04:26:45 | INFO | 🔴 EXIT       | HINDCOPPER      | ₹    373.95 | Below 40W EMA
+2027-01-02 04:26:47 | INFO | 🟡 WAIT       | HINDPETRO       | ₹    387.00 | EMAs converging, no breakout yet
+2027-01-02 04:26:49 | INFO | 🟡 WAIT       | HINDUNILVR      | ₹   2134.80 | EMAs converging, no breakout yet
+2027-01-02 04:26:51 | INFO | 🟡 WAIT       | HINDZINC        | ₹    527.00 | EMAs converging, no breakout yet
+2027-01-02 04:26:53 | INFO | 🟠 CAUTIOUS   | POWERINDIA      | ₹  30220.00 | Below 20W EMA
+2027-01-02 04:26:55 | INFO | 🔴 EXIT       | HOMEFIRST       | ₹    929.20 | Below 40W EMA
+2027-01-02 04:26:57 | INFO | 🟢 HOLD_ADD   | HONASA          | ₹    604.80 | Above all weekly EMAs
+2027-01-02 04:27:00 | INFO | 🔴 EXIT       | HONAUT          | ₹  27695.00 | Below 40W EMA
+2027-01-02 04:27:02 | INFO | 🔴 EXIT       | HUDCO           | ₹    148.61 | Below 40W EMA
+2027-01-02 04:27:04 | INFO | 🔴 EXIT       | HYUNDAI         | ₹   1820.10 | Below 40W EMA
+2027-01-02 04:27:06 | INFO | 🟢 HOLD_ADD   | ICICIBANK       | ₹   1627.40 | Above all weekly EMAs
+2027-01-02 04:27:08 | INFO | 🔴 EXIT       | ICICILIFE       | ₹    434.60 | Below 40W EMA
+2027-01-02 04:27:10 | INFO | 🟡 WAIT       | ICICIGI         | ₹   1726.70 | EMAs converging, no breakout yet
+2027-01-02 04:27:12 | INFO | 🟡 WAIT       | ICICIAMC        | ₹   2971.80 | EMAs converging, no breakout yet
+2027-01-02 04:27:14 | INFO | 🔴 EXIT       | IDBI            | ₹     71.58 | Below 40W EMA
+2027-01-02 04:27:16 | INFO | 🟡 WAIT       | IDFCFIRSTB      | ₹     82.18 | EMAs converging, no breakout yet
+2027-01-02 04:27:19 | INFO | 🔴 EXIT       | IFCI            | ₹     49.02 | Below 40W EMA
+2027-01-02 04:27:21 | INFO | 🔴 EXIT       | IIFL            | ₹    452.55 | Below 40W EMA
+2027-01-02 04:27:23 | INFO | 🟢 HOLD_ADD   | INOXINDIA       | ₹   2569.70 | Above all weekly EMAs
+2027-01-02 04:27:25 | INFO | 🔴 EXIT       | IRB             | ₹     14.84 | Below 40W EMA
+2027-01-02 04:27:27 | INFO | 🔴 EXIT       | IRCON           | ₹    101.91 | Below 40W EMA
+2027-01-02 04:27:29 | INFO | 🟢 HOLD_ADD   | ITCHOTELS       | ₹    203.69 | Above all weekly EMAs
+2027-01-02 04:27:31 | INFO | 🟡 WAIT       | ITC             | ₹    297.25 | EMAs converging, no breakout yet
+2027-01-02 04:27:33 | INFO | 🔴 EXIT       | ITI             | ₹    234.55 | Below 40W EMA
+2027-01-02 04:27:36 | INFO | 🔴 EXIT       | INDIACEM        | ₹    242.07 | Below 40W EMA
+2027-01-02 04:27:38 | INFO | 🔴 EXIT       | INDIAMART       | ₹   1399.80 | Below 40W EMA
+2027-01-02 04:27:40 | INFO | 🟡 WAIT       | INDIANB         | ₹    834.50 | EMAs converging, no breakout yet
+2027-01-02 04:27:42 | INFO | 🔴 EXIT       | IEX             | ₹    105.03 | Below 40W EMA
+2027-01-02 04:27:44 | INFO | 🟢 HOLD_ADD   | INDHOTEL        | ₹    911.00 | Above all weekly EMAs
+2027-01-02 04:27:46 | INFO | 🟡 WAIT       | IOC             | ₹    144.71 | EMAs converging, no breakout yet
+2027-01-02 04:27:48 | INFO | 🔴 EXIT       | IOB             | ₹     27.25 | Below 40W EMA
+2027-01-02 04:27:50 | INFO | 🔴 EXIT       | IRCTC           | ₹    426.95 | Below 40W EMA
+2027-01-02 04:27:52 | INFO | 🔴 EXIT       | IRFC            | ₹     75.00 | Below 40W EMA
+2027-01-02 04:27:55 | INFO | 🔴 EXIT       | IREDA           | ₹    113.87 | Below 40W EMA
+2027-01-02 04:27:57 | INFO | 🔴 EXIT       | IGL             | ₹    140.01 | Below 40W EMA
+2027-01-02 04:27:59 | INFO | 🔴 EXIT       | INDUSTOWER      | ₹    355.30 | Broke support with EMAs converging
+2027-01-02 04:28:01 | INFO | 🟢 HOLD_ADD   | INDUSINDBK      | ₹   1004.50 | Above all weekly EMAs
+2027-01-02 04:28:03 | INFO | 🟡 WAIT       | NAUKRI          | ₹   1150.00 | EMAs converging, no breakout yet
+2027-01-02 04:28:05 | INFO | 🔴 EXIT       | INFY            | ₹   1074.00 | Below 40W EMA
+2027-01-02 04:28:07 | INFO | 🔴 EXIT       | INOXWIND        | ₹     47.08 | Below 40W EMA
+2027-01-02 04:28:09 | INFO | 🔴 EXIT       | INTELLECT       | ₹    484.60 | Below 40W EMA
+2027-01-02 04:28:11 | INFO | 🟣 FADING     | INDIGO          | ₹   5300.00 | Below 10W EMA - momentum fading
+2027-01-02 04:28:14 | INFO | 🟢 HOLD_ADD   | IGIL            | ₹    471.70 | Above all weekly EMAs
+2027-01-02 04:28:16 | INFO | 🔴 EXIT       | IKS             | ₹   1468.90 | Below 40W EMA
+2027-01-02 04:28:18 | INFO | 🟠 CAUTIOUS   | IPCALAB         | ₹   1802.20 | Below 20W EMA
+2027-01-02 04:28:20 | INFO | 🟡 WAIT       | JKCEMENT        | ₹   4955.50 | EMAs converging, no breakout yet
+2027-01-02 04:28:22 | INFO | 🔴 EXIT       | JBMA            | ₹    456.10 | Below 40W EMA
+2027-01-02 04:28:24 | INFO | 🔴 EXIT       | JKTYRE          | ₹    336.00 | Below 40W EMA
+2027-01-02 04:28:26 | INFO | 🔴 EXIT       | JMFINANCIL      | ₹    113.57 | Below 40W EMA
+2027-01-02 04:28:28 | INFO | 🟡 WAIT       | JSWCEMENT       | ₹    124.75 | EMAs converging, no breakout yet
+2027-01-02 04:28:30 | INFO | 🔴 EXIT       | JSWENERGY       | ₹    485.55 | Below 40W EMA
+2027-01-02 04:28:33 | INFO | 🟣 FADING     | JSWINFRA        | ₹    332.35 | Below 10W EMA - momentum fading
+2027-01-02 04:28:35 | INFO | 🟣 FADING     | JSWSTEEL        | ₹   1296.70 | Below 10W EMA - momentum fading
+2027-01-02 04:28:37 | INFO | 🔴 EXIT       | JAINREC         | ₹    306.95 | Below 40W EMA
+2027-01-02 04:28:39 | INFO | 🔴 EXIT       | JPPOWER         | ₹     10.60 | Below 40W EMA
+2027-01-02 04:28:41 | INFO | 🟡 WAIT       | J&KBANK         | ₹    131.25 | EMAs converging, no breakout yet
+2027-01-02 04:28:43 | INFO | 🔴 EXIT       | JINDALSAW       | ₹    223.82 | Below 40W EMA
+2027-01-02 04:28:45 | INFO | 🟡 WAIT       | JSL             | ₹    698.65 | EMAs converging, no breakout yet
+2027-01-02 04:28:47 | INFO | 🟡 WAIT       | JINDALSTEL      | ₹   1084.00 | EMAs converging, no breakout yet
+2027-01-02 04:28:49 | INFO | 🔴 EXIT       | JIOFIN          | ₹    201.34 | Below 40W EMA
+2027-01-02 04:28:52 | INFO | 🔴 EXIT       | JUBLFOOD        | ₹    394.60 | Below 40W EMA
+2027-01-02 04:28:54 | INFO | 🔴 EXIT       | JUBLINGREA      | ₹    629.15 | Below 40W EMA
+2027-01-02 04:28:56 | INFO | 🔴 EXIT       | JWL             | ₹    190.44 | Below 40W EMA
+2027-01-02 04:28:58 | INFO | 🟢 HOLD_ADD   | JYOTICNC        | ₹   1208.70 | Above all weekly EMAs
+2027-01-02 04:29:00 | INFO | 🟢 HOLD_ADD   | KPRMILL         | ₹   1245.90 | Above all weekly EMAs
+2027-01-02 04:29:02 | INFO | 🔴 EXIT       | KEI             | ₹   3696.00 | Below 40W EMA
+2027-01-02 04:29:04 | INFO | 🔴 EXIT       | KPITTECH        | ₹    530.85 | Below 40W EMA
+2027-01-02 04:29:06 | INFO | 🔴 EXIT       | KSB             | ₹    641.30 | Below 40W EMA
+2027-01-02 04:29:08 | INFO | 🔴 EXIT       | KAJARIACER      | ₹   1074.70 | Broke support with EMAs converging
+2027-01-02 04:29:11 | INFO | 🔴 EXIT       | KPIL            | ₹   1251.10 | Broke support with EMAs converging
+2027-01-02 04:29:13 | INFO | 🟢 HOLD_ADD   | KALYANKJIL      | ₹    695.00 | Above all weekly EMAs
+2027-01-02 04:29:15 | INFO | 🔴 EXIT       | KARURVYSYA      | ₹    305.40 | Below 40W EMA
+2027-01-02 04:29:17 | INFO | 🔴 EXIT       | KAYNES          | ₹   2363.00 | Below 40W EMA
+2027-01-02 04:29:19 | INFO | 🔴 EXIT       | KEC             | ₹    303.65 | Below 40W EMA
+2027-01-02 04:29:21 | INFO | 🟡 WAIT       | KFINTECH        | ₹    999.00 | EMAs converging, no breakout yet
+2027-01-02 04:29:23 | INFO | 🔴 EXIT       | KIRLOSBROS      | ₹   1617.60 | Below 40W EMA
+2027-01-02 04:29:25 | INFO | 🔴 EXIT       | KIRLOSENG       | ₹   1570.20 | Below 40W EMA
+2027-01-02 04:29:28 | INFO | 🟢 HOLD_ADD   | KOTAKBANK       | ₹    519.10 | Above all weekly EMAs
+2027-01-02 04:29:30 | INFO | 🟡 WAIT       | KIMS            | ₹    781.20 | EMAs converging, no breakout yet
+2027-01-02 04:29:32 | INFO | 🟡 WAIT       | LTF             | ₹    264.80 | EMAs converging, no breakout yet
+2027-01-02 04:29:34 | INFO | 🟢 HOLD_ADD   | LTTS            | ₹   4415.80 | Above all weekly EMAs
+2027-01-02 04:29:36 | INFO | 🔴 EXIT       | LGEINDIA        | ₹   1654.40 | Below 40W EMA
+2027-01-02 04:29:38 | INFO | 🟡 WAIT       | LICHSGFIN       | ₹    551.35 | EMAs converging, no breakout yet
+2027-01-02 04:29:40 | INFO | 🟡 WAIT       | LTFOODS         | ₹    412.25 | EMAs converging, no breakout yet
+2027-01-02 04:29:42 | INFO | 🟡 WAIT       | LTM             | ₹   4078.10 | EMAs converging, no breakout yet
+2027-01-02 04:29:44 | INFO | 🟢 HOLD_ADD   | LT              | ₹   4193.50 | Above all weekly EMAs
+2027-01-02 04:29:47 | INFO | 🟢 HOLD_ADD   | LAURUSLABS      | ₹   2701.90 | Above all weekly EMAs
+2027-01-02 04:29:49 | INFO | 🟡 WAIT       | LEMONTREE       | ₹    113.86 | EMAs converging, no breakout yet
+2027-01-02 04:29:51 | INFO | 🟢 HOLD_ADD   | LENSKART        | ₹    730.00 | Above all weekly EMAs
+2027-01-02 04:29:53 | INFO | 🟡 WAIT       | LICI            | ₹    390.90 | EMAs converging, no breakout yet
+2027-01-02 04:29:55 | INFO | 🔴 EXIT       | LINDEINDIA      | ₹   5952.50 | Below 40W EMA
+2027-01-02 04:29:57 | INFO | 🔴 EXIT       | LLOYDSME        | ₹   1453.10 | Below 40W EMA
+2027-01-02 04:29:59 | INFO | 🟢 HOLD_ADD   | LODHA           | ₹   1245.00 | Above all weekly EMAs
+2027-01-02 04:30:01 | INFO | 🟡 WAIT       | LUPIN           | ₹   2111.20 | EMAs converging, no breakout yet
+2027-01-02 04:30:03 | INFO | 🔴 EXIT       | MMTC            | ₹     49.61 | Below 40W EMA
+2027-01-02 04:30:06 | INFO | 🟡 WAIT       | MRF             | ₹ 134870.00 | EMAs converging, no breakout yet
+2027-01-02 04:30:08 | INFO | 🟢 HOLD_ADD   | MTARTECH        | ₹   7081.00 | Above all weekly EMAs
+2027-01-02 04:30:10 | INFO | 🟡 WAIT       | MGL             | ₹   1087.60 | EMAs converging, no breakout yet
+2027-01-02 04:30:12 | INFO | 🔴 EXIT       | M&MFIN          | ₹    268.70 | Below 40W EMA
+2027-01-02 04:30:14 | INFO | 🟢 HOLD_ADD   | M&M             | ₹   3467.30 | Above all weekly EMAs
+2027-01-02 04:30:16 | INFO | 🔴 EXIT       | MANAPPURAM      | ₹    242.95 | Below 40W EMA
+2027-01-02 04:30:18 | INFO | 🔴 EXIT       | MRPL            | ₹    144.11 | Below 40W EMA
+2027-01-02 04:30:20 | INFO | 🟢 HOLD_ADD   | MANKIND         | ₹   2835.00 | Above all weekly EMAs
+2027-01-02 04:30:23 | INFO | 🟢 HOLD_ADD   | MARICO          | ₹    949.50 | Above all weekly EMAs
+2027-01-02 04:30:25 | INFO | 🟡 WAIT       | MARUTI          | ₹  13000.00 | EMAs converging, no breakout yet
+2027-01-02 04:30:27 | INFO | 🔴 EXIT       | MFSL            | ₹   1393.30 | Below 40W EMA
+2027-01-02 04:30:29 | INFO | 🟡 WAIT       | MAXHEALTH       | ₹   1100.00 | EMAs converging, no breakout yet
+2027-01-02 04:30:31 | INFO | 🔴 EXIT       | MAZDOCK         | ₹   1859.10 | Below 40W EMA
+2027-01-02 04:30:33 | INFO | 🟢 HOLD_ADD   | MEESHO          | ₹    289.15 | Above all weekly EMAs
+2027-01-02 04:30:35 | INFO | 🟢 HOLD_ADD   | MINDACORP       | ₹    803.50 | Above all weekly EMAs
+2027-01-02 04:30:37 | INFO | 🟡 WAIT       | MSUMI           | ₹     38.61 | EMAs converging, no breakout yet
+2027-01-02 04:30:39 | INFO | 🟢 HOLD_ADD   | MOTILALOFS      | ₹   1390.00 | Above all weekly EMAs
+2027-01-02 04:30:42 | INFO | 🟡 WAIT       | MPHASIS         | ₹   2276.00 | EMAs converging, no breakout yet
+2027-01-02 04:30:44 | INFO | 🟢 HOLD_ADD   | MCX             | ₹   4023.00 | Above all weekly EMAs
+2027-01-02 04:30:46 | INFO | 🔴 EXIT       | MUTHOOTFIN      | ₹   2499.00 | Below 40W EMA
+2027-01-02 04:30:48 | INFO | 🟢 HOLD_ADD   | NATCOPHARM      | ₹    881.35 | Above all weekly EMAs
+2027-01-02 04:30:50 | INFO | 🔴 EXIT       | NBCC            | ₹     69.66 | Below 40W EMA
+2027-01-02 04:30:52 | INFO | 🔴 EXIT       | NCC             | ₹    105.20 | Below 40W EMA
+2027-01-02 04:30:54 | INFO | 🟡 WAIT       | NHPC            | ₹     76.73 | EMAs converging, no breakout yet
+2027-01-02 04:30:56 | INFO | 🔴 EXIT       | NLCINDIA        | ₹    209.82 | Below 40W EMA
+2027-01-02 04:30:58 | INFO | 🔴 EXIT       | NMDC            | ₹     63.23 | Below 40W EMA
+2027-01-02 04:31:01 | INFO | 🔴 EXIT       | NSLNISP         | ₹     33.78 | Below 40W EMA
+2027-01-02 04:31:03 | INFO | 🔴 EXIT       | NTPCGREEN       | ₹     78.02 | Below 40W EMA
+2027-01-02 04:31:05 | INFO | 🔴 EXIT       | NTPC            | ₹    315.90 | Below 40W EMA
+2027-01-02 04:31:07 | INFO | 🟢 HOLD_ADD   | NH              | ₹   1967.30 | Above all weekly EMAs
+2027-01-02 04:31:09 | INFO | 🔴 EXIT       | NATIONALUM      | ₹    280.30 | Below 40W EMA
+2027-01-02 04:31:11 | INFO | 🔴 EXIT       | NAVA            | ₹    513.70 | Below 40W EMA
+2027-01-02 04:31:13 | INFO | 🟢 HOLD_ADD   | NAVINFLUOR      | ₹  11189.00 | Above all weekly EMAs
+2027-01-02 04:31:15 | INFO | 🟡 WAIT       | NESTLEIND       | ₹   1310.00 | EMAs converging, no breakout yet
+2027-01-02 04:31:17 | INFO | 🟡 WAIT       | NETWEB          | ₹   4027.70 | EMAs converging, no breakout yet
+2027-01-02 04:31:20 | INFO | 🟢 HOLD_ADD   | NEULANDLAB      | ₹  23305.00 | Above all weekly EMAs
+2027-01-02 04:31:22 | INFO | 🟡 WAIT       | NAM-INDIA       | ₹    983.00 | EMAs converging, no breakout yet
+2027-01-02 04:31:24 | INFO | 🟢 HOLD_ADD   | NUVAMA          | ₹   1794.80 | Above all weekly EMAs
+2027-01-02 04:31:26 | INFO | 🟡 WAIT       | NUVOCO          | ₹    337.85 | EMAs converging, no breakout yet
+2027-01-02 04:31:28 | INFO | 🟡 WAIT       | OBEROIRLTY      | ₹   1702.00 | EMAs converging, no breakout yet
+2027-01-02 04:31:30 | INFO | 🔴 EXIT       | ONGC            | ₹    216.65 | Below 40W EMA
+2027-01-02 04:31:33 | INFO | 🔴 EXIT       | OIL             | ₹    417.60 | Broke support with EMAs converging
+2027-01-02 04:31:35 | INFO | 🔴 EXIT       | OLAELEC         | ₹     27.08 | Below 40W EMA
+2027-01-02 04:31:37 | INFO | 🔴 EXIT       | OLECTRA         | ₹    980.35 | Below 40W EMA
+2027-01-02 04:31:39 | INFO | 🟢 HOLD_ADD   | PAYTM           | ₹   1708.00 | Above all weekly EMAs
+2027-01-02 04:31:41 | INFO | 🔴 EXIT       | ONESOURCE       | ₹   1382.20 | Below 40W EMA
+2027-01-02 04:31:43 | INFO | 🔴 EXIT       | OFSS            | ₹   9059.00 | Below 40W EMA
+2027-01-02 04:31:45 | INFO | 🔴 EXIT       | POLICYBZR       | ₹   1276.00 | Below 40W EMA
+2027-01-02 04:31:47 | INFO | 🔴 EXIT       | PCBL            | ₹    225.37 | Below 40W EMA
+2027-01-02 04:31:49 | INFO | 🟡 WAIT       | PGEL            | ₹    511.20 | EMAs converging, no breakout yet
+2027-01-02 04:31:51 | INFO | 🔴 EXIT       | PIIND           | ₹   1266.00 | Below 40W EMA
+2027-01-02 04:31:54 | INFO | 🟣 FADING     | PNBHOUSING      | ₹   1113.70 | Below 10W EMA - momentum fading
+2027-01-02 04:31:56 | INFO | 🟢 HOLD_ADD   | PTCIL           | ₹  25210.00 | Above all weekly EMAs
+2027-01-02 04:31:58 | INFO | 🟢 HOLD_ADD   | PVRINOX         | ₹   1607.60 | Above all weekly EMAs
+2027-01-02 04:32:00 | INFO | 🔴 EXIT       | PAGEIND         | ₹  28745.00 | Below 40W EMA
+2027-01-02 04:32:02 | INFO | 🟡 WAIT       | PARADEEP        | ₹    141.98 | EMAs converging, no breakout yet
+2027-01-02 04:32:04 | INFO | 🔴 EXIT       | PATANJALI       | ₹    271.00 | Below 40W EMA
+2027-01-02 04:32:06 | INFO | 🟢 HOLD_ADD   | PERSISTENT      | ₹   6240.00 | Above all weekly EMAs
+2027-01-02 04:32:08 | INFO | 🟢 HOLD_ADD   | PETRONET        | ₹    327.70 | Above all weekly EMAs
+2027-01-02 04:32:11 | INFO | 🟢 HOLD_ADD   | PHOENIXLTD      | ₹   2392.00 | Above all weekly EMAs
+2027-01-02 04:32:13 | INFO | 🟢 HOLD_ADD   | PWL             | ₹    143.97 | Above all weekly EMAs
+2027-01-02 04:32:15 | INFO | 🟡 WAIT       | PIDILITIND      | ₹   1585.60 | EMAs converging, no breakout yet
+2027-01-02 04:32:17 | INFO | 🔴 EXIT       | PINELABS        | ₹    157.04 | Below 40W EMA
+2027-01-02 04:32:19 | INFO | 🟡 WAIT       | PIRAMALFIN      | ₹   1844.40 | EMAs converging, no breakout yet
+2027-01-02 04:32:21 | INFO | 🟢 HOLD_ADD   | PPLPHARMA       | ₹    277.05 | Above all weekly EMAs
+2027-01-02 04:32:23 | INFO | 🟢 HOLD_ADD   | POLYMED         | ₹   2000.60 | Above all weekly EMAs
+2027-01-02 04:32:25 | INFO | 🔴 EXIT       | POLYCAB         | ₹   7195.00 | Below 40W EMA
+2027-01-02 04:32:27 | INFO | 🟢 HOLD_ADD   | POONAWALLA      | ₹    528.05 | Above all weekly EMAs
+2027-01-02 04:32:30 | INFO | 🔴 EXIT       | PFC             | ₹    310.50 | Below 40W EMA
+2027-01-02 04:32:32 | INFO | 🟡 WAIT       | POWERGRID       | ₹    272.25 | EMAs converging, no breakout yet
+2027-01-02 04:32:34 | INFO | 🔴 EXIT       | PREMIERENE      | ₹    682.00 | Below 40W EMA
+2027-01-02 04:32:36 | INFO | 🟢 HOLD_ADD   | PRESTIGE        | ₹   1672.00 | Above all weekly EMAs
+2027-01-02 04:32:38 | INFO | 🔴 EXIT       | PFOCUS          | ₹    237.14 | Below 40W EMA
+2027-01-02 04:32:40 | INFO | 🟢 HOLD_ADD   | PRIVISCL        | ₹   4063.50 | Above all weekly EMAs
+2027-01-02 04:32:42 | INFO | 🟢 HOLD_ADD   | PNB             | ₹    141.20 | Above all weekly EMAs
+2027-01-02 04:32:44 | INFO | 🔴 EXIT       | RRKABEL         | ₹   1565.40 | Below 40W EMA
+2027-01-02 04:32:47 | INFO | 🟢 HOLD_ADD   | RBLBANK         | ₹    410.40 | Above all weekly EMAs
+2027-01-02 04:32:49 | INFO | 🔴 EXIT       | RECLTD          | ₹    279.30 | Below 40W EMA
+2027-01-02 04:32:51 | INFO | 🔴 EXIT       | RHIM            | ₹    339.50 | Below 40W EMA
+2027-01-02 04:32:53 | INFO | 🔴 EXIT       | RITES           | ₹    176.61 | Below 40W EMA
+2027-01-02 04:32:55 | INFO | 🟠 CAUTIOUS   | RADICO          | ₹   4310.00 | Below 20W EMA
+2027-01-02 04:32:57 | INFO | 🔴 EXIT       | RVNL            | ₹    173.50 | Below 40W EMA
+2027-01-02 04:32:59 | INFO | 🔴 EXIT       | RAILTEL         | ₹    213.33 | Below 40W EMA
+2027-01-02 04:33:01 | INFO | 🟡 WAIT       | RAINBOW         | ₹   1313.30 | EMAs converging, no breakout yet
+2027-01-02 04:33:03 | INFO | 🟢 HOLD_ADD   | RKFORGE         | ₹    939.15 | Above all weekly EMAs
+2027-01-02 04:33:06 | INFO | 🔴 EXIT       | REDINGTON       | ₹    307.05 | Below 40W EMA
+2027-01-02 04:33:08 | INFO | 🟡 WAIT       | RELIANCE        | ₹   1230.70 | EMAs converging, no breakout yet
+2027-01-02 04:33:10 | INFO | 🔴 EXIT       | RPOWER          | ₹     14.87 | Below 40W EMA
+2027-01-02 04:33:12 | INFO | 🟢 HOLD_ADD   | RUBICON         | ₹   2151.60 | Above all weekly EMAs
+2027-01-02 04:33:14 | INFO | 🔴 EXIT       | SBICARD         | ₹    519.00 | Below 40W EMA
+2027-01-02 04:33:16 | INFO | 🟡 WAIT       | SBILIFE         | ₹   1677.70 | EMAs converging, no breakout yet
+2027-01-02 04:33:18 | INFO | 🔴 EXIT       | SJVN            | ₹     57.21 | Below 40W EMA
+2027-01-02 04:33:20 | INFO | 🟢 HOLD_ADD   | SHRIPISTON      | ₹   4716.70 | Above all weekly EMAs
+2027-01-02 04:33:22 | INFO | 🟡 WAIT       | SRF             | ₹   2493.00 | EMAs converging, no breakout yet
+2027-01-02 04:33:25 | INFO | 🔴 EXIT       | SAGILITY        | ₹     40.75 | Broke support with EMAs converging
+2027-01-02 04:33:27 | INFO | 🟢 HOLD_ADD   | SAILIFE         | ₹   2116.80 | Above all weekly EMAs
+2027-01-02 04:33:29 | INFO | 🔴 EXIT       | SAMMAANCAP      | ₹    120.86 | Below 40W EMA
+2027-01-02 04:33:31 | INFO | 🟣 FADING     | MOTHERSON       | ₹    163.30 | Below 10W EMA - momentum fading
+2027-01-02 04:33:33 | INFO | 🟢 HOLD_ADD   | SANSERA         | ₹   5403.00 | Above all weekly EMAs
+2027-01-02 04:33:35 | INFO | 🔴 EXIT       | SARDAEN         | ₹    455.50 | Below 40W EMA
+2027-01-02 04:33:37 | INFO | 🔴 EXIT       | SCHAEFFLER      | ₹   3703.00 | Below 40W EMA
+2027-01-02 04:33:39 | INFO | 🔴 EXIT       | SCHNEIDER       | ₹   1036.30 | Below 40W EMA
+2027-01-02 04:33:41 | INFO | 🔴 EXIT       | SCI             | ₹    213.02 | Below 40W EMA
+2027-01-02 04:33:44 | INFO | 🔴 EXIT       | SHREECEM        | ₹  22100.00 | Below 40W EMA
+2027-01-02 04:33:46 | INFO | 🔴 EXIT       | SHRIRAMFIN      | ₹    845.00 | Below 40W EMA
+2027-01-02 04:33:48 | INFO | 🟠 CAUTIOUS   | SHYAMMETL       | ₹   1185.90 | Below 20W EMA
+2027-01-02 04:33:50 | INFO | 🟡 WAIT       | ENRIN           | ₹   3326.70 | EMAs converging, no breakout yet
+2027-01-02 04:33:52 | INFO | 🟡 WAIT       | SIEMENS         | ₹   3739.70 | EMAs converging, no breakout yet
+2027-01-02 04:33:54 | INFO | 🟡 WAIT       | SIGNATURE       | ₹    812.20 | EMAs converging, no breakout yet
+2027-01-02 04:33:56 | INFO | 🔴 EXIT       | SOBHA           | ₹   1201.60 | Below 40W EMA
+2027-01-02 04:33:58 | INFO | 🟢 HOLD_ADD   | SOLARINDS       | ₹  20400.00 | Above all weekly EMAs
+2027-01-02 04:34:00 | INFO | 🟢 HOLD_ADD   | SONACOMS        | ₹   1025.30 | Above all weekly EMAs
+2027-01-02 04:34:03 | INFO | 🟢 HOLD_ADD   | STARHEALTH      | ₹    650.45 | Above all weekly EMAs
+2027-01-02 04:34:05 | INFO | 🟣 FADING     | SBIN            | ₹   1070.00 | Below 10W EMA - momentum fading
+2027-01-02 04:34:07 | INFO | 🔴 EXIT       | SAIL            | ₹    143.90 | Below 40W EMA
+2027-01-02 04:34:09 | INFO | 🔴 EXIT       | STLTECH         | ₹    578.85 | Below 40W EMA
+2027-01-02 04:34:11 | INFO | 🔴 EXIT       | SUMICHEM        | ₹    346.05 | Below 40W EMA
+2027-01-02 04:34:13 | INFO | 🟢 HOLD_ADD   | SUNPHARMA       | ₹   2139.00 | Above all weekly EMAs
+2027-01-02 04:34:15 | INFO | 🔴 EXIT       | SUNTV           | ₹    560.65 | Below 40W EMA
+2027-01-02 04:34:17 | INFO | 🔴 EXIT       | SUNDARMFIN      | ₹   4043.90 | Below 40W EMA
+2027-01-02 04:34:20 | INFO | 🔴 EXIT       | SUPREMEIND      | ₹   2875.00 | Below 40W EMA
+2027-01-02 04:34:22 | INFO | 🔴 EXIT       | SUZLON          | ₹     31.07 | Below 40W EMA
+2027-01-02 04:34:24 | INFO | 🔴 EXIT       | SWANCORP        | ₹    246.26 | Below 40W EMA
+2027-01-02 04:34:26 | INFO | 🔴 EXIT       | SWIGGY          | ₹    188.13 | Below 40W EMA
+2027-01-02 04:34:28 | INFO | 🟢 HOLD_ADD   | SYNGENE         | ₹    446.90 | Above all weekly EMAs
+2027-01-02 04:34:30 | INFO | 🟢 HOLD_ADD   | SYRMA           | ₹   1615.20 | Above all weekly EMAs
+2027-01-02 04:34:32 | INFO | 🟡 WAIT       | TBOTEK          | ₹   1647.60 | EMAs converging, no breakout yet
+2027-01-02 04:34:34 | INFO | 🔴 EXIT       | TDPOWERSYS      | ₹    584.60 | Below 40W EMA
+2027-01-02 04:34:36 | INFO | 🟢 HOLD_ADD   | TVSMOTOR        | ₹   4399.00 | Above all weekly EMAs
+2027-01-02 04:34:39 | INFO | 🟡 WAIT       | TATACAP         | ₹    342.65 | EMAs converging, no breakout yet
+2027-01-02 04:34:41 | INFO | 🔴 EXIT       | TATACHEM        | ₹    626.35 | Below 40W EMA
+2027-01-02 04:34:43 | INFO | 🟡 WAIT       | TATACOMM        | ₹   1675.80 | EMAs converging, no breakout yet
+2027-01-02 04:34:45 | INFO | 🟡 WAIT       | TCS             | ₹   2506.00 | EMAs converging, no breakout yet
+2027-01-02 04:34:47 | INFO | 🟡 WAIT       | TATACONSUM      | ₹   1088.10 | EMAs converging, no breakout yet
+2027-01-02 04:34:49 | INFO | 🔴 EXIT       | TATAELXSI       | ₹   3676.00 | Below 40W EMA
+2027-01-02 04:34:51 | INFO | 🔴 EXIT       | TATAINVEST      | ₹    559.15 | Below 40W EMA
+2027-01-02 04:34:53 | INFO | 🟡 WAIT       | TMCV            | ₹    400.70 | EMAs converging, no breakout yet
+2027-01-02 04:34:56 | INFO | 🔴 EXIT       | TMPV            | ₹    247.75 | Below 40W EMA
+2027-01-02 04:34:58 | INFO | 🔴 EXIT       | TATAPOWER       | ₹    324.75 | Below 40W EMA
+2027-01-02 04:35:00 | INFO | 🔴 EXIT       | TATASTEEL       | ₹    155.20 | Below 40W EMA
+2027-01-02 04:35:02 | INFO | 🟡 WAIT       | TATATECH        | ₹    658.10 | EMAs converging, no breakout yet
+2027-01-02 04:35:04 | INFO | 🔴 EXIT       | TTML            | ₹     28.06 | Below 40W EMA
+2027-01-02 04:35:06 | INFO | 🟢 HOLD_ADD   | TECHM           | ₹    914.50 | Above all weekly EMAs
+2027-01-02 04:35:08 | INFO | 🔴 EXIT       | TECHNOE         | ₹    905.80 | Below 40W EMA
+2027-01-02 04:35:10 | INFO | 🔴 EXIT       | TEGA            | ₹   1452.30 | Below 40W EMA
+2027-01-02 04:35:13 | INFO | 🔴 EXIT       | TEJASNET        | ₹    398.35 | Below 40W EMA
+2027-01-02 04:35:15 | INFO | 🟢 HOLD_ADD   | TENNIND         | ₹    516.35 | Above all weekly EMAs
+2027-01-02 04:35:17 | INFO | 🔴 EXIT       | THANGAMAYL      | ₹   3404.10 | Below 40W EMA
+2027-01-02 04:35:19 | INFO | 🔴 EXIT       | NIACL           | ₹    134.88 | Below 40W EMA
+2027-01-02 04:35:21 | INFO | 🔴 EXIT       | RAMCOCEM        | ₹    694.30 | Below 40W EMA
+2027-01-02 04:35:23 | INFO | 🔴 EXIT       | THERMAX         | ₹   2572.60 | Below 40W EMA
+2027-01-02 04:35:25 | INFO | 🟡 WAIT       | TIMKEN          | ₹   3263.20 | EMAs converging, no breakout yet
+2027-01-02 04:35:27 | INFO | 🔴 EXIT       | TITAGARH        | ₹    725.55 | Below 40W EMA
+2027-01-02 04:35:29 | INFO | 🟣 FADING     | TITAN           | ₹   4750.00 | Below 10W EMA - momentum fading
+2027-01-02 04:35:32 | INFO | 🟢 HOLD_ADD   | TORNTPHARM      | ₹   5130.00 | Above all weekly EMAs
+2027-01-02 04:35:34 | INFO | 🔴 EXIT       | TORNTPOWER      | ₹   1226.30 | Below 40W EMA
+2027-01-02 04:35:36 | INFO | 🔴 EXIT       | TARIL           | ₹    272.65 | Below 40W EMA
+2027-01-02 04:35:38 | INFO | 🟢 HOLD_ADD   | TRENT           | ₹   3423.00 | Above all weekly EMAs
+2027-01-02 04:35:40 | INFO | 🟡 WAIT       | TRIDENT         | ₹     23.93 | EMAs converging, no breakout yet
+2027-01-02 04:35:42 | INFO | 🔴 EXIT       | TRITURBINE      | ₹    462.50 | Below 40W EMA
+2027-01-02 04:35:44 | INFO | 🔴 EXIT       | TIINDIA         | ₹   1969.70 | Below 40W EMA
+2027-01-02 04:35:46 | INFO | 🔴 EXIT       | UCOBANK         | ₹     22.05 | Below 40W EMA
+2027-01-02 04:35:48 | INFO | 🟢 HOLD_ADD   | UNOMINDA        | ₹   1413.40 | Above all weekly EMAs
+2027-01-02 04:35:51 | INFO | 🔴 EXIT       | UPL             | ₹    473.05 | Below 40W EMA
+2027-01-02 04:35:53 | INFO | 🔴 EXIT       | UTIAMC          | ₹    796.60 | Below 40W EMA
+2027-01-02 04:35:55 | INFO | 🟡 WAIT       | ULTRACEMCO      | ₹  11529.00 | EMAs converging, no breakout yet
+2027-01-02 04:35:57 | INFO | 🟣 FADING     | UNIONBANK       | ₹    195.20 | Below 10W EMA - momentum fading
+2027-01-02 04:35:59 | INFO | 🔴 EXIT       | UBL             | ₹   1239.20 | Below 40W EMA
+2027-01-02 04:36:01 | INFO | 🟡 WAIT       | UNITDSPR        | ₹   1346.70 | EMAs converging, no breakout yet
+2027-01-02 04:36:03 | INFO | 🟢 HOLD_ADD   | URBANCO         | ₹    212.62 | Above all weekly EMAs
+2027-01-02 04:36:05 | INFO | 🟡 WAIT       | USHAMART        | ₹    432.65 | EMAs converging, no breakout yet
+2027-01-02 04:36:08 | INFO | 🔴 EXIT       | VTL             | ₹    505.00 | Below 40W EMA
+2027-01-02 04:36:10 | INFO | 🔴 EXIT       | VBL             | ₹    404.00 | Below 40W EMA
+2027-01-02 04:36:12 | WARNING | VAML: Insufficient data for analysis
+2027-01-02 04:36:14 | WARNING | VISL: Insufficient data for analysis
+2027-01-02 04:36:16 | INFO | 🔴 EXIT       | VEDL            | ₹    225.06 | Below 40W EMA
+2027-01-02 04:36:18 | WARNING | VOGL: Insufficient data for analysis
+2027-01-02 04:36:20 | WARNING | VEDPOWER: Insufficient data for analysis
+2027-01-02 04:36:22 | INFO | 🟢 HOLD_ADD   | VIJAYA          | ₹   1579.10 | Above all weekly EMAs
+2027-01-02 04:36:24 | INFO | 🔴 EXIT       | VMM             | ₹     83.00 | Below 40W EMA
+2027-01-02 04:36:26 | INFO | 🔴 EXIT       | IDEA            | ₹     10.03 | Below 40W EMA
+2027-01-02 04:36:29 | INFO | 🔴 EXIT       | VOLTAS          | ₹   1076.30 | Below 40W EMA
+2027-01-02 04:36:31 | INFO | 🔴 EXIT       | WAAREEENER      | ₹   1881.00 | Below 40W EMA
+2027-01-02 04:36:33 | INFO | 🟣 FADING     | WELCORP         | ₹   2320.40 | Below 10W EMA - momentum fading
+2027-01-02 04:36:35 | INFO | 🟢 HOLD_ADD   | WELSPUNLIV      | ₹    266.30 | Above all weekly EMAs
+2027-01-02 04:36:37 | INFO | 🔴 EXIT       | WHIRLPOOL       | ₹    745.65 | Below 40W EMA
+2027-01-02 04:36:39 | INFO | 🟡 WAIT       | WIPRO           | ₹    184.00 | EMAs converging, no breakout yet
+2027-01-02 04:36:41 | INFO | 🟢 HOLD_ADD   | WOCKPHARMA      | ₹   2222.00 | Above all weekly EMAs
+2027-01-02 04:36:43 | INFO | 🟢 HOLD_ADD   | YESBANK         | ₹     21.10 | Above all weekly EMAs
+2027-01-02 04:36:46 | INFO | 🔴 EXIT       | ZFCVINDIA       | ₹   1929.90 | Below 40W EMA
+2027-01-02 04:36:48 | INFO | 🔴 EXIT       | ZEEL            | ₹     54.55 | Below 40W EMA
+2027-01-02 04:36:50 | INFO | 🟢 HOLD_ADD   | ZENTEC          | ₹   1827.60 | Above all weekly EMAs
+2027-01-02 04:36:52 | INFO | 🟢 HOLD_ADD   | ZENSARTECH      | ₹    562.55 | Above all weekly EMAs
+2027-01-02 04:36:54 | INFO | 🟢 HOLD_ADD   | ZYDUSLIFE       | ₹   1303.00 | Above all weekly EMAs
+2027-01-02 04:36:56 | INFO | 🔴 EXIT       | ZYDUSWELL       | ₹    439.50 | Below 40W EMA
+2027-01-02 04:36:58 | INFO | 🔴 EXIT       | ECLERX          | ₹   1628.60 | Below 40W EMA
+2027-01-02 04:36:58 | INFO | ==================================================
+2027-01-02 04:36:58 | INFO | SCAN COMPLETE
+2027-01-02 04:36:58 | INFO | Total: 491 | Errors: 9
+2027-01-02 04:36:58 | INFO | EXIT: 218
+2027-01-02 04:36:58 | INFO | BULLISH: 1
+2027-01-02 04:36:58 | INFO | WAIT: 119
+2027-01-02 04:36:58 | INFO | CAUTIOUS: 11
+2027-01-02 04:36:58 | INFO | FADING: 17
+2027-01-02 04:36:58 | INFO | HOLD_ADD: 125
+2027-01-02 04:36:58 | INFO | 
+Checking for previous log to generate Actionable Report...
+2027-01-02 04:36:58 | INFO | Comparing current run against previous run: 2026-12-26_INDIA.log
+2027-01-02 04:36:58 | INFO | Action report generated at: /home/runner/work/ema-tracker/ema-tracker/actions/2027-01-02_INDIA-ACTIONS.csv

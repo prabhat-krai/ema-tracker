@@ -1,0 +1,517 @@
+2027-01-02 04:36:59 | INFO | Fetching S&P 500 stocks from Wikipedia
+2027-01-02 04:37:00 | INFO | S&P 500 source: Wikipedia live list (503 stocks)
+2027-01-02 04:37:02 | INFO | 🟢 HOLD_ADD   | MMM             | $    185.69 | Above all weekly EMAs
+2027-01-02 04:37:04 | INFO | 🟡 WAIT       | AOS             | $     59.88 | EMAs converging, no breakout yet
+2027-01-02 04:37:06 | INFO | 🟡 WAIT       | ABT             | $    110.01 | EMAs converging, no breakout yet
+2027-01-02 04:37:08 | INFO | 🟢 HOLD_ADD   | ABBV            | $    290.78 | Above all weekly EMAs
+2027-01-02 04:37:10 | INFO | 🟢 HOLD_ADD   | ACN             | $    234.04 | Above all weekly EMAs
+2027-01-02 04:37:12 | INFO | 🔴 EXIT       | ADBE            | $    202.20 | Below 40W EMA
+2027-01-02 04:37:15 | INFO | 🟠 CAUTIOUS   | AMD             | $    466.37 | Below 20W EMA
+2027-01-02 04:37:17 | INFO | 🟡 WAIT       | AFL             | $    116.69 | EMAs converging, no breakout yet
+2027-01-02 04:37:19 | INFO | 🟢 HOLD_ADD   | A               | $    182.35 | Above all weekly EMAs
+2027-01-02 04:37:21 | INFO | 🟡 WAIT       | APD             | $    289.08 | EMAs converging, no breakout yet
+2027-01-02 04:37:23 | INFO | 🟣 FADING     | ABNB            | $    178.10 | Below 10W EMA - momentum fading
+2027-01-02 04:37:25 | INFO | 🟡 WAIT       | AKAM            | $    122.62 | EMAs converging, no breakout yet
+2027-01-02 04:37:27 | INFO | 🔴 EXIT       | ALB             | $     81.12 | Below 40W EMA
+2027-01-02 04:37:29 | INFO | 🔴 EXIT       | ALGN            | $    142.63 | Below 40W EMA
+2027-01-02 04:37:31 | INFO | 🟣 FADING     | ALLE            | $    180.20 | Below 10W EMA - momentum fading
+2027-01-02 04:37:34 | INFO | 🟡 WAIT       | LNT             | $     69.65 | EMAs converging, no breakout yet
+2027-01-02 04:37:36 | INFO | 🟢 HOLD_ADD   | ALL             | $    262.09 | Above all weekly EMAs
+2027-01-02 04:37:38 | INFO | 🔴 EXIT       | GOOGL           | $    281.25 | Below 40W EMA
+2027-01-02 04:37:40 | INFO | 🔴 EXIT       | GOOG            | $    277.68 | Below 40W EMA
+2027-01-02 04:37:42 | INFO | 🟢 HOLD_ADD   | MO              | $     76.61 | Above all weekly EMAs
+2027-01-02 04:37:44 | INFO | 🟢 HOLD_ADD   | AMZN            | $    270.02 | Above all weekly EMAs
+2027-01-02 04:37:46 | INFO | 🟡 WAIT       | AMCR            | $     40.10 | EMAs converging, no breakout yet
+2027-01-02 04:37:48 | INFO | 🟡 WAIT       | AEE             | $    107.31 | EMAs converging, no breakout yet
+2027-01-02 04:37:51 | INFO | 🟡 WAIT       | AEP             | $    123.77 | EMAs converging, no breakout yet
+2027-01-02 04:37:53 | INFO | 🔴 EXIT       | AXP             | $    298.79 | Below 40W EMA
+2027-01-02 04:37:55 | INFO | 🟡 WAIT       | AIG             | $     76.93 | EMAs converging, no breakout yet
+2027-01-02 04:37:57 | INFO | 🟢 HOLD_ADD   | AMT             | $    195.84 | Above all weekly EMAs
+2027-01-02 04:37:59 | INFO | 🟢 HOLD_ADD   | AWK             | $    151.26 | Above all weekly EMAs
+2027-01-02 04:38:01 | INFO | 🟡 WAIT       | AMP             | $    470.55 | EMAs converging, no breakout yet
+2027-01-02 04:38:03 | INFO | 🟡 WAIT       | AME             | $    235.20 | EMAs converging, no breakout yet
+2027-01-02 04:38:06 | INFO | 🟢 HOLD_ADD   | AMGN            | $    470.33 | Above all weekly EMAs
+2027-01-02 04:38:08 | INFO | 🟡 WAIT       | APH             | $     76.04 | EMAs converging, no breakout yet
+2027-01-02 04:38:10 | INFO | 🟡 WAIT       | ADI             | $    350.52 | EMAs converging, no breakout yet
+2027-01-02 04:38:12 | INFO | 🟡 WAIT       | AON             | $    324.77 | EMAs converging, no breakout yet
+2027-01-02 04:38:14 | INFO | 🟠 CAUTIOUS   | APA             | $     42.64 | Below 20W EMA
+2027-01-02 04:38:16 | INFO | 🔴 EXIT       | APO             | $    112.75 | Below 40W EMA
+2027-01-02 04:38:18 | INFO | 🟣 FADING     | AAPL            | $    337.33 | Below 10W EMA - momentum fading
+2027-01-02 04:38:20 | INFO | 🔴 EXIT       | AMAT            | $    286.24 | Below 40W EMA
+2027-01-02 04:38:23 | INFO | 🟢 HOLD_ADD   | APP             | $    493.24 | Above all weekly EMAs
+2027-01-02 04:38:25 | INFO | 🔴 EXIT       | APTV            | $     36.54 | Below 40W EMA
+2027-01-02 04:38:27 | INFO | 🟣 FADING     | ACGL            | $    103.16 | Below 10W EMA - momentum fading
+2027-01-02 04:38:29 | INFO | 🔴 EXIT       | ADM             | $     62.85 | Below 40W EMA
+2027-01-02 04:38:31 | INFO | 🟡 WAIT       | ARES            | $    126.26 | EMAs converging, no breakout yet
+2027-01-02 04:38:33 | INFO | 🟢 HOLD_ADD   | ANET            | $    228.02 | Above all weekly EMAs
+2027-01-02 04:38:35 | INFO | 🟢 HOLD_ADD   | AJG             | $    282.79 | Above all weekly EMAs
+2027-01-02 04:38:37 | INFO | 🟢 HOLD_ADD   | AIZ             | $    303.51 | Above all weekly EMAs
+2027-01-02 04:38:40 | INFO | 🟡 WAIT       | T               | $     24.27 | EMAs converging, no breakout yet
+2027-01-02 04:38:42 | INFO | 🟡 WAIT       | ATO             | $    163.60 | EMAs converging, no breakout yet
+2027-01-02 04:38:44 | INFO | 🔴 EXIT       | ADSK            | $    218.45 | Below 40W EMA
+2027-01-02 04:38:46 | INFO | 🟢 HOLD_ADD   | ADP             | $    317.76 | Above all weekly EMAs
+2027-01-02 04:38:48 | INFO | 🔴 EXIT       | AZO             | $   3022.56 | Below 40W EMA
+2027-01-02 04:38:50 | INFO | 🟡 WAIT       | AVY             | $    173.28 | EMAs converging, no breakout yet
+2027-01-02 04:38:52 | INFO | 🔴 EXIT       | AXON            | $    423.08 | Below 40W EMA
+2027-01-02 04:38:54 | INFO | 🔴 EXIT       | BKR             | $     47.83 | Below 40W EMA
+2027-01-02 04:38:57 | INFO | 🟣 FADING     | BALL            | $     64.02 | Below 10W EMA - momentum fading
+2027-01-02 04:38:59 | INFO | 🔴 EXIT       | BAC             | $     46.49 | Below 40W EMA
+2027-01-02 04:39:01 | INFO | 🟣 FADING     | BAX             | $     25.48 | Below 10W EMA - momentum fading
+2027-01-02 04:39:03 | INFO | 🟢 HOLD_ADD   | BDX             | $    211.20 | Above all weekly EMAs
+2027-01-02 04:39:05 | INFO | 🟢 HOLD_ADD   | BRK-B           | $    587.01 | Above all weekly EMAs
+2027-01-02 04:39:07 | INFO | 🟣 FADING     | BBY             | $     93.44 | Below 10W EMA - momentum fading
+2027-01-02 04:39:09 | INFO | 🟢 HOLD_ADD   | BIIB            | $    302.69 | Above all weekly EMAs
+2027-01-02 04:39:11 | INFO | 🟡 WAIT       | BLK             | $   1104.59 | EMAs converging, no breakout yet
+2027-01-02 04:39:14 | INFO | 🔴 EXIT       | BX              | $    111.44 | Below 40W EMA
+2027-01-02 04:39:16 | INFO | 🟡 WAIT       | XYZ             | $     71.68 | EMAs converging, no breakout yet
+2027-01-02 04:39:18 | INFO | 🔴 EXIT       | BE              | $    205.54 | Below 40W EMA
+2027-01-02 04:39:20 | INFO | 🟡 WAIT       | BNY             | $    138.68 | EMAs converging, no breakout yet
+2027-01-02 04:39:22 | INFO | 🔴 EXIT       | BA              | $    158.98 | Below 40W EMA
+2027-01-02 04:39:24 | INFO | 🔴 EXIT       | BKNG            | $    145.33 | Below 40W EMA
+2027-01-02 04:39:26 | INFO | 🔴 EXIT       | BSX             | $     45.90 | Below 40W EMA
+2027-01-02 04:39:28 | INFO | 🟡 WAIT       | BMY             | $     55.30 | EMAs converging, no breakout yet
+2027-01-02 04:39:30 | INFO | 🟡 WAIT       | AVGO            | $    386.85 | EMAs converging, no breakout yet
+2027-01-02 04:39:33 | INFO | 🟢 HOLD_ADD   | BR              | $    196.21 | Above all weekly EMAs
+2027-01-02 04:39:35 | INFO | 🟡 WAIT       | BRO             | $     72.91 | EMAs converging, no breakout yet
+2027-01-02 04:39:37 | INFO | 🟡 WAIT       | BF-B            | $     26.98 | EMAs converging, no breakout yet
+2027-01-02 04:39:39 | INFO | 🔴 EXIT       | BG              | $     91.16 | Below 40W EMA
+2027-01-02 04:39:41 | INFO | 🟡 WAIT       | BXP             | $     60.77 | EMAs converging, no breakout yet
+2027-01-02 04:39:43 | INFO | 🔴 EXIT       | CHRW            | $    150.23 | Below 40W EMA
+2027-01-02 04:39:45 | INFO | 🔴 EXIT       | CDNS            | $    268.19 | Below 40W EMA
+2027-01-02 04:39:48 | INFO | 🟡 WAIT       | CPT             | $     97.83 | EMAs converging, no breakout yet
+2027-01-02 04:39:50 | INFO | 🔴 EXIT       | COF             | $    166.28 | Below 40W EMA
+2027-01-02 04:39:52 | INFO | 🟢 HOLD_ADD   | CAH             | $    280.96 | Above all weekly EMAs
+2027-01-02 04:39:54 | INFO | 🟢 HOLD_ADD   | CCL             | $     29.02 | Above all weekly EMAs
+2027-01-02 04:39:56 | INFO | 🔴 EXIT       | CARR            | $     47.41 | Below 40W EMA
+2027-01-02 04:39:58 | INFO | 🟢 HOLD_ADD   | CVNA            | $     77.39 | Above all weekly EMAs
+2027-01-02 04:40:00 | INFO | 🟡 WAIT       | CASY            | $    766.60 | EMAs converging, no breakout yet
+2027-01-02 04:40:02 | INFO | 🔴 EXIT       | CAT             | $    567.74 | Below 40W EMA
+2027-01-02 04:40:05 | INFO | 🟢 HOLD_ADD   | CBOE            | $    384.87 | Above all weekly EMAs
+2027-01-02 04:40:07 | INFO | 🟡 WAIT       | CBRE            | $    135.70 | EMAs converging, no breakout yet
+2027-01-02 04:40:09 | INFO | 🟢 HOLD_ADD   | CDW             | $    186.96 | Above all weekly EMAs
+2027-01-02 04:40:11 | INFO | 🟢 HOLD_ADD   | COR             | $    363.84 | Above all weekly EMAs
+2027-01-02 04:40:13 | INFO | 🟣 FADING     | CNC             | $     64.34 | Below 10W EMA - momentum fading
+2027-01-02 04:40:15 | INFO | 🟡 WAIT       | CNP             | $     39.57 | EMAs converging, no breakout yet
+2027-01-02 04:40:17 | INFO | 🟡 WAIT       | CF              | $    110.03 | EMAs converging, no breakout yet
+2027-01-02 04:40:19 | INFO | 🟢 HOLD_ADD   | CRL             | $    358.59 | Above all weekly EMAs
+2027-01-02 04:40:22 | INFO | 🟡 WAIT       | SCHW            | $     92.25 | EMAs converging, no breakout yet
+2027-01-02 04:40:24 | INFO | 🟢 HOLD_ADD   | CHTR            | $    177.66 | Above all weekly EMAs
+2027-01-02 04:40:26 | INFO | 🟢 HOLD_ADD   | LNG             | $    311.78 | Above all weekly EMAs
+2027-01-02 04:40:28 | INFO | 🟢 HOLD_ADD   | CVX             | $    215.87 | Above all weekly EMAs
+2027-01-02 04:40:30 | INFO | 🟡 WAIT       | CMG             | $     36.70 | EMAs converging, no breakout yet
+2027-01-02 04:40:32 | INFO | 🟢 HOLD_ADD   | CB              | $    363.74 | Above all weekly EMAs
+2027-01-02 04:40:34 | INFO | 🟣 FADING     | CHD             | $    107.30 | Below 10W EMA - momentum fading
+2027-01-02 04:40:36 | INFO | 🔴 EXIT       | CIEN            | $    254.40 | Below 40W EMA
+2027-01-02 04:40:39 | INFO | 🟡 WAIT       | CI              | $    264.13 | EMAs converging, no breakout yet
+2027-01-02 04:40:41 | INFO | 🟣 FADING     | CINF            | $    179.13 | Below 10W EMA - momentum fading
+2027-01-02 04:40:43 | INFO | 🟢 HOLD_ADD   | CTAS            | $    225.65 | Above all weekly EMAs
+2027-01-02 04:40:45 | INFO | 🟢 HOLD_ADD   | CSCO            | $    134.31 | Above all weekly EMAs
+2027-01-02 04:40:47 | INFO | 🔴 EXIT       | C               | $    109.70 | Below 40W EMA
+2027-01-02 04:40:49 | INFO | 🔴 EXIT       | CFG             | $     54.69 | Below 40W EMA
+2027-01-02 04:40:51 | INFO | 🟣 FADING     | CLX             | $    101.58 | Below 10W EMA - momentum fading
+2027-01-02 04:40:54 | INFO | 🟢 HOLD_ADD   | CME             | $    323.80 | Above all weekly EMAs
+2027-01-02 04:40:56 | INFO | 🟡 WAIT       | CMS             | $     69.40 | EMAs converging, no breakout yet
+2027-01-02 04:40:58 | INFO | 🟣 FADING     | KO              | $     93.24 | Below 10W EMA - momentum fading
+2027-01-02 04:41:00 | INFO | 🟡 WAIT       | CTSH            | $     61.56 | EMAs converging, no breakout yet
+2027-01-02 04:41:02 | INFO | 🔴 EXIT       | COHR            | $    239.46 | Below 40W EMA
+2027-01-02 04:41:04 | INFO | 🔴 EXIT       | COIN            | $     94.46 | Below 40W EMA
+2027-01-02 04:41:06 | INFO | 🟣 FADING     | CL              | $     94.06 | Below 10W EMA - momentum fading
+2027-01-02 04:41:08 | INFO | 🟡 WAIT       | CMCSA           | $     27.27 | EMAs converging, no breakout yet
+2027-01-02 04:41:11 | INFO | 🔴 EXIT       | FIX             | $   1153.66 | Below 40W EMA
+2027-01-02 04:41:13 | INFO | 🟢 HOLD_ADD   | COP             | $    139.42 | Above all weekly EMAs
+2027-01-02 04:41:15 | INFO | 🟣 FADING     | ED              | $    115.80 | Below 10W EMA - momentum fading
+2027-01-02 04:41:17 | INFO | 🟡 WAIT       | STZ             | $    127.32 | EMAs converging, no breakout yet
+2027-01-02 04:41:19 | INFO | 🔴 EXIT       | CEG             | $    267.20 | Below 40W EMA
+2027-01-02 04:41:21 | INFO | 🔴 EXIT       | COO             | $     58.12 | Below 40W EMA
+2027-01-02 04:41:23 | INFO | 🟢 HOLD_ADD   | CPRT            | $     33.93 | Above all weekly EMAs
+2027-01-02 04:41:26 | INFO | 🔴 EXIT       | GLW             | $    102.44 | Below 40W EMA
+2027-01-02 04:41:28 | INFO | 🟢 HOLD_ADD   | CPAY            | $    461.87 | Above all weekly EMAs
+2027-01-02 04:41:30 | INFO | 🔴 EXIT       | CSGP            | $     30.91 | Below 40W EMA
+2027-01-02 04:41:32 | INFO | 🟢 HOLD_ADD   | COST            | $   1051.37 | Above all weekly EMAs
+2027-01-02 04:41:34 | INFO | 🔴 EXIT       | CRH             | $     85.27 | Below 40W EMA
+2027-01-02 04:41:36 | INFO | 🟢 HOLD_ADD   | CRWD            | $    269.57 | Above all weekly EMAs
+2027-01-02 04:41:38 | INFO | 🟢 HOLD_ADD   | CCI             | $     88.85 | Above all weekly EMAs
+2027-01-02 04:41:40 | INFO | 🟣 FADING     | CSX             | $     49.15 | Below 10W EMA - momentum fading
+2027-01-02 04:41:42 | INFO | 🔴 EXIT       | CMI             | $    443.19 | Below 40W EMA
+2027-01-02 04:41:45 | INFO | 🔴 EXIT       | CVS             | $     79.63 | Below 40W EMA
+2027-01-02 04:41:47 | INFO | 🟢 HOLD_ADD   | DHR             | $    236.33 | Above all weekly EMAs
+2027-01-02 04:41:49 | INFO | 🟢 HOLD_ADD   | DRI             | $    244.79 | Above all weekly EMAs
+2027-01-02 04:41:51 | INFO | 🔴 EXIT       | DDOG            | $    200.73 | Below 40W EMA
+2027-01-02 04:41:53 | INFO | 🔴 EXIT       | DVA             | $    160.98 | Below 40W EMA
+2027-01-02 04:41:55 | INFO | 🔴 EXIT       | DECK            | $     72.54 | Below 40W EMA
+2027-01-02 04:41:57 | INFO | 🟠 CAUTIOUS   | DE              | $    615.51 | Below 20W EMA
+2027-01-02 04:41:59 | INFO | 🔴 EXIT       | DELL            | $    357.60 | Below 40W EMA
+2027-01-02 04:42:02 | INFO | 🟠 CAUTIOUS   | DAL             | $     81.71 | Below 20W EMA
+2027-01-02 04:42:04 | INFO | 🟡 WAIT       | DVN             | $     44.02 | EMAs converging, no breakout yet
+2027-01-02 04:42:06 | INFO | 🟡 WAIT       | DXCM            | $     81.90 | EMAs converging, no breakout yet
+2027-01-02 04:42:08 | INFO | 🟡 WAIT       | FANG            | $    174.43 | EMAs converging, no breakout yet
+2027-01-02 04:42:10 | INFO | 🟡 WAIT       | DLR             | $    167.53 | EMAs converging, no breakout yet
+2027-01-02 04:42:12 | INFO | 🟢 HOLD_ADD   | DG              | $    140.80 | Above all weekly EMAs
+2027-01-02 04:42:14 | INFO | 🟢 HOLD_ADD   | DLTR            | $    147.44 | Above all weekly EMAs
+2027-01-02 04:42:16 | INFO | 🟡 WAIT       | D               | $     65.65 | EMAs converging, no breakout yet
+2027-01-02 04:42:19 | INFO | 🟢 HOLD_ADD   | DPZ             | $    378.11 | Above all weekly EMAs
+2027-01-02 04:42:21 | INFO | 🔴 EXIT       | DASH            | $    173.28 | Below 40W EMA
+2027-01-02 04:42:23 | INFO | 🟡 WAIT       | DOV             | $    191.29 | EMAs converging, no breakout yet
+2027-01-02 04:42:25 | INFO | 🔴 EXIT       | DOW             | $     26.39 | Below 40W EMA
+2027-01-02 04:42:27 | INFO | 🔴 EXIT       | DHI             | $    124.84 | Below 40W EMA
+2027-01-02 04:42:29 | INFO | 🟡 WAIT       | DTE             | $    134.20 | EMAs converging, no breakout yet
+2027-01-02 04:42:31 | INFO | 🟡 WAIT       | DUK             | $    127.08 | EMAs converging, no breakout yet
+2027-01-02 04:42:33 | INFO | 🟢 HOLD_ADD   | DD              | $    150.28 | Above all weekly EMAs
+2027-01-02 04:42:36 | INFO | 🔴 EXIT       | ETN             | $    324.49 | Below 40W EMA
+2027-01-02 04:42:38 | INFO | 🔴 EXIT       | EBAY            | $     95.55 | Broke support with EMAs converging
+2027-01-02 04:42:40 | INFO | 🟡 WAIT       | ECHO            | $     98.90 | EMAs converging, no breakout yet
+2027-01-02 04:42:42 | INFO | 🟣 FADING     | ECL             | $    299.56 | Below 10W EMA - momentum fading
+2027-01-02 04:42:44 | INFO | 🟡 WAIT       | EIX             | $     64.00 | EMAs converging, no breakout yet
+2027-01-02 04:42:46 | INFO | 🟢 HOLD_ADD   | EW              | $    103.63 | Above all weekly EMAs
+2027-01-02 04:42:48 | INFO | 🟡 WAIT       | ELV             | $    391.07 | EMAs converging, no breakout yet
+2027-01-02 04:42:50 | INFO | 🔴 EXIT       | EME             | $    672.33 | Below 40W EMA
+2027-01-02 04:42:53 | INFO | 🟣 FADING     | EMR             | $    159.45 | Below 10W EMA - momentum fading
+2027-01-02 04:42:55 | INFO | 🟡 WAIT       | ETR             | $    104.55 | EMAs converging, no breakout yet
+2027-01-02 04:42:57 | INFO | 🟢 HOLD_ADD   | EOG             | $    149.20 | Above all weekly EMAs
+2027-01-02 04:42:59 | INFO | 🔴 EXIT       | EQT             | $     46.98 | Below 40W EMA
+2027-01-02 04:43:01 | INFO | 🟡 WAIT       | EFX             | $    169.60 | EMAs converging, no breakout yet
+2027-01-02 04:43:03 | INFO | 🟡 WAIT       | EQIX            | $   1049.22 | EMAs converging, no breakout yet
+2027-01-02 04:43:05 | INFO | 🟡 WAIT       | ERIE            | $    251.39 | EMAs converging, no breakout yet
+2027-01-02 04:43:08 | INFO | 🟡 WAIT       | ESS             | $    271.70 | EMAs converging, no breakout yet
+2027-01-02 04:43:10 | INFO | 🟠 CAUTIOUS   | EL              | $    100.79 | Below 20W EMA
+2027-01-02 04:43:12 | INFO | 🟢 HOLD_ADD   | EG              | $    404.83 | Above all weekly EMAs
+2027-01-02 04:43:14 | INFO | 🟡 WAIT       | EVRG            | $     82.57 | EMAs converging, no breakout yet
+2027-01-02 04:43:16 | INFO | 🟢 HOLD_ADD   | P               | $    136.02 | Above all weekly EMAs
+2027-01-02 04:43:18 | INFO | 🟡 WAIT       | ES              | $     68.73 | EMAs converging, no breakout yet
+2027-01-02 04:43:20 | INFO | 🟡 WAIT       | EXC             | $     43.17 | EMAs converging, no breakout yet
+2027-01-02 04:43:23 | INFO | 🔴 EXIT       | EXE             | $     82.69 | Below 40W EMA
+2027-01-02 04:43:25 | INFO | 🔴 EXIT       | EXPE            | $    225.03 | Below 40W EMA
+2027-01-02 04:43:27 | INFO | 🟢 HOLD_ADD   | EXPD            | $    203.53 | Above all weekly EMAs
+2027-01-02 04:43:29 | INFO | 🟢 HOLD_ADD   | EXR             | $    154.52 | Above all weekly EMAs
+2027-01-02 04:43:31 | INFO | 🟢 HOLD_ADD   | XOM             | $    163.73 | Above all weekly EMAs
+2027-01-02 04:43:33 | INFO | 🟢 HOLD_ADD   | FFIV            | $    466.28 | Above all weekly EMAs
+2027-01-02 04:43:35 | INFO | 🟢 HOLD_ADD   | FDS             | $    310.12 | Above all weekly EMAs
+2027-01-02 04:43:37 | INFO | 🔴 EXIT       | FICO            | $    599.32 | Below 40W EMA
+2027-01-02 04:43:40 | INFO | 🟠 CAUTIOUS   | FAST            | $     50.83 | Below 20W EMA
+2027-01-02 04:43:42 | INFO | 🟡 WAIT       | FRT             | $    107.66 | EMAs converging, no breakout yet
+2027-01-02 04:43:44 | INFO | 🟡 WAIT       | FDX             | $    308.42 | EMAs converging, no breakout yet
+2027-01-02 04:43:46 | WARNING | FDXF: Insufficient data for analysis
+2027-01-02 04:43:48 | INFO | 🟡 WAIT       | FERG            | $    235.18 | EMAs converging, no breakout yet
+2027-01-02 04:43:50 | INFO | 🔴 EXIT       | FIS             | $     23.98 | Below 40W EMA
+2027-01-02 04:43:52 | INFO | 🔴 EXIT       | FITB            | $     45.76 | Below 40W EMA
+2027-01-02 04:43:54 | INFO | 🔴 EXIT       | FSLR            | $    147.05 | Below 40W EMA
+2027-01-02 04:43:57 | INFO | 🟡 WAIT       | FE              | $     44.92 | EMAs converging, no breakout yet
+2027-01-02 04:43:59 | INFO | 🔴 EXIT       | FISV            | $     47.99 | Below 40W EMA
+2027-01-02 04:44:01 | INFO | 🔴 EXIT       | FLEX            | $     85.96 | Below 40W EMA
+2027-01-02 04:44:03 | INFO | 🟡 WAIT       | F               | $     12.39 | EMAs converging, no breakout yet
+2027-01-02 04:44:05 | INFO | 🟢 HOLD_ADD   | FTNT            | $    213.67 | Above all weekly EMAs
+2027-01-02 04:44:07 | INFO | 🟣 FADING     | FTV             | $     63.30 | Below 10W EMA - momentum fading
+2027-01-02 04:44:09 | INFO | 🟢 HOLD_ADD   | FOXA            | $     73.55 | Above all weekly EMAs
+2027-01-02 04:44:11 | INFO | 🟢 HOLD_ADD   | FOX             | $     65.56 | Above all weekly EMAs
+2027-01-02 04:44:13 | INFO | 🔴 EXIT       | BEN             | $     30.27 | Below 40W EMA
+2027-01-02 04:44:16 | INFO | 🔴 EXIT       | FCX             | $     56.30 | Below 40W EMA
+2027-01-02 04:44:18 | INFO | 🟢 HOLD_ADD   | GRMN            | $    285.51 | Above all weekly EMAs
+2027-01-02 04:44:20 | INFO | 🔴 EXIT       | IT              | $    175.83 | Below 40W EMA
+2027-01-02 04:44:22 | INFO | 🟢 HOLD_ADD   | GE              | $    340.96 | Above all weekly EMAs
+2027-01-02 04:44:24 | INFO | 🟢 HOLD_ADD   | GEHC            | $     79.07 | Above all weekly EMAs
+2027-01-02 04:44:26 | INFO | 🔴 EXIT       | GEV             | $    796.68 | Below 40W EMA
+2027-01-02 04:44:28 | INFO | 🟢 HOLD_ADD   | GEN             | $     34.59 | Above all weekly EMAs
+2027-01-02 04:44:30 | INFO | 🟢 HOLD_ADD   | GNRC            | $    235.59 | Above all weekly EMAs
+2027-01-02 04:44:33 | INFO | 🟢 HOLD_ADD   | GD              | $    380.81 | Above all weekly EMAs
+2027-01-02 04:44:35 | INFO | 🔴 EXIT       | GIS             | $     30.14 | Below 40W EMA
+2027-01-02 04:44:37 | INFO | 🟢 HOLD_ADD   | GM              | $     90.31 | Above all weekly EMAs
+2027-01-02 04:44:39 | INFO | 🟡 WAIT       | GPC             | $    116.59 | EMAs converging, no breakout yet
+2027-01-02 04:44:41 | INFO | 🟢 HOLD_ADD   | GILD            | $    163.84 | Above all weekly EMAs
+2027-01-02 04:44:43 | INFO | 🟠 CAUTIOUS   | GPN             | $     86.50 | Below 20W EMA
+2027-01-02 04:44:45 | INFO | 🔴 EXIT       | GL              | $    140.89 | Below 40W EMA
+2027-01-02 04:44:47 | INFO | 🟡 WAIT       | GDDY            | $    106.46 | EMAs converging, no breakout yet
+2027-01-02 04:44:50 | INFO | 🔴 EXIT       | GS              | $    797.02 | Below 40W EMA
+2027-01-02 04:44:52 | INFO | 🔴 EXIT       | HAL             | $     31.12 | Below 40W EMA
+2027-01-02 04:44:54 | INFO | 🟡 WAIT       | HIG             | $    128.15 | EMAs converging, no breakout yet
+2027-01-02 04:44:56 | INFO | 🟣 FADING     | HAS             | $    105.58 | Below 10W EMA - momentum fading
+2027-01-02 04:44:58 | INFO | 🟢 HOLD_ADD   | HCA             | $    508.76 | Above all weekly EMAs
+2027-01-02 04:45:00 | INFO | 🟢 HOLD_ADD   | DOC             | $     20.08 | Above all weekly EMAs
+2027-01-02 04:45:02 | INFO | 🟡 WAIT       | HSIC            | $     83.75 | EMAs converging, no breakout yet
+2027-01-02 04:45:04 | INFO | 🟡 WAIT       | HSY             | $    176.38 | EMAs converging, no breakout yet
+2027-01-02 04:45:07 | INFO | 🟠 CAUTIOUS   | HPE             | $     48.69 | Below 20W EMA
+2027-01-02 04:45:09 | INFO | 🟣 FADING     | HLT             | $    350.32 | Below 10W EMA - momentum fading
+2027-01-02 04:45:11 | INFO | 🟡 WAIT       | HD              | $    319.86 | EMAs converging, no breakout yet
+2027-01-02 04:45:13 | WARNING | HONA: Insufficient data for analysis
+2027-01-02 04:45:15 | INFO | 🟡 WAIT       | HON             | $    227.27 | EMAs converging, no breakout yet
+2027-01-02 04:45:17 | INFO | 🔴 EXIT       | HRL             | $     18.64 | Below 40W EMA
+2027-01-02 04:45:19 | INFO | 🟠 CAUTIOUS   | HST             | $     23.48 | Below 20W EMA
+2027-01-02 04:45:22 | INFO | 🟡 WAIT       | HWM             | $    239.44 | EMAs converging, no breakout yet
+2027-01-02 04:45:24 | INFO | 🟢 HOLD_ADD   | HPQ             | $     31.83 | Above all weekly EMAs
+2027-01-02 04:45:26 | INFO | 🔴 EXIT       | HUBB            | $    428.60 | Below 40W EMA
+2027-01-02 04:45:28 | INFO | 🟢 HOLD_ADD   | HUM             | $    439.60 | Above all weekly EMAs
+2027-01-02 04:45:30 | INFO | 🔴 EXIT       | HBAN            | $     13.22 | Below 40W EMA
+2027-01-02 04:45:32 | INFO | 🟡 WAIT       | HII             | $    319.66 | EMAs converging, no breakout yet
+2027-01-02 04:45:34 | INFO | 🟢 HOLD_ADD   | IBM             | $    279.22 | Above all weekly EMAs
+2027-01-02 04:45:37 | INFO | 🟠 CAUTIOUS   | IEX             | $    225.67 | Below 20W EMA
+2027-01-02 04:45:39 | INFO | 🟢 HOLD_ADD   | IDXX            | $    721.82 | Above all weekly EMAs
+2027-01-02 04:45:41 | INFO | 🟡 WAIT       | ITW             | $    272.77 | EMAs converging, no breakout yet
+2027-01-02 04:45:43 | INFO | 🟢 HOLD_ADD   | ILMN            | $    232.51 | Above all weekly EMAs
+2027-01-02 04:45:45 | INFO | 🟠 CAUTIOUS   | INCY            | $    112.74 | Below 20W EMA
+2027-01-02 04:45:47 | INFO | 🟡 WAIT       | IR              | $     82.15 | EMAs converging, no breakout yet
+2027-01-02 04:45:49 | INFO | 🔴 EXIT       | PODD            | $    139.16 | Below 40W EMA
+2027-01-02 04:45:51 | INFO | 🔴 EXIT       | INTC            | $     55.52 | Below 40W EMA
+2027-01-02 04:45:53 | INFO | 🟡 WAIT       | IBKR            | $     77.57 | EMAs converging, no breakout yet
+2027-01-02 04:45:56 | INFO | 🟢 HOLD_ADD   | ICE             | $    179.72 | Above all weekly EMAs
+2027-01-02 04:45:58 | INFO | 🟡 WAIT       | IFF             | $     77.19 | EMAs converging, no breakout yet
+2027-01-02 04:46:00 | INFO | 🔴 EXIT       | IP              | $     29.14 | Below 40W EMA
+2027-01-02 04:46:02 | INFO | 🔴 EXIT       | INTU            | $    274.99 | Below 40W EMA
+2027-01-02 04:46:04 | INFO | 🟡 WAIT       | ISRG            | $    430.44 | EMAs converging, no breakout yet
+2027-01-02 04:46:06 | INFO | 🟡 WAIT       | IVZ             | $     27.18 | EMAs converging, no breakout yet
+2027-01-02 04:46:08 | INFO | 🟡 WAIT       | INVH            | $     26.93 | EMAs converging, no breakout yet
+2027-01-02 04:46:10 | INFO | 🟢 HOLD_ADD   | IQV             | $    272.96 | Above all weekly EMAs
+2027-01-02 04:46:13 | INFO | 🟡 WAIT       | IRM             | $    112.72 | EMAs converging, no breakout yet
+2027-01-02 04:46:15 | INFO | 🟡 WAIT       | JBHT            | $    223.49 | EMAs converging, no breakout yet
+2027-01-02 04:46:17 | INFO | 🟢 HOLD_ADD   | JBL             | $    286.92 | Above all weekly EMAs
+2027-01-02 04:46:19 | INFO | 🟡 WAIT       | JKHY            | $    154.92 | EMAs converging, no breakout yet
+2027-01-02 04:46:21 | INFO | 🟠 CAUTIOUS   | J               | $    142.70 | Below 20W EMA
+2027-01-02 04:46:23 | INFO | 🟠 CAUTIOUS   | JNJ             | $    257.09 | Below 20W EMA
+2027-01-02 04:46:25 | INFO | 🟡 WAIT       | JCI             | $    139.02 | EMAs converging, no breakout yet
+2027-01-02 04:46:27 | INFO | 🟡 WAIT       | JPM             | $    305.29 | EMAs converging, no breakout yet
+2027-01-02 04:46:30 | INFO | 🟠 CAUTIOUS   | KDP             | $     33.01 | Below 20W EMA
+2027-01-02 04:46:32 | INFO | 🔴 EXIT       | KEY             | $     17.75 | Below 40W EMA
+2027-01-02 04:46:34 | INFO | 🟡 WAIT       | KEYS            | $    295.01 | EMAs converging, no breakout yet
+2027-01-02 04:46:36 | INFO | 🟡 WAIT       | KMB             | $     99.18 | EMAs converging, no breakout yet
+2027-01-02 04:46:38 | INFO | 🟣 FADING     | KIM             | $     24.43 | Below 10W EMA - momentum fading
+2027-01-02 04:46:40 | INFO | 🟢 HOLD_ADD   | KMI             | $     33.37 | Above all weekly EMAs
+2027-01-02 04:46:42 | INFO | 🔴 EXIT       | KKR             | $     90.00 | Below 40W EMA
+2027-01-02 04:46:44 | INFO | 🔴 EXIT       | KLAC            | $    134.24 | Below 40W EMA
+2027-01-02 04:46:47 | INFO | 🟡 WAIT       | KHC             | $     24.07 | EMAs converging, no breakout yet
+2027-01-02 04:46:49 | INFO | 🟢 HOLD_ADD   | KR              | $     68.10 | Above all weekly EMAs
+2027-01-02 04:46:51 | INFO | 🟡 WAIT       | LHX             | $    273.50 | EMAs converging, no breakout yet
+2027-01-02 04:46:53 | INFO | 🟢 HOLD_ADD   | LH              | $    381.20 | Above all weekly EMAs
+2027-01-02 04:46:55 | INFO | 🔴 EXIT       | LRCX            | $    172.29 | Below 40W EMA
+2027-01-02 04:46:57 | INFO | 🔴 EXIT       | LVS             | $     35.72 | Below 40W EMA
+2027-01-02 04:46:59 | INFO | 🟡 WAIT       | LDOS            | $    140.02 | EMAs converging, no breakout yet
+2027-01-02 04:47:02 | INFO | 🔴 EXIT       | LEN             | $     60.54 | Below 40W EMA
+2027-01-02 04:47:04 | INFO | 🔴 EXIT       | LII             | $    332.64 | Below 40W EMA
+2027-01-02 04:47:06 | INFO | 🟣 FADING     | LLY             | $   1326.73 | Below 10W EMA - momentum fading
+2027-01-02 04:47:08 | INFO | 🟡 WAIT       | LIN             | $    499.12 | EMAs converging, no breakout yet
+2027-01-02 04:47:10 | INFO | 🟣 FADING     | LYV             | $    186.73 | Below 10W EMA - momentum fading
+2027-01-02 04:47:12 | INFO | 🟢 HOLD_ADD   | LMT             | $    628.87 | Above all weekly EMAs
+2027-01-02 04:47:14 | INFO | 🟡 WAIT       | L               | $    105.41 | EMAs converging, no breakout yet
+2027-01-02 04:47:17 | INFO | 🟡 WAIT       | LOW             | $    212.71 | EMAs converging, no breakout yet
+2027-01-02 04:47:19 | INFO | 🔴 EXIT       | LULU            | $     98.66 | Below 40W EMA
+2027-01-02 04:47:21 | INFO | 🔴 EXIT       | LITE            | $    605.44 | Below 40W EMA
+2027-01-02 04:47:23 | INFO | 🔴 EXIT       | LYB             | $     47.43 | Below 40W EMA
+2027-01-02 04:47:25 | INFO | 🔴 EXIT       | MTB             | $    188.63 | Below 40W EMA
+2027-01-02 04:47:27 | INFO | 🟢 HOLD_ADD   | MPC             | $    379.12 | Above all weekly EMAs
+2027-01-02 04:47:29 | INFO | 🟣 FADING     | MAR             | $    399.81 | Below 10W EMA - momentum fading
+2027-01-02 04:47:31 | INFO | 🟢 HOLD_ADD   | MRSH            | $    211.67 | Above all weekly EMAs
+2027-01-02 04:47:34 | INFO | 🟡 WAIT       | MLM             | $    550.84 | EMAs converging, no breakout yet
+2027-01-02 04:47:36 | INFO | 🔴 EXIT       | MRVL            | $    155.54 | Below 40W EMA
+2027-01-02 04:47:38 | INFO | 🔴 EXIT       | MAS             | $     74.57 | Below 40W EMA
+2027-01-02 04:47:40 | INFO | 🟢 HOLD_ADD   | MA              | $    663.60 | Above all weekly EMAs
+2027-01-02 04:47:42 | INFO | 🔴 EXIT       | MKC             | $     46.73 | Below 40W EMA
+2027-01-02 04:47:44 | INFO | 🟡 WAIT       | MCD             | $    288.55 | EMAs converging, no breakout yet
+2027-01-02 04:47:46 | INFO | 🟢 HOLD_ADD   | MCK             | $   1093.00 | Above all weekly EMAs
+2027-01-02 04:47:48 | INFO | 🟣 FADING     | MDT             | $     92.60 | Below 10W EMA - momentum fading
+2027-01-02 04:47:51 | INFO | 🟠 CAUTIOUS   | MRK             | $    137.39 | Below 20W EMA
+2027-01-02 04:47:53 | INFO | 🟢 HOLD_ADD   | META            | $    703.13 | Above all weekly EMAs
+2027-01-02 04:47:55 | INFO | 🟠 CAUTIOUS   | MET             | $     91.92 | Below 20W EMA
+2027-01-02 04:47:57 | INFO | 🟢 HOLD_ADD   | MTD             | $   1660.33 | Above all weekly EMAs
+2027-01-02 04:47:59 | INFO | 🔴 EXIT       | MGM             | $     31.79 | Below 40W EMA
+2027-01-02 04:48:01 | INFO | 🔴 EXIT       | MCHP            | $     65.04 | Below 40W EMA
+2027-01-02 04:48:03 | INFO | 🔴 EXIT       | MU              | $    680.03 | Below 40W EMA
+2027-01-02 04:48:06 | INFO | 🟡 WAIT       | MSFT            | $    457.31 | EMAs converging, no breakout yet
+2027-01-02 04:48:08 | INFO | 🔴 EXIT       | MAA             | $    118.41 | Below 40W EMA
+2027-01-02 04:48:10 | INFO | 🟢 HOLD_ADD   | MRNA            | $    255.01 | Above all weekly EMAs
+2027-01-02 04:48:12 | INFO | 🟠 CAUTIOUS   | MDLZ            | $     62.79 | Below 20W EMA
+2027-01-02 04:48:14 | INFO | 🟢 HOLD_ADD   | MPWR            | $   1383.47 | Above all weekly EMAs
+2027-01-02 04:48:16 | INFO | 🟡 WAIT       | MNST            | $     43.85 | EMAs converging, no breakout yet
+2027-01-02 04:48:18 | INFO | 🟡 WAIT       | MCO             | $    474.39 | EMAs converging, no breakout yet
+2027-01-02 04:48:20 | INFO | 🔴 EXIT       | MS              | $    163.47 | Below 40W EMA
+2027-01-02 04:48:23 | INFO | 🟢 HOLD_ADD   | MSI             | $    565.59 | Above all weekly EMAs
+2027-01-02 04:48:25 | INFO | 🟢 HOLD_ADD   | MSCI            | $    648.12 | Above all weekly EMAs
+2027-01-02 04:48:27 | INFO | 🟢 HOLD_ADD   | NDAQ            | $    114.59 | Above all weekly EMAs
+2027-01-02 04:48:29 | INFO | 🟢 HOLD_ADD   | NTAP            | $    202.35 | Above all weekly EMAs
+2027-01-02 04:48:31 | INFO | 🔴 EXIT       | NFLX            | $     62.34 | Below 40W EMA
+2027-01-02 04:48:33 | INFO | 🟡 WAIT       | NEM             | $    105.95 | EMAs converging, no breakout yet
+2027-01-02 04:48:35 | INFO | 🟡 WAIT       | NWSA            | $     26.12 | EMAs converging, no breakout yet
+2027-01-02 04:48:37 | INFO | 🟡 WAIT       | NWS             | $     29.61 | EMAs converging, no breakout yet
+2027-01-02 04:48:39 | INFO | 🟡 WAIT       | NEE             | $     82.25 | EMAs converging, no breakout yet
+2027-01-02 04:48:42 | INFO | 🔴 EXIT       | NKE             | $     32.44 | Below 40W EMA
+2027-01-02 04:48:44 | INFO | 🟡 WAIT       | NI              | $     42.63 | EMAs converging, no breakout yet
+2027-01-02 04:48:46 | INFO | 🟠 CAUTIOUS   | NDSN            | $    317.18 | Below 20W EMA
+2027-01-02 04:48:48 | INFO | 🟡 WAIT       | NSC             | $    329.32 | EMAs converging, no breakout yet
+2027-01-02 04:48:50 | INFO | 🟡 WAIT       | NTRS            | $    153.14 | EMAs converging, no breakout yet
+2027-01-02 04:48:52 | INFO | 🟡 WAIT       | NOC             | $    586.22 | EMAs converging, no breakout yet
+2027-01-02 04:48:54 | INFO | 🔴 EXIT       | NCLH            | $     17.06 | Below 40W EMA
+2027-01-02 04:48:57 | INFO | 🔴 EXIT       | NRG             | $    104.87 | Below 40W EMA
+2027-01-02 04:48:59 | INFO | 🟢 HOLD_ADD   | NUE             | $    273.97 | Above all weekly EMAs
+2027-01-02 04:49:01 | INFO | 🔴 EXIT       | NVDA            | $    134.85 | Below 40W EMA
+2027-01-02 04:49:03 | INFO | 🔴 EXIT       | NVR             | $   4663.01 | Below 40W EMA
+2027-01-02 04:49:05 | INFO | 🟢 HOLD_ADD   | NXPI            | $    261.78 | Above all weekly EMAs
+2027-01-02 04:49:07 | INFO | 🟡 WAIT       | ORLY            | $     88.67 | EMAs converging, no breakout yet
+2027-01-02 04:49:09 | INFO | 🟡 WAIT       | OXY             | $     53.13 | EMAs converging, no breakout yet
+2027-01-02 04:49:11 | INFO | 🟢 HOLD_ADD   | OKTA            | $    248.97 | Above all weekly EMAs
+2027-01-02 04:49:13 | INFO | 🔴 EXIT       | ODFL            | $    168.60 | Below 40W EMA
+2027-01-02 04:49:16 | INFO | 🟢 HOLD_ADD   | OMC             | $     89.82 | Above all weekly EMAs
+2027-01-02 04:49:18 | INFO | 🔴 EXIT       | ON              | $     65.46 | Below 40W EMA
+2027-01-02 04:49:20 | INFO | 🟢 HOLD_ADD   | OKE             | $     92.98 | Above all weekly EMAs
+2027-01-02 04:49:22 | INFO | 🔴 EXIT       | ORCL            | $    111.04 | Below 40W EMA
+2027-01-02 04:49:24 | INFO | 🟡 WAIT       | OTIS            | $     68.74 | EMAs converging, no breakout yet
+2027-01-02 04:49:26 | INFO | 🔴 EXIT       | PCAR            | $    105.04 | Below 40W EMA
+2027-01-02 04:49:28 | INFO | 🟡 WAIT       | PKG             | $    225.01 | EMAs converging, no breakout yet
+2027-01-02 04:49:30 | INFO | 🟢 HOLD_ADD   | PLTR            | $    210.54 | Above all weekly EMAs
+2027-01-02 04:49:32 | INFO | 🟢 HOLD_ADD   | PANW            | $    514.17 | Above all weekly EMAs
+2027-01-02 04:49:35 | INFO | 🟡 WAIT       | PH              | $    930.84 | EMAs converging, no breakout yet
+2027-01-02 04:49:37 | INFO | 🟡 WAIT       | PAYX            | $    113.88 | EMAs converging, no breakout yet
+2027-01-02 04:49:39 | INFO | 🟡 WAIT       | PYPL            | $     54.48 | EMAs converging, no breakout yet
+2027-01-02 04:49:41 | INFO | 🔴 EXIT       | PNR             | $     63.99 | Below 40W EMA
+2027-01-02 04:49:43 | INFO | 🟡 WAIT       | PEP             | $    139.26 | EMAs converging, no breakout yet
+2027-01-02 04:49:45 | INFO | 🟡 WAIT       | PFE             | $     26.41 | EMAs converging, no breakout yet
+2027-01-02 04:49:48 | INFO | 🔴 EXIT       | PCG             | $     14.49 | Below 40W EMA
+2027-01-02 04:49:50 | INFO | 🟡 WAIT       | PM              | $    183.75 | EMAs converging, no breakout yet
+2027-01-02 04:49:52 | INFO | 🟢 HOLD_ADD   | PSX             | $    260.28 | Above all weekly EMAs
+2027-01-02 04:49:54 | INFO | 🟡 WAIT       | PNW             | $     98.25 | EMAs converging, no breakout yet
+2027-01-02 04:49:56 | INFO | 🔴 EXIT       | PNC             | $    199.65 | Below 40W EMA
+2027-01-02 04:49:58 | INFO | 🟡 WAIT       | PPG             | $    113.74 | EMAs converging, no breakout yet
+2027-01-02 04:50:00 | INFO | 🟡 WAIT       | PPL             | $     32.63 | EMAs converging, no breakout yet
+2027-01-02 04:50:02 | INFO | 🟡 WAIT       | PFG             | $     97.36 | EMAs converging, no breakout yet
+2027-01-02 04:50:05 | INFO | 🟢 HOLD_ADD   | PG              | $    172.63 | Above all weekly EMAs
+2027-01-02 04:50:07 | INFO | 🟢 HOLD_ADD   | PGR             | $    230.18 | Above all weekly EMAs
+2027-01-02 04:50:09 | INFO | 🟡 WAIT       | PLD             | $    127.84 | EMAs converging, no breakout yet
+2027-01-02 04:50:11 | INFO | 🟡 WAIT       | PRU             | $    110.32 | EMAs converging, no breakout yet
+2027-01-02 04:50:13 | INFO | 🟢 HOLD_ADD   | PTC             | $    197.14 | Above all weekly EMAs
+2027-01-02 04:50:15 | INFO | 🟡 WAIT       | PEG             | $     73.60 | EMAs converging, no breakout yet
+2027-01-02 04:50:18 | INFO | 🟣 FADING     | PSA             | $    316.56 | Below 10W EMA - momentum fading
+2027-01-02 04:50:20 | INFO | 🔴 EXIT       | PHM             | $    108.46 | Below 40W EMA
+2027-01-02 04:50:22 | INFO | 🔴 EXIT       | Q               | $    105.47 | Below 40W EMA
+2027-01-02 04:50:24 | INFO | 🔴 EXIT       | QCOM            | $    158.28 | Below 40W EMA
+2027-01-02 04:50:26 | INFO | 🟡 WAIT       | PWR             | $    659.30 | EMAs converging, no breakout yet
+2027-01-02 04:50:28 | INFO | 🟢 HOLD_ADD   | DGX             | $    273.58 | Above all weekly EMAs
+2027-01-02 04:50:30 | INFO | 🟡 WAIT       | RL              | $    368.18 | EMAs converging, no breakout yet
+2027-01-02 04:50:32 | INFO | 🟡 WAIT       | RJF             | $    150.01 | EMAs converging, no breakout yet
+2027-01-02 04:50:35 | INFO | 🔴 EXIT       | RDDT            | $    104.87 | Below 40W EMA
+2027-01-02 04:50:37 | INFO | 🟡 WAIT       | O               | $     57.68 | EMAs converging, no breakout yet
+2027-01-02 04:50:39 | INFO | 🟡 WAIT       | REG             | $     71.90 | EMAs converging, no breakout yet
+2027-01-02 04:50:41 | INFO | 🟢 HOLD_ADD   | REGN            | $   1026.73 | Above all weekly EMAs
+2027-01-02 04:50:43 | INFO | 🔴 EXIT       | RF              | $     24.04 | Below 40W EMA
+2027-01-02 04:50:45 | INFO | 🟢 HOLD_ADD   | RSG             | $    250.05 | Above all weekly EMAs
+2027-01-02 04:50:47 | INFO | 🟡 WAIT       | RMD             | $    237.44 | EMAs converging, no breakout yet
+2027-01-02 04:50:49 | INFO | 🟢 HOLD_ADD   | RVTY            | $    156.31 | Above all weekly EMAs
+2027-01-02 04:50:52 | INFO | 🔴 EXIT       | HOOD            | $     69.96 | Below 40W EMA
+2027-01-02 04:50:54 | INFO | 🟡 WAIT       | RKT             | $     14.38 | EMAs converging, no breakout yet
+2027-01-02 04:50:56 | INFO | 🟡 WAIT       | ROK             | $    390.72 | EMAs converging, no breakout yet
+2027-01-02 04:50:58 | INFO | 🟢 HOLD_ADD   | ROIV            | $     42.75 | Above all weekly EMAs
+2027-01-02 04:51:00 | INFO | 🔴 EXIT       | ROL             | $     38.30 | Below 40W EMA
+2027-01-02 04:51:02 | INFO | 🟣 FADING     | ROP             | $    452.36 | Below 10W EMA - momentum fading
+2027-01-02 04:51:04 | INFO | 🔴 EXIT       | ROST            | $    195.49 | Below 40W EMA
+2027-01-02 04:51:06 | INFO | 🟠 CAUTIOUS   | RCL             | $    297.06 | Below 20W EMA
+2027-01-02 04:51:09 | INFO | 🟢 HOLD_ADD   | RTX             | $    207.66 | Above all weekly EMAs
+2027-01-02 04:51:11 | INFO | 🟢 HOLD_ADD   | SPGI            | $    466.76 | Above all weekly EMAs
+2027-01-02 04:51:13 | INFO | 🔴 EXIT       | CRM             | $    152.53 | Below 40W EMA
+2027-01-02 04:51:15 | INFO | 🔴 EXIT       | SNDK            | $     83.77 | Below 40W EMA
+2027-01-02 04:51:17 | INFO | 🟡 WAIT       | SBAC            | $    183.42 | EMAs converging, no breakout yet
+2027-01-02 04:51:19 | INFO | 🟡 WAIT       | SLB             | $     46.65 | EMAs converging, no breakout yet
+2027-01-02 04:51:21 | INFO | 🔴 EXIT       | STX             | $    599.93 | Below 40W EMA
+2027-01-02 04:51:23 | INFO | 🔴 EXIT       | SRE             | $     76.54 | Below 40W EMA
+2027-01-02 04:51:26 | INFO | 🔴 EXIT       | NOW             | $     81.63 | Below 40W EMA
+2027-01-02 04:51:28 | INFO | 🟢 HOLD_ADD   | SN              | $    239.71 | Above all weekly EMAs
+2027-01-02 04:51:30 | INFO | 🟡 WAIT       | SHW             | $    333.03 | EMAs converging, no breakout yet
+2027-01-02 04:51:32 | INFO | 🟣 FADING     | SPG             | $    218.40 | Below 10W EMA - momentum fading
+2027-01-02 04:51:34 | INFO | 🔴 EXIT       | SKYD            | $      8.03 | Below 40W EMA
+2027-01-02 04:51:36 | INFO | 🟠 CAUTIOUS   | SWKS            | $     76.51 | Below 20W EMA
+2027-01-02 04:51:38 | INFO | 🟢 HOLD_ADD   | SJM             | $    128.47 | Above all weekly EMAs
+2027-01-02 04:51:40 | INFO | 🔴 EXIT       | SW              | $     37.43 | Below 40W EMA
+2027-01-02 04:51:43 | INFO | 🟡 WAIT       | SNA             | $    343.63 | EMAs converging, no breakout yet
+2027-01-02 04:51:45 | INFO | 🟢 HOLD_ADD   | SOLV            | $     88.35 | Above all weekly EMAs
+2027-01-02 04:51:47 | INFO | 🟡 WAIT       | SO              | $     92.63 | EMAs converging, no breakout yet
+2027-01-02 04:51:49 | INFO | 🟡 WAIT       | LUV             | $     42.09 | EMAs converging, no breakout yet
+2027-01-02 04:51:51 | INFO | 🟠 CAUTIOUS   | SWK             | $     96.90 | Below 20W EMA
+2027-01-02 04:51:53 | INFO | 🟢 HOLD_ADD   | SBUX            | $    105.71 | Above all weekly EMAs
+2027-01-02 04:51:55 | INFO | 🟡 WAIT       | STT             | $    153.56 | EMAs converging, no breakout yet
+2027-01-02 04:51:57 | INFO | 🟡 WAIT       | STLD            | $    222.26 | EMAs converging, no breakout yet
+2027-01-02 04:52:00 | INFO | 🟣 FADING     | STE             | $    245.59 | Below 10W EMA - momentum fading
+2027-01-02 04:52:02 | INFO | 🔴 EXIT       | SYK             | $    289.61 | Below 40W EMA
+2027-01-02 04:52:04 | INFO | 🔴 EXIT       | SMCI            | $     25.65 | Below 40W EMA
+2027-01-02 04:52:06 | INFO | 🔴 EXIT       | SYF             | $     61.75 | Below 40W EMA
+2027-01-02 04:52:08 | INFO | 🟡 WAIT       | SNPS            | $    405.27 | EMAs converging, no breakout yet
+2027-01-02 04:52:10 | INFO | 🟡 WAIT       | SYY             | $     77.55 | EMAs converging, no breakout yet
+2027-01-02 04:52:12 | INFO | 🔴 EXIT       | TMUS            | $    168.82 | Below 40W EMA
+2027-01-02 04:52:14 | INFO | 🔴 EXIT       | TROW            | $     91.92 | Below 40W EMA
+2027-01-02 04:52:16 | INFO | 🟡 WAIT       | TTWO            | $    204.85 | EMAs converging, no breakout yet
+2027-01-02 04:52:19 | INFO | 🟡 WAIT       | TPR             | $    132.15 | EMAs converging, no breakout yet
+2027-01-02 04:52:21 | INFO | 🟢 HOLD_ADD   | TRGP            | $    311.31 | Above all weekly EMAs
+2027-01-02 04:52:23 | INFO | 🟣 FADING     | TGT             | $    156.95 | Below 10W EMA - momentum fading
+2027-01-02 04:52:25 | INFO | 🟡 WAIT       | TEL             | $    211.10 | EMAs converging, no breakout yet
+2027-01-02 04:52:27 | INFO | 🟢 HOLD_ADD   | TDY             | $    653.41 | Above all weekly EMAs
+2027-01-02 04:52:29 | INFO | 🔴 EXIT       | TER             | $    215.25 | Below 40W EMA
+2027-01-02 04:52:31 | INFO | 🟡 WAIT       | TSLA            | $    389.99 | EMAs converging, no breakout yet
+2027-01-02 04:52:33 | INFO | 🟣 FADING     | TXN             | $    283.62 | Below 10W EMA - momentum fading
+2027-01-02 04:52:36 | INFO | 🔴 EXIT       | TPL             | $    275.18 | Below 40W EMA
+2027-01-02 04:52:38 | INFO | 🔴 EXIT       | TXT             | $     79.66 | Below 40W EMA
+2027-01-02 04:52:40 | INFO | 🟢 HOLD_ADD   | TMO             | $    720.36 | Above all weekly EMAs
+2027-01-02 04:52:42 | INFO | 🟡 WAIT       | TJX             | $    138.42 | EMAs converging, no breakout yet
+2027-01-02 04:52:44 | INFO | 🟢 HOLD_ADD   | TKO             | $    220.12 | Above all weekly EMAs
+2027-01-02 04:52:46 | INFO | 🔴 EXIT       | TSCO            | $     35.22 | Below 40W EMA
+2027-01-02 04:52:48 | INFO | 🔴 EXIT       | TT              | $    380.43 | Below 40W EMA
+2027-01-02 04:52:50 | INFO | 🟡 WAIT       | TDG             | $   1263.37 | EMAs converging, no breakout yet
+2027-01-02 04:52:53 | INFO | 🟣 FADING     | TRV             | $    383.08 | Below 10W EMA - momentum fading
+2027-01-02 04:52:55 | INFO | 🔴 EXIT       | TRMB            | $     57.18 | Below 40W EMA
+2027-01-02 04:52:57 | INFO | 🔴 EXIT       | TFC             | $     41.76 | Below 40W EMA
+2027-01-02 04:52:59 | INFO | 🔴 EXIT       | TWLO            | $    174.38 | Below 40W EMA
+2027-01-02 04:53:01 | INFO | 🟢 HOLD_ADD   | TYL             | $    415.72 | Above all weekly EMAs
+2027-01-02 04:53:03 | INFO | 🟢 HOLD_ADD   | TSN             | $     64.20 | Above all weekly EMAs
+2027-01-02 04:53:05 | INFO | 🟡 WAIT       | USB             | $     51.65 | EMAs converging, no breakout yet
+2027-01-02 04:53:07 | INFO | 🔴 EXIT       | UBER            | $     58.37 | Below 40W EMA
+2027-01-02 04:53:10 | INFO | 🟡 WAIT       | UDR             | $     37.31 | EMAs converging, no breakout yet
+2027-01-02 04:53:12 | INFO | 🟠 CAUTIOUS   | ULTA            | $    583.54 | Below 20W EMA
+2027-01-02 04:53:14 | INFO | 🟣 FADING     | UNP             | $    288.77 | Below 10W EMA - momentum fading
+2027-01-02 04:53:16 | INFO | 🟡 WAIT       | UAL             | $    105.31 | EMAs converging, no breakout yet
+2027-01-02 04:53:18 | INFO | 🟢 HOLD_ADD   | UPS             | $    114.05 | Above all weekly EMAs
+2027-01-02 04:53:20 | INFO | 🟣 FADING     | URI             | $   1090.22 | Below 10W EMA - momentum fading
+2027-01-02 04:53:22 | INFO | 🟡 WAIT       | UNH             | $    350.10 | EMAs converging, no breakout yet
+2027-01-02 04:53:24 | INFO | 🟢 HOLD_ADD   | UHS             | $    194.96 | Above all weekly EMAs
+2027-01-02 04:53:27 | INFO | 🟢 HOLD_ADD   | VLO             | $    378.55 | Above all weekly EMAs
+2027-01-02 04:53:29 | INFO | 🟢 HOLD_ADD   | VEEV            | $    277.59 | Above all weekly EMAs
+2027-01-02 04:53:31 | INFO | 🟢 HOLD_ADD   | VTR             | $     89.39 | Above all weekly EMAs
+2027-01-02 04:53:33 | INFO | 🟢 HOLD_ADD   | VLTO            | $    115.96 | Above all weekly EMAs
+2027-01-02 04:53:35 | INFO | 🟢 HOLD_ADD   | VRSN            | $    349.98 | Above all weekly EMAs
+2027-01-02 04:53:37 | INFO | 🟢 HOLD_ADD   | VRSK            | $    213.49 | Above all weekly EMAs
+2027-01-02 04:53:39 | INFO | 🟢 HOLD_ADD   | VZ              | $     51.16 | Above all weekly EMAs
+2027-01-02 04:53:41 | INFO | 🟠 CAUTIOUS   | VRTX            | $    512.51 | Below 20W EMA
+2027-01-02 04:53:43 | INFO | 🔴 EXIT       | VRT             | $    176.13 | Below 40W EMA
+2027-01-02 04:53:46 | INFO | 🟣 FADING     | VTRS            | $     19.05 | Below 10W EMA - momentum fading
+2027-01-02 04:53:48 | INFO | 🔴 EXIT       | VICI            | $     23.23 | Below 40W EMA
+2027-01-02 04:53:50 | INFO | 🟢 HOLD_ADD   | V               | $    434.24 | Above all weekly EMAs
+2027-01-02 04:53:52 | INFO | 🔴 EXIT       | VST             | $    138.68 | Below 40W EMA
+2027-01-02 04:53:54 | INFO | 🟡 WAIT       | VMRK            | $     66.08 | EMAs converging, no breakout yet
+2027-01-02 04:53:56 | INFO | 🟡 WAIT       | VMC             | $    279.77 | EMAs converging, no breakout yet
+2027-01-02 04:53:58 | WARNING | VYLR: Insufficient data for analysis
+2027-01-02 04:54:00 | INFO | 🟢 HOLD_ADD   | WRB             | $     74.60 | Above all weekly EMAs
+2027-01-02 04:54:03 | INFO | 🟣 FADING     | GWW             | $   1394.47 | Below 10W EMA - momentum fading
+2027-01-02 04:54:05 | INFO | 🟠 CAUTIOUS   | WAB             | $    282.17 | Below 20W EMA
+2027-01-02 04:54:07 | INFO | 🟢 HOLD_ADD   | WMT             | $    123.21 | Above all weekly EMAs
+2027-01-02 04:54:09 | INFO | 🟢 HOLD_ADD   | DIS             | $    133.12 | Above all weekly EMAs
+2027-01-02 04:54:11 | INFO | 🟢 HOLD_ADD   | WM              | $    240.21 | Above all weekly EMAs
+2027-01-02 04:54:13 | INFO | 🟢 HOLD_ADD   | WAT             | $    477.26 | Above all weekly EMAs
+2027-01-02 04:54:15 | INFO | 🟢 HOLD_ADD   | WEC             | $    116.00 | Above all weekly EMAs
+2027-01-02 04:54:18 | INFO | 🟡 WAIT       | WFC             | $     78.06 | EMAs converging, no breakout yet
+2027-01-02 04:54:20 | INFO | 🟢 HOLD_ADD   | WELL            | $    257.01 | Above all weekly EMAs
+2027-01-02 04:54:22 | INFO | 🟣 FADING     | WST             | $    375.83 | Below 10W EMA - momentum fading
+2027-01-02 04:54:24 | INFO | 🔴 EXIT       | WDC             | $    346.05 | Below 40W EMA
+2027-01-02 04:54:26 | INFO | 🔴 EXIT       | WY              | $     18.63 | Below 40W EMA
+2027-01-02 04:54:28 | INFO | 🔴 EXIT       | WSM             | $    169.42 | Below 40W EMA
+2027-01-02 04:54:30 | INFO | 🟡 WAIT       | WMB             | $     72.65 | EMAs converging, no breakout yet
+2027-01-02 04:54:33 | INFO | 🟢 HOLD_ADD   | WTW             | $    351.32 | Above all weekly EMAs
+2027-01-02 04:54:35 | INFO | 🟡 WAIT       | WDAY            | $    167.44 | EMAs converging, no breakout yet
+2027-01-02 04:54:37 | INFO | 🔴 EXIT       | WYNN            | $     78.59 | Below 40W EMA
+2027-01-02 04:54:39 | INFO | 🟡 WAIT       | XEL             | $     78.56 | EMAs converging, no breakout yet
+2027-01-02 04:54:41 | INFO | 🔴 EXIT       | XYL             | $     95.29 | Below 40W EMA
+2027-01-02 04:54:43 | INFO | 🟢 HOLD_ADD   | YUM             | $    163.78 | Above all weekly EMAs
+2027-01-02 04:54:45 | INFO | 🟠 CAUTIOUS   | ZBRA            | $    323.30 | Below 20W EMA
+2027-01-02 04:54:47 | INFO | 🟢 HOLD_ADD   | ZBH             | $    103.13 | Above all weekly EMAs
+2027-01-02 04:54:49 | INFO | 🔴 EXIT       | ZTS             | $     82.14 | Below 40W EMA
+2027-01-02 04:54:49 | INFO | ==================================================
+2027-01-02 04:54:49 | INFO | SCAN COMPLETE
+2027-01-02 04:54:49 | INFO | Total: 500 | Errors: 3
+2027-01-02 04:54:49 | INFO | EXIT: 143
+2027-01-02 04:54:49 | INFO | WAIT: 156
+2027-01-02 04:54:49 | INFO | CAUTIOUS: 25
+2027-01-02 04:54:49 | INFO | FADING: 37
+2027-01-02 04:54:49 | INFO | HOLD_ADD: 139
+2027-01-02 04:54:49 | INFO | 
+Checking for previous log to generate Actionable Report...
+2027-01-02 04:54:49 | INFO | Comparing current run against previous run: 2026-12-26_USA.log
+2027-01-02 04:54:49 | INFO | Action report generated at: /home/runner/work/ema-tracker/ema-tracker/actions/2027-01-02_USA-ACTIONS.csv
